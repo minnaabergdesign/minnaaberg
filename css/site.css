@@ -38,7 +38,7 @@ h3{font-weight:500}
 .rows p+p{margin-top:.8em}.rows div>div{max-width:36em}
 .cv>*{grid-template-columns:1fr 1fr 1fr}
 footer{padding:var(--space) var(--pad) 32px}
-footer .lead a{overflow-wrap:anywhere}
+header>a,.mail{white-space:nowrap}
 .end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;margin-top:var(--space);padding-top:18px;border-top:1px solid var(--line)}
 
 .info{display:grid;grid-template-columns:1fr 3fr;gap:32px var(--gap);padding:clamp(48px,5vw,80px) 0 0}
@@ -49,5 +49,6 @@ footer .lead a{overflow-wrap:anywhere}
 .next{display:grid;grid-template-columns:1fr 3fr;gap:16px var(--gap);padding-top:var(--space)}
 .next img{max-width:520px;margin-top:24px}
 .portrait img{object-position:0 30%}
-@media(max-width:800px){.part,.info,.next{grid-template-columns:1fr}.wide img{height:62svh}.portrait img{height:auto;aspect-ratio:1;object-position:12% 30%}}
-@media(max-width:560px){header{font-size:16px}nav{gap:14px}.grid,.pics{grid-template-columns:1fr}.rows>*{grid-template-columns:1fr}.cv>*{gap:0}}
+.whole img{object-fit:contain}
+@media(max-width:800px){.part,.info,.next{grid-template-columns:1fr}.wide img{height:62svh}.portrait img{height:auto;aspect-ratio:1;object-position:12% 30%}.whole img{height:auto;min-height:0}}
+@media(max-width:560px){header{font-size:16px}nav{gap:18px}.far{display:none}.mail{font-size:min(6.5vw,32px)}.grid,.pics{grid-template-columns:1fr}.rows>*{grid-template-columns:1fr}.cv>*{gap:0}}

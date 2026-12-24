@@ -15,13 +15,13 @@
   <nav>
     <a href="index.html#work"><span lang="fi">Työt</span><span lang="en">Work</span></a>
     <a href="#about"><span lang="fi">Minusta</span><span lang="en">About</span></a>
-    <a href="#contact"><span lang="fi">Yhteys</span><span lang="en">Contact</span></a>
+    <a class="far" href="#contact"><span lang="fi">Yhteys</span><span lang="en">Contact</span></a>
     <button id="lang" type="button"><span lang="fi" aria-label="Switch to English">EN</span><span lang="en" aria-label="Vaihda suomeksi">FI</span></button>
   </nav>
 </header>
 <main id="main"></main>
 <footer id="contact">
-  <p class="lead"><span lang="fi">Ota yhteyttä</span><span lang="en">Get in touch</span><br><a class="u" href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a></p>
+  <p class="lead"><span lang="fi">Ota yhteyttä</span><span lang="en">Get in touch</span><br><a class="u mail" href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a></p>
   <div class="end"><p class="soft"><span lang="fi">Avoin markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.</span><span lang="en">Open to marketing and design leadership roles in Finland and the Nordics.</span></p><p><a class="u" href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a></p></div>
 </footer>
 <noscript><p style="padding:40px 20px">Sivu tarvitsee JavaScriptin. This page needs JavaScript.</p></noscript>
@@ -33,7 +33,7 @@ const T=v=>typeof v==='string'?v:v[0]===v[1]?v[0]:`<span lang="fi">${v[0]}</span
 const pic=(f,a,lazy=1)=>`<img src="img/${f}.webp" alt="" data-fi="${a[0]}" data-en="${a[1]}"${lazy?' loading="lazy"':''}>`;
 const title=()=>{const n=WORKS[id].name[root.lang==='fi'?0:1];document.title=id==='about'?n:n+', Minna-Maaria Åberg'};
 const page=()=>{const w=WORKS[id],o=WORKS.order,nx=o[(o.indexOf(id)+1)%o.length],N=WORKS[nx],about=id==='about';
- main.innerHTML=`<h1>${T(w.name)} <span class="soft">${T(w.line)}</span></h1>${w.lead?`<div class="wide${about?' portrait':''}">${pic(w.lead,w.alt,0)}</div>`:''}
+ main.innerHTML=`<h1>${T(w.name)} <span class="soft">${T(w.line)}</span></h1>${w.lead?`<div class="wide${about?' portrait':w.bg?' whole':''}"${w.bg?` style="background:${w.bg}"`:''}>${pic(w.lead,w.alt,0)}</div>`:''}
  <div class="info"><ul class="soft">${w.facts.map(f=>`<li>${T(f)}</li>`).join('')}</ul><h2>${T(w.intro)}</h2></div>
  ${w.pics?`<div class="pics">${w.pics.map(p=>`<figure${p.full?' class="full"':''}>${pic(p.img,p.alt)}${p.cap?`<figcaption class="soft">${T(p.cap)}</figcaption>`:''}</figure>`).join('')}</div>`:''}
  ${w.text.length?`<div class="part"><span></span><div class="rows">${w.text.map(([h,...p])=>`<div><h3>${T(h)}</h3><div>${p.map(x=>`<p>${T(x)}</p>`).join('')}</div></div>`).join('')}</div></div>`:''}
