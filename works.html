@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minna-Maaria Åberg</title>
+<meta name="claude:search" content="A bilingual English and Finnish personal website for a Helsinki designer-marketer. Visitors browse a square-tile project grid, open case pages that grow out of the grid, read a red About page and find contact details in a dark footer. Minimal Nordic studio-portfolio look with a strict 12-column grid, two type sizes, film grain and subtle reveals, like a branding agency site.">
+<meta name="description" content="Minna-Maaria Åberg is a Helsinki-based designer-marketer: marketing strategy, retail media and CRM from Kesko, AR/VR UI design lead at AR.VO, and marketing and exhibition design at Fair Factory.">
+<meta property="og:title" content="Minna-Maaria Åberg — designer-marketer, Helsinki">
+<meta property="og:description" content="Marketing strategy and design craft from one person: retail media, CRM, AR/VR UI, exhibition and 3D design.">
+<meta property="og:image" content="img/portrait.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Minna-Maaria Åberg","jobTitle":"Marketing Manager and Designer","description":"Helsinki-based designer-marketer combining marketing strategy, retail media, CRM and app marketing with UI/UX, AR/VR, exhibition, 3D and furniture design.","worksFor":{"@type":"Organization","name":"Fair Factory Oy","url":"https://fairfactory.fi"},"address":{"@type":"PostalAddress","addressLocality":"Helsinki","addressCountry":"FI"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Helsinki"},{"@type":"CollegeOrUniversity","name":"LAB University of Applied Sciences"},{"@type":"CollegeOrUniversity","name":"École supérieure des beaux-arts TALM Angers"}],"knowsAbout":["Marketing strategy","Retail media","Email marketing","CRM","App marketing","E-commerce","UI design","UX design","AR/VR interface design","Exhibition design","Spatial design","3D modelling","Furniture design","Generative AI in design","Sustainable branding"],"knowsLanguage":["fi","en"],"sameAs":["https://mmaberg.myportfolio.com/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500&family=M+PLUS+1+Code:wght@400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#e8e4dd;--bg:#18191b;--red:#bc002d;--tint:#202123;--line:#232323;--g:20px;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0;font-weight:400;list-style:none}
+a{color:inherit;text-decoration:none}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);padding-inline:var(--g)}
+.d{font-family:"Space Grotesk",sans-serif;font-size:clamp(36px,5vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:400}
+html[data-lang=fi] [lang=en],html[data-lang=en] [lang=fi]{display:none}
+.grain{position:relative;overflow:hidden}.grain::after{content:"";position:absolute;inset:-50%;z-index:2;pointer-events:none;background:url(img/grain.png);opacity:.15;mix-blend-mode:overlay;animation:grain .9s steps(6) infinite}
+@keyframes grain{20%{transform:translate(-7%,4%)}40%{transform:translate(5%,-6%)}60%{transform:translate(-4%,-3%)}80%{transform:translate(6%,5%)}}
+.fx{opacity:0;transform:translateY(56px);transition:opacity 1.6s var(--ease),transform 1.8s var(--ease)}.fx.in{opacity:1;transform:none}
+.view{display:none}.view.on{display:block}
+.mono,.lbl,.lbl2,.cmeta h3,.csec h3,.wh,.nav,.cap h2,.copy,.band small,.dis li{font-family:"M PLUS 1 Code",ui-monospace,monospace!important;font-size:12px!important;text-transform:uppercase;letter-spacing:.06em;font-weight:400!important;line-height:1.5}
+.cap h2{margin-bottom:2px}
+
+@media(max-width:800px){.g12>*{grid-column:1/-1!important}}
+@media (prefers-reduced-motion:reduce){.grain::after{animation:none}.fx{transform:none;transition:opacity 1.4s ease}
+.w>i{transform:none!important;opacity:0;transition:opacity 1.2s ease}.in .w>i{opacity:1}
+.heromedia{transform:none!important}
+.media img{transform:none!important;transition:opacity 1.2s ease}.tile .media img{opacity:0}.tile.in .media img{opacity:1}
+.mark circle{transform:none!important;opacity:0;transition:opacity .8s ease}.mark.in circle{opacity:1}}
+@media(max-aspect-ratio:3/2){.heromedia img{object-position:19% 30%!important}}
+@media(max-aspect-ratio:1/1){.heromedia img{object-position:11% 30%!important}}
+@media(max-width:800px){.cmeta{padding-block:24px 64px}.csec{padding-bottom:64px}.cstat{padding:64px var(--g);margin-bottom:64px}.hero .g12{padding-bottom:40px}.band{padding-bottom:80px}.intro{padding-bottom:96px}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;color:#fff;mix-blend-mode:difference;height:64px;align-items:center;transition:transform .9s var(--ease)}
+header.hide{transform:translateY(-100%)}
+.logo{grid-column:1/5;display:flex;align-items:center;gap:12px;font-size:16px;letter-spacing:.3em}
+.dl{display:inline-block;width:30px;line-height:0}.dl svg{width:100%;height:auto}.dl circle{transform-box:fill-box;transform-origin:center;transition:transform .5s var(--ease)}.logo:hover .dl circle{transform:scale(.4)}
+.nav{grid-column:7/13;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g);font-size:14px}
+.nav a,.nav button{justify-self:start;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--ease)}
+.nav a:hover,.nav a.act{background-size:100% 1px}
+.lang{justify-self:end!important;display:flex;gap:10px}
+.lang button{all:unset;cursor:pointer;opacity:.45;padding:6px 0}.lang button[aria-pressed=true]{opacity:1}
+:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+@media(max-width:800px){.logo{letter-spacing:.12em;font-size:13px}.nav{grid-template-columns:repeat(4,auto);justify-content:end;gap:12px}.nav a,.nav button{font-size:11px!important;letter-spacing:.02em}header .logo,header .nav{grid-column:auto!important}header{grid-template-columns:1fr auto!important}}
+</style>
+<header class="g12" id="hdr">
+  <a class="logo" href="index.html"><span class="dl"><svg viewBox="0 0 2697 2178" fill="currentColor" aria-hidden="true"><circle cx="259" cy="52" r="39.2"/><circle cx="363" cy="52" r="44.8"/><circle cx="467" cy="52" r="35.5"/><circle cx="778" cy="52" r="43.7"/><circle cx="882" cy="52" r="44.8"/><circle cx="985" cy="52" r="29.0"/><circle cx="1712" cy="52" r="28.4"/><circle cx="1815" cy="52" r="45.6"/><circle cx="1919" cy="52" r="45.0"/><circle cx="2230" cy="52" r="35.1"/><circle cx="2334" cy="52" r="45.6"/><circle cx="2438" cy="52" r="41.1"/><circle cx="259" cy="156" r="45.3"/><circle cx="363" cy="156" r="45.6"/><circle cx="467" cy="156" r="43.5"/><circle cx="674" cy="156" r="23.3"/><circle cx="778" cy="156" r="45.6"/><circle cx="882" cy="156" r="45.6"/><circle cx="985" cy="156" r="38.3"/><circle cx="1712" cy="156" r="37.5"/><circle cx="1815" cy="156" r="45.6"/><circle cx="1919" cy="156" r="45.6"/><circle cx="2023" cy="156" r="25.3"/><circle cx="2230" cy="156" r="42.8"/><circle cx="2334" cy="156" r="45.6"/><circle cx="2438" cy="156" r="45.6"/><circle cx="156" cy="259" r="26.8"/><circle cx="259" cy="259" r="45.6"/><circle cx="363" cy="259" r="45.6"/><circle cx="467" cy="259" r="45.6"/><circle cx="571" cy="259" r="20.6"/><circle cx="674" cy="259" r="33.9"/><circle cx="778" cy="259" r="45.6"/><circle cx="882" cy="259" r="45.6"/><circle cx="985" cy="259" r="44.8"/><circle cx="1712" cy="259" r="44.4"/><circle cx="1815" cy="259" r="45.6"/><circle cx="1919" cy="259" r="45.6"/><circle cx="2023" cy="259" r="35.3"/><circle cx="2126" cy="259" r="18.9"/><circle cx="2230" cy="259" r="45.6"/><circle cx="2334" cy="259" r="45.6"/><circle cx="2438" cy="259" r="45.6"/><circle cx="2541" cy="259" r="28.6"/><circle cx="156" cy="363" r="36.3"/><circle cx="259" cy="363" r="45.6"/><circle cx="363" cy="363" r="45.2"/><circle cx="467" cy="363" r="45.6"/><circle cx="571" cy="363" r="32.1"/><circle cx="674" cy="363" r="41.9"/><circle cx="778" cy="363" r="45.6"/><circle cx="882" cy="363" r="45.2"/><circle cx="985" cy="363" r="45.6"/><circle cx="1089" cy="363" r="24.5"/><circle cx="1608" cy="363" r="23.1"/><circle cx="1712" cy="363" r="45.6"/><circle cx="1815" cy="363" r="45.1"/><circle cx="1919" cy="363" r="45.6"/><circle cx="2023" cy="363" r="42.9"/><circle cx="2126" cy="363" r="31.0"/><circle cx="2230" cy="363" r="45.6"/><circle cx="2334" cy="363" r="45.1"/><circle cx="2438" cy="363" r="45.6"/><circle cx="2541" cy="363" r="37.7"/><circle cx="156" cy="467" r="43.7"/><circle cx="259" cy="467" r="45.6"/><circle cx="363" cy="467" r="32.8"/><circle cx="467" cy="467" r="45.6"/><circle cx="571" cy="467" r="43.1"/><circle cx="674" cy="467" r="45.6"/><circle cx="778" cy="467" r="44.6"/><circle cx="882" cy="467" r="34.2"/><circle cx="985" cy="467" r="45.6"/><circle cx="1089" cy="467" r="34.7"/><circle cx="1608" cy="467" r="33.7"/><circle cx="1712" cy="467" r="45.6"/><circle cx="1815" cy="467" r="34.8"/><circle cx="1919" cy="467" r="44.0"/><circle cx="2023" cy="467" r="45.6"/><circle cx="2126" cy="467" r="43.2"/><circle cx="2230" cy="467" r="45.6"/><circle cx="2334" cy="467" r="32.5"/><circle cx="2438" cy="467" r="45.6"/><circle cx="2541" cy="467" r="44.4"/><circle cx="52" cy="571" r="21.3"/><circle cx="156" cy="571" r="45.6"/><circle cx="259" cy="571" r="43.1"/><circle cx="467" cy="571" r="45.2"/><circle cx="571" cy="571" r="45.6"/><circle cx="674" cy="571" r="45.6"/><circle cx="778" cy="571" r="38.0"/><circle cx="882" cy="571" r="22.4"/><circle cx="985" cy="571" r="45.6"/><circle cx="1089" cy="571" r="42.5"/><circle cx="1608" cy="571" r="41.7"/><circle cx="1712" cy="571" r="45.6"/><circle cx="1815" cy="571" r="24.0"/><circle cx="1919" cy="571" r="36.8"/><circle cx="2023" cy="571" r="45.6"/><circle cx="2126" cy="571" r="45.6"/><circle cx="2230" cy="571" r="45.4"/><circle cx="2438" cy="571" r="42.1"/><circle cx="2541" cy="571" r="45.6"/><circle cx="2645" cy="571" r="23.3"/><circle cx="52" cy="674" r="32.6"/><circle cx="156" cy="674" r="45.6"/><circle cx="259" cy="674" r="35.4"/><circle cx="467" cy="674" r="39.3"/><circle cx="571" cy="674" r="45.6"/><circle cx="674" cy="674" r="45.6"/><circle cx="778" cy="674" r="28.9"/><circle cx="985" cy="674" r="44.1"/><circle cx="1089" cy="674" r="45.6"/><circle cx="1193" cy="674" r="18.3"/><circle cx="1608" cy="674" r="45.6"/><circle cx="1712" cy="674" r="44.6"/><circle cx="1919" cy="674" r="27.3"/><circle cx="2023" cy="674" r="45.6"/><circle cx="2126" cy="674" r="45.6"/><circle cx="2230" cy="674" r="40.3"/><circle cx="2438" cy="674" r="34.2"/><circle cx="2541" cy="674" r="45.6"/><circle cx="2645" cy="674" r="33.8"/><circle cx="52" cy="778" r="40.9"/><circle cx="156" cy="778" r="45.6"/><circle cx="259" cy="778" r="25.5"/><circle cx="467" cy="778" r="30.7"/><circle cx="571" cy="778" r="45.6"/><circle cx="674" cy="778" r="45.6"/><circle cx="985" cy="778" r="37.1"/><circle cx="1089" cy="778" r="45.6"/><circle cx="1193" cy="778" r="30.7"/><circle cx="1504" cy="778" r="29.5"/><circle cx="1608" cy="778" r="45.6"/><circle cx="1712" cy="778" r="38.1"/><circle cx="2023" cy="778" r="45.4"/><circle cx="2126" cy="778" r="45.6"/><circle cx="2230" cy="778" r="32.0"/><circle cx="2438" cy="778" r="23.8"/><circle cx="2541" cy="778" r="45.6"/><circle cx="2645" cy="778" r="41.8"/><circle cx="52" cy="882" r="23.7"/><circle cx="156" cy="882" r="24.0"/><circle cx="571" cy="882" r="24.0"/><circle cx="674" cy="882" r="23.0"/><circle cx="985" cy="882" r="27.8"/><circle cx="1089" cy="882" r="45.6"/><circle cx="1193" cy="882" r="39.4"/><circle cx="1504" cy="882" r="38.4"/><circle cx="1608" cy="882" r="45.6"/><circle cx="1712" cy="882" r="29.1"/><circle cx="2023" cy="882" r="22.5"/><circle cx="2126" cy="882" r="24.0"/><circle cx="2541" cy="882" r="24.0"/><circle cx="2645" cy="882" r="24.0"/><circle cx="1089" cy="985" r="45.5"/><circle cx="1193" cy="985" r="45.2"/><circle cx="1504" cy="985" r="44.8"/><circle cx="1608" cy="985" r="45.6"/><circle cx="1089" cy="1089" r="40.5"/><circle cx="1193" cy="1089" r="45.6"/><circle cx="1297" cy="1089" r="26.2"/><circle cx="1400" cy="1089" r="24.8"/><circle cx="1504" cy="1089" r="45.6"/><circle cx="1608" cy="1089" r="41.4"/><circle cx="1089" cy="1193" r="32.1"/><circle cx="1193" cy="1193" r="45.6"/><circle cx="1297" cy="1193" r="36.0"/><circle cx="1400" cy="1193" r="34.9"/><circle cx="1504" cy="1193" r="45.6"/><circle cx="1608" cy="1193" r="33.3"/><circle cx="1089" cy="1297" r="20.7"/><circle cx="1193" cy="1297" r="45.6"/><circle cx="1297" cy="1297" r="43.5"/><circle cx="1400" cy="1297" r="42.9"/><circle cx="1504" cy="1297" r="45.6"/><circle cx="1608" cy="1297" r="22.4"/><circle cx="1193" cy="1400" r="43.5"/><circle cx="1297" cy="1400" r="45.6"/><circle cx="1400" cy="1400" r="45.6"/><circle cx="1504" cy="1400" r="44.1"/><circle cx="1193" cy="1504" r="24.1"/><circle cx="1297" cy="1504" r="19.9"/><circle cx="1400" cy="1504" r="19.7"/><circle cx="1504" cy="1504" r="24.7"/><circle cx="985" cy="1815" r="18.9"/><circle cx="1089" cy="1815" r="25.2"/><circle cx="1193" cy="1815" r="24.2"/><circle cx="1504" cy="1815" r="23.8"/><circle cx="1608" cy="1815" r="25.2"/><circle cx="1712" cy="1815" r="19.5"/><circle cx="985" cy="1919" r="31.1"/><circle cx="1089" cy="1919" r="45.6"/><circle cx="1193" cy="1919" r="45.6"/><circle cx="1297" cy="1919" r="29.2"/><circle cx="1400" cy="1919" r="28.4"/><circle cx="1504" cy="1919" r="45.5"/><circle cx="1608" cy="1919" r="45.6"/><circle cx="1712" cy="1919" r="32.3"/><circle cx="1089" cy="2023" r="44.3"/><circle cx="1193" cy="2023" r="45.6"/><circle cx="1297" cy="2023" r="45.6"/><circle cx="1400" cy="2023" r="45.6"/><circle cx="1504" cy="2023" r="45.6"/><circle cx="1608" cy="2023" r="44.6"/><circle cx="1089" cy="2126" r="21.8"/><circle cx="1193" cy="2126" r="42.3"/><circle cx="1297" cy="2126" r="45.6"/><circle cx="1400" cy="2126" r="45.6"/><circle cx="1504" cy="2126" r="42.6"/><circle cx="1608" cy="2126" r="22.8"/></svg></span><span>MINNA-MAARIA ÅBERG</span></a>
+  <nav class="nav">
+    <a class="hm" href="#work" data-v="home"><span lang="en">Work</span><span lang="fi">Työt</span></a>
+    <a href="#about" data-v="about"><span lang="en">About</span><span lang="fi">Minusta</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="fi">Yhteys</span></a>
+    <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-fi" aria-pressed="false">FI</button></div>
+  </nav>
+</header>
+
+<!-- HOME -->
+<main class="view on" id="v-home">
+<style>
+.hero{height:100dvh;min-height:540px;background:#18191b;color:#fff;position:relative}
+.frost{position:absolute;top:0;bottom:0;right:0;left:var(--gx,40%);z-index:2;-webkit-backdrop-filter:blur(26px) saturate(.85);backdrop-filter:blur(26px) saturate(.85);background:linear-gradient(90deg,rgba(255,255,255,.035),rgba(255,255,255,0) 30%),rgba(20,21,23,.22);border-left:1px solid rgba(255,255,255,.12);opacity:0;transition:opacity 1.2s ease,left 1.8s cubic-bezier(.16,1,.3,1)}
+.frost.drag{transition:opacity 1.2s ease}
+.grip{all:unset;position:absolute;left:-22px;top:50%;width:44px;height:96px;margin-top:-48px;cursor:ew-resize;display:grid;place-items:center;touch-action:none}
+.grip i{width:4px;height:44px;border-radius:4px;background:rgba(255,255,255,.55);box-shadow:0 0 0 6px rgba(255,255,255,.06);transition:height .4s cubic-bezier(.16,1,.3,1),background .3s}
+.grip:hover i,.frost.drag .grip i{height:64px;background:#fff}
+.grip:focus-visible i{outline:1px solid #fff;outline-offset:6px}
+.hero.in .frost{opacity:1}
+.heromedia{position:absolute!important;inset:0;height:112%;aspect-ratio:auto!important;background:#0b0b0b!important;transform:scale(1.1);transition:transform 6s cubic-bezier(.2,.6,.1,1);will-change:transform}
+.hero.in .heromedia{transform:none}
+.heromedia img{width:100%;height:100%;object-fit:cover;object-position:28% 30%}
+
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 50%,rgba(0,0,0,.5))}
+.hero .g12{position:absolute;inset:auto 0 0;z-index:3;padding-bottom:max(36px,7svh);align-items:end}
+.hero h1{grid-column:1/10;font-size:clamp(44px,6.4vw,104px);font-weight:400;letter-spacing:-.04em;line-height:1}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}.w>i{display:inline-block;font-style:normal;transform:translateY(110%);transition:transform 1.2s var(--ease)}
+.in .w>i{transform:none}
+
+</style>
+<section class="hero grain" id="top">
+  <div class="media heromedia" data-dark="1"><img id="heroimg" src="img/portrait.webp" alt="Minna-Maaria Åberg"></div><div class="frost" id="frost"><button class="grip" id="grip" aria-label="Drag the frosted glass curtain"><i></i></button></div>
+  <div class="g12"><h1 class="d split" lang="en">I give ideas a form.</h1><h1 class="d split" lang="fi">Annan ideoille muodon.</h1></div>
+</section>
+
+<style>
+.work{padding:160px var(--g) 200px;display:grid;row-gap:150px}
+.wrow{display:grid;gap:var(--g)}.wrow.c1{grid-template-columns:1fr}.wrow.c1 .media{aspect-ratio:16/8}.wrow.c1 .cap{display:flex;gap:24px;align-items:baseline}.wrow.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.wrow.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cap{margin-bottom:10px}.cap h2{font-size:16px;font-weight:500}
+.media{display:block;aspect-ratio:1;position:relative;overflow:hidden;background:var(--tint)}
+.media img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.4s var(--ease)}
+.tile.in .media img{transform:none}
+.tile .media:hover img{transform:scale(1.03)}
+
+/* curtain reveal + inner parallax for images without dots */
+.tile .media:not([data-dots]),.cimg .media{clip-path:inset(100% 0 0 0);transition:clip-path 1.7s var(--ease)}
+.tile.in .media:not([data-dots]),.cimg.in .media{clip-path:inset(0 0 0 0)}
+.tile .media:not([data-dots])>img,.cimg .media>img{position:relative;height:116%;top:-8%;transform:translateY(14%) scale(1.12);transition:transform 2.2s var(--ease)}
+.tile.in .media:not([data-dots])>img,.cimg.in .media>img{transform:none}
+.wrow .tile:nth-child(2){transition-delay:.12s}.wrow .tile:nth-child(2) .media,.wrow .tile:nth-child(2) .media>img{transition-delay:.12s}
+.wrow .tile:nth-child(3){transition-delay:.24s}.wrow .tile:nth-child(3) .media,.wrow .tile:nth-child(3) .media>img{transition-delay:.24s}
+.tile.in .media:not([data-dots]):hover>img{transform:scale(1.03)}
+
+.ov{position:absolute;inset:0;z-index:3;background:rgba(0,0,0,.35);color:#fff;display:flex;align-items:flex-end;padding:24px;opacity:0;transition:opacity .5s var(--ease)}
+.media:hover .ov,.media:focus-visible .ov{opacity:1}
+.word{position:absolute;inset:0;display:grid;place-items:center;font-family:"Space Grotesk",sans-serif;font-size:clamp(32px,4.6vw,76px);letter-spacing:-.03em;padding:24px;text-align:center;line-height:1}
+@media(max-width:800px){.wrow.c2,.wrow.c3{grid-template-columns:1fr}.work{row-gap:40px}.wrow.c1 .media{aspect-ratio:4/3}.wrow.c1 .cap{display:block}}
+</style>
+<section class="work" id="work"></section>
+
+<style>
+.mkt{padding:0 0 220px}
+.mkt .lbl{padding:0 var(--g) 28px}
+.mrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);padding:22px var(--g);border-top:1px solid #262729;align-items:baseline;transition:background .5s var(--ease)}
+.mrow:last-child{border-bottom:1px solid #262729}
+.mrow .mn{grid-column:1/6;font-family:"Space Grotesk",sans-serif;font-size:clamp(26px,3vw,44px);letter-spacing:-.03em;line-height:1.05;transition:transform .7s var(--ease),color .4s}
+.mrow .mr{grid-column:6/10;color:#9a968f}.mrow .my{grid-column:10/12;color:#9a968f}.mrow .ma{grid-column:12/13;justify-self:end;transition:transform .6s var(--ease)}
+.mrow:hover{background:#1e1f21}.mrow:hover .mn{transform:translateX(16px);color:#fff}.mrow:hover .ma{transform:translateX(-6px);color:var(--red)}
+@media(max-width:800px){.mrow{grid-template-columns:1fr}.mrow>*{grid-column:1!important;justify-self:start!important}}
+</style>
+<section class="mkt" id="marketing"><p class="lbl"><span lang="en">Marketing and interfaces</span><span lang="fi">Markkinointi ja käyttöliittymät</span></p><div id="mlist"></div></section>
+
+<style>
+.giver{padding:80px 0 240px;overflow:hidden}
+.gw{display:block;white-space:nowrap;font-family:"Space Grotesk",sans-serif;font-weight:400;line-height:.95;letter-spacing:-.02em;text-transform:uppercase;color:rgba(232,228,221,var(--a,.06));
+ will-change:transform;padding-left:var(--g);opacity:0;transition:opacity 1.8s ease;font-size:clamp(44px,var(--fs,7vw),180px)}
+.gw:first-child{--fs:13vw}
+.gw{transition:opacity 1.8s ease,color .6s ease}.gw:hover{color:rgba(232,228,221,.55)}
+.gw:lang(ja){letter-spacing:.02em;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:500}
+.giver.in .gw{opacity:1}
+.giver.in .gw:nth-child(2){transition-delay:.15s}.giver.in .gw:nth-child(3){transition-delay:.3s}.giver.in .gw:nth-child(4){transition-delay:.45s}.giver.in .gw:nth-child(5){transition-delay:.6s}.giver.in .gw:nth-child(6){transition-delay:.75s}.giver.in .gw:nth-child(7){transition-delay:.9s}
+.giver .gsub{padding:20px var(--g) 0}
+</style>
+<section class="giver" aria-label="Muodon antaja · Form giver">
+ <div id="gws">
+  <p class="gw" lang="fi-x" style="--a:.07">Muodon antaja</p>
+  <p class="gw" lang="fr-x" style="--a:.055">Donneuse de forme</p>
+  <p class="gw" lang="de-x" style="--a:.05">Formgeberin</p>
+  <p class="gw" lang="sv-x" style="--a:.045">Formgivare</p>
+  <p class="gw" lang="it-x" style="--a:.04">Datrice di forma</p>
+  <p class="gw" lang="la-x" style="--a:.035">Formae datrix</p>
+  <p class="gw" lang="ja" style="--a:.05;--fs:8.5vw">形を与える人</p>
+ </div>
+ <p class="gsub lbl"><span lang="en">Form giver</span><span lang="fi">Muodon antaja</span></p>
+</section>
+
+<style>
+.band{padding:0 0 240px}
+.band .media{display:block;height:86svh;min-height:460px;aspect-ratio:auto;background:#0b0b0b}
+.band .media img{object-position:50% 45%}
+.band .bcap{position:absolute;inset:auto 0 0;z-index:4;color:#fff;padding:0 var(--g) 28px;display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g);pointer-events:none}
+.band .media::before{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(transparent 55%,rgba(0,0,0,.5));pointer-events:none}
+.band small{font-size:13px;opacity:.8;text-align:right}
+</style>
+<section class="band fx"><a class="media grain" href="#p-temple" data-id="temple" data-dark="1" data-dots="1" aria-label="Lukhang Temple"><img src="img/temple-hero.webp" alt="3D model of the Lukhang Temple on still water" loading="lazy"><div class="bcap"><p class="d"><span lang="en">Meditation through modelling.</span><span lang="fi">Meditaatiota mallintamalla.</span></p><small><span lang="en">Lukhang Temple · 3D model for the MACO museum, Arcidosso</span><span lang="fi">Lukhang-temppeli · 3D-malli MACO-museolle, Arcidosso</span></small></div></a></section>
+
+<style>
+.intro{padding:120px 0 240px;row-gap:24px}
+.intro .lbl{grid-column:1/3}
+.intro .d{grid-column:3/11}
+.intro .more{grid-column:3/7;margin-top:24px}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .5s var(--ease)}.ul:hover{background-size:0 1px;background-position:100% 100%}
+</style>
+<section class="intro g12">
+  <p class="lbl fx"><span lang="en">About</span><span lang="fi">Minusta</span></p>
+  <p class="d fx" lang="en">A designer-marketer from Helsinki. Fifteen years of turning strategy into things people use, notice and remember.</p>
+  <p class="d fx" lang="fi">Markkinoija ja muotoilija Helsingistä. Viisitoista vuotta strategian muuttamista asioiksi, joita ihmiset käyttävät, huomaavat ja muistavat.</p>
+  <p class="more fx"><a class="ul" href="#about"><span lang="en">More about me →</span><span lang="fi">Lisää minusta →</span></a></p>
+</section>
+</main>
+
+<!-- ABOUT -->
+<main class="view" id="v-about">
+<style>
+#v-about{background:var(--red);color:#fff;padding:140px 0 120px}
+.ab{row-gap:20px;padding-block:28px;border-top:1px solid rgba(255,255,255,.35)}
+.ab:first-child{border:0}
+.ab .lbl{grid-column:1/3}
+.pt{grid-column:8/13;grid-row:1/span 2}.pt .media{aspect-ratio:4/5}.pt img{object-position:22% 30%}
+@media(max-width:800px){.pt{grid-row:auto}}
+.ab .txt{grid-column:3/7;display:grid;gap:16px}
+.ab .big{grid-column:3/10}
+.ab .side{grid-column:10/13}
+.ab .c1{grid-column:3/7}.ab .c2{grid-column:8/13}
+.ab h3{font-size:16px;font-weight:500;margin-bottom:6px}
+.nums{grid-column:3/13;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}
+.nums b{display:block;font-family:"Space Grotesk",sans-serif;font-weight:300;font-size:clamp(56px,7vw,112px);line-height:.95;letter-spacing:-.04em}
+.nums p{margin-top:10px;max-width:15em}
+.cv{grid-column:3/13}
+.cv div{display:grid;grid-template-columns:2fr 3fr 4fr;gap:var(--g);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+@media(max-width:800px){.nums{grid-template-columns:1fr 1fr;row-gap:32px}.cv div{grid-template-columns:1fr}}
+</style>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">Who</span><span lang="fi">Kuka</span></p>
+  <div class="txt fx">
+    <p lang="en">Minna-Maaria Åberg is a Helsinki-based designer-marketer. She spent over a decade in retail and digital marketing at Kesko, worked as an Art Director at Hill & Knowlton Finland for clients such as ABB, Microsoft and Konecranes, and led UI design for AR/VR platforms and AR glasses at AR.VO.</p>
+    <p lang="fi">Minna-Maaria Åberg on helsinkiläinen markkinoija ja muotoilija. Hän työskenteli yli kymmenen vuotta vähittäiskaupan ja digitaalisen markkinoinnin parissa Keskolla, Art Directorina Hill & Knowlton Finlandilla asiakkainaan muun muassa ABB, Microsoft ja Konecranes, ja johti AR/VR-alustojen ja AR-lasien käyttöliittymämuotoilua AR.VO:lla.</p>
+    <p lang="en">Today she leads marketing and designs exhibitions at Fair Factory, and is completing an MA in Design for the Planet at LAB University of Applied Sciences.</p>
+    <p lang="fi">Nyt hän vastaa Fair Factoryn markkinoinnista ja suunnittelee messuosastoja sekä viimeistelee Design for the Planet -maisteriopintojaan LAB-ammattikorkeakoulussa.</p>
+  </div>
+</section>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">What</span><span lang="fi">Mitä</span></p>
+  <p class="big d fx" lang="en">Strategy, content and design from one person who can also build it.</p>
+  <p class="big d fx" lang="fi">Strategia, sisältö ja muotoilu yhdeltä ihmiseltä, joka myös toteuttaa ne.</p>
+  <p class="side fx" lang="en">Marketing plans, retail media, newsletters and apps on one side. UI, exhibitions, 3D and furniture on the other. The value is in the overlap.</p>
+  <p class="side fx" lang="fi">Toisella puolella markkinointisuunnitelmat, retail media, uutiskirjeet ja sovellukset. Toisella käyttöliittymät, messut, 3D ja huonekalut. Arvo syntyy niiden leikkauskohdassa.</p>
+</section>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">Why</span><span lang="fi">Miksi</span></p>
+  <p class="big d fx" lang="en">A digital age analog monster.</p>
+  <p class="big d fx" lang="fi">Digiajan analoginen hirviö.</p>
+  <p class="side fx" lang="en">Marketing learned on huge customer data sets, design learned by hand. AI every day, but the idea, the judgement and the finish stay human.</p>
+  <p class="side fx" lang="fi">Markkinointi opittu valtavien asiakasdatojen parissa, muotoilu käsin tekemällä. Tekoälyä joka päivä, mutta idea, harkinta ja viimeistely pysyvät ihmisen käsissä.</p>
+</section>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">In numbers</span><span lang="fi">Numeroina</span></p>
+  <div class="nums fx" id="nums"></div>
+</section>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">How</span><span lang="fi">Miten</span></p>
+  <div class="c1 fx" id="sk1"></div><div class="c2 fx" id="sk2"></div>
+</section>
+<section class="ab g12">
+  <p class="lbl fx"><span lang="en">Experience</span><span lang="fi">Kokemus</span></p>
+  <div class="cv fx" id="cv"></div>
+</section>
+</main>
+
+<!-- CASE -->
+<main class="view" id="v-case">
+<style>
+.chero{height:100svh;min-height:540px;position:relative;color:#fff;background:#0b0b0b}
+.chero .media{position:absolute;inset:0;aspect-ratio:auto}
+.chero .media img{transform:none}
+.chero .word{font-size:clamp(64px,12vw,200px)}
+.chero::before{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(transparent 55%,rgba(0,0,0,.45));pointer-events:none}
+.chero .g12{position:absolute;inset:auto 0 0;z-index:4;padding-bottom:28px}
+.chero h1{grid-column:1/11;font-size:clamp(44px,6.4vw,104px);font-weight:400;letter-spacing:-.04em;line-height:1}
+.cmeta{padding-block:28px 120px;row-gap:24px}
+.cmeta .dis{grid-column:1/4}.cmeta .nm{grid-column:4/7;font-weight:500}.cmeta .intro{grid-column:7/13;font-size:clamp(18px,1.5vw,22px);line-height:1.35}
+.cmeta h3,.csec h3{font-size:16px;font-weight:500}
+.cimg{padding:0 var(--g) 24px}
+.cimg .media{aspect-ratio:16/9}
+.cimg.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}.cimg.two .media{aspect-ratio:4/3}
+@media(max-width:800px){.cimg.two{grid-template-columns:1fr}}
+.csec{padding-bottom:120px;row-gap:16px}
+.csec h3{grid-column:1/3}.csec .p1{grid-column:3/8}.csec .p2{grid-column:8/13}
+.cstat{background:#202123;margin:0 var(--g) 120px;padding:120px var(--g);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);align-items:end}
+.cstat b{grid-column:1/7;font-family:"Space Grotesk",sans-serif;font-weight:400;font-size:clamp(80px,13vw,220px);line-height:.85;letter-spacing:-.05em;color:var(--red)}
+.cstat p{grid-column:8/13;font-size:clamp(18px,1.5vw,22px)}
+.ext{grid-column:3/13}
+.related{padding:0 var(--g) 140px}
+.related h2{margin-bottom:40px}
+.related .wrow{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:800px){.cstat{grid-template-columns:1fr}.cstat b,.cstat p{grid-column:1}.related .wrow{grid-template-columns:1fr}}
+@media(max-width:800px){.chero h1{font-size:clamp(28px,9.4vw,60px)}.w{max-width:100%}.w>i{overflow-wrap:anywhere;hyphens:auto}}
+</style>
+<div id="casebox"></div>
+</main>
+
+<!-- FOOTER -->
+<style>
+footer{background:#121315;color:var(--ink);overflow:hidden;border-top:1px solid #1c1c1c}
+footer .g12{padding-top:28px;row-gap:24px}
+.flogo{grid-column:1/13;display:flex;align-items:center;gap:12px;letter-spacing:.3em;margin-bottom:24px}
+
+footer .lbl{grid-column:1/3}footer .v{grid-column:3/7}footer .lbl2{grid-column:7/9}footer .v2{grid-column:9/13}
+footer .v,footer .v2{display:grid;gap:2px;justify-items:start}
+.note{opacity:.55;font-size:13px;margin-top:8px}
+.mark{height:clamp(200px,36vw,560px);position:relative;margin-top:40px;overflow:hidden}
+.mark svg{position:absolute;left:var(--g);top:0;width:calc(100% - 2*var(--g));height:auto;color:var(--red)}
+.mark circle{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .9s var(--ease)}
+.mark.in circle{transform:scale(var(--k,1))}
+.insc2{padding:140px var(--g) 0;opacity:.55}
+.copy{grid-column:1/13;padding:20px 0;font-size:13px;opacity:.6}
+</style>
+<footer id="contact">
+  <div class="g12">
+    <a class="flogo" href="index.html"><span class="dl"><svg viewBox="0 0 2697 2178" fill="currentColor" aria-hidden="true"><circle cx="259" cy="52" r="39.2"/><circle cx="363" cy="52" r="44.8"/><circle cx="467" cy="52" r="35.5"/><circle cx="778" cy="52" r="43.7"/><circle cx="882" cy="52" r="44.8"/><circle cx="985" cy="52" r="29.0"/><circle cx="1712" cy="52" r="28.4"/><circle cx="1815" cy="52" r="45.6"/><circle cx="1919" cy="52" r="45.0"/><circle cx="2230" cy="52" r="35.1"/><circle cx="2334" cy="52" r="45.6"/><circle cx="2438" cy="52" r="41.1"/><circle cx="259" cy="156" r="45.3"/><circle cx="363" cy="156" r="45.6"/><circle cx="467" cy="156" r="43.5"/><circle cx="674" cy="156" r="23.3"/><circle cx="778" cy="156" r="45.6"/><circle cx="882" cy="156" r="45.6"/><circle cx="985" cy="156" r="38.3"/><circle cx="1712" cy="156" r="37.5"/><circle cx="1815" cy="156" r="45.6"/><circle cx="1919" cy="156" r="45.6"/><circle cx="2023" cy="156" r="25.3"/><circle cx="2230" cy="156" r="42.8"/><circle cx="2334" cy="156" r="45.6"/><circle cx="2438" cy="156" r="45.6"/><circle cx="156" cy="259" r="26.8"/><circle cx="259" cy="259" r="45.6"/><circle cx="363" cy="259" r="45.6"/><circle cx="467" cy="259" r="45.6"/><circle cx="571" cy="259" r="20.6"/><circle cx="674" cy="259" r="33.9"/><circle cx="778" cy="259" r="45.6"/><circle cx="882" cy="259" r="45.6"/><circle cx="985" cy="259" r="44.8"/><circle cx="1712" cy="259" r="44.4"/><circle cx="1815" cy="259" r="45.6"/><circle cx="1919" cy="259" r="45.6"/><circle cx="2023" cy="259" r="35.3"/><circle cx="2126" cy="259" r="18.9"/><circle cx="2230" cy="259" r="45.6"/><circle cx="2334" cy="259" r="45.6"/><circle cx="2438" cy="259" r="45.6"/><circle cx="2541" cy="259" r="28.6"/><circle cx="156" cy="363" r="36.3"/><circle cx="259" cy="363" r="45.6"/><circle cx="363" cy="363" r="45.2"/><circle cx="467" cy="363" r="45.6"/><circle cx="571" cy="363" r="32.1"/><circle cx="674" cy="363" r="41.9"/><circle cx="778" cy="363" r="45.6"/><circle cx="882" cy="363" r="45.2"/><circle cx="985" cy="363" r="45.6"/><circle cx="1089" cy="363" r="24.5"/><circle cx="1608" cy="363" r="23.1"/><circle cx="1712" cy="363" r="45.6"/><circle cx="1815" cy="363" r="45.1"/><circle cx="1919" cy="363" r="45.6"/><circle cx="2023" cy="363" r="42.9"/><circle cx="2126" cy="363" r="31.0"/><circle cx="2230" cy="363" r="45.6"/><circle cx="2334" cy="363" r="45.1"/><circle cx="2438" cy="363" r="45.6"/><circle cx="2541" cy="363" r="37.7"/><circle cx="156" cy="467" r="43.7"/><circle cx="259" cy="467" r="45.6"/><circle cx="363" cy="467" r="32.8"/><circle cx="467" cy="467" r="45.6"/><circle cx="571" cy="467" r="43.1"/><circle cx="674" cy="467" r="45.6"/><circle cx="778" cy="467" r="44.6"/><circle cx="882" cy="467" r="34.2"/><circle cx="985" cy="467" r="45.6"/><circle cx="1089" cy="467" r="34.7"/><circle cx="1608" cy="467" r="33.7"/><circle cx="1712" cy="467" r="45.6"/><circle cx="1815" cy="467" r="34.8"/><circle cx="1919" cy="467" r="44.0"/><circle cx="2023" cy="467" r="45.6"/><circle cx="2126" cy="467" r="43.2"/><circle cx="2230" cy="467" r="45.6"/><circle cx="2334" cy="467" r="32.5"/><circle cx="2438" cy="467" r="45.6"/><circle cx="2541" cy="467" r="44.4"/><circle cx="52" cy="571" r="21.3"/><circle cx="156" cy="571" r="45.6"/><circle cx="259" cy="571" r="43.1"/><circle cx="467" cy="571" r="45.2"/><circle cx="571" cy="571" r="45.6"/><circle cx="674" cy="571" r="45.6"/><circle cx="778" cy="571" r="38.0"/><circle cx="882" cy="571" r="22.4"/><circle cx="985" cy="571" r="45.6"/><circle cx="1089" cy="571" r="42.5"/><circle cx="1608" cy="571" r="41.7"/><circle cx="1712" cy="571" r="45.6"/><circle cx="1815" cy="571" r="24.0"/><circle cx="1919" cy="571" r="36.8"/><circle cx="2023" cy="571" r="45.6"/><circle cx="2126" cy="571" r="45.6"/><circle cx="2230" cy="571" r="45.4"/><circle cx="2438" cy="571" r="42.1"/><circle cx="2541" cy="571" r="45.6"/><circle cx="2645" cy="571" r="23.3"/><circle cx="52" cy="674" r="32.6"/><circle cx="156" cy="674" r="45.6"/><circle cx="259" cy="674" r="35.4"/><circle cx="467" cy="674" r="39.3"/><circle cx="571" cy="674" r="45.6"/><circle cx="674" cy="674" r="45.6"/><circle cx="778" cy="674" r="28.9"/><circle cx="985" cy="674" r="44.1"/><circle cx="1089" cy="674" r="45.6"/><circle cx="1193" cy="674" r="18.3"/><circle cx="1608" cy="674" r="45.6"/><circle cx="1712" cy="674" r="44.6"/><circle cx="1919" cy="674" r="27.3"/><circle cx="2023" cy="674" r="45.6"/><circle cx="2126" cy="674" r="45.6"/><circle cx="2230" cy="674" r="40.3"/><circle cx="2438" cy="674" r="34.2"/><circle cx="2541" cy="674" r="45.6"/><circle cx="2645" cy="674" r="33.8"/><circle cx="52" cy="778" r="40.9"/><circle cx="156" cy="778" r="45.6"/><circle cx="259" cy="778" r="25.5"/><circle cx="467" cy="778" r="30.7"/><circle cx="571" cy="778" r="45.6"/><circle cx="674" cy="778" r="45.6"/><circle cx="985" cy="778" r="37.1"/><circle cx="1089" cy="778" r="45.6"/><circle cx="1193" cy="778" r="30.7"/><circle cx="1504" cy="778" r="29.5"/><circle cx="1608" cy="778" r="45.6"/><circle cx="1712" cy="778" r="38.1"/><circle cx="2023" cy="778" r="45.4"/><circle cx="2126" cy="778" r="45.6"/><circle cx="2230" cy="778" r="32.0"/><circle cx="2438" cy="778" r="23.8"/><circle cx="2541" cy="778" r="45.6"/><circle cx="2645" cy="778" r="41.8"/><circle cx="52" cy="882" r="23.7"/><circle cx="156" cy="882" r="24.0"/><circle cx="571" cy="882" r="24.0"/><circle cx="674" cy="882" r="23.0"/><circle cx="985" cy="882" r="27.8"/><circle cx="1089" cy="882" r="45.6"/><circle cx="1193" cy="882" r="39.4"/><circle cx="1504" cy="882" r="38.4"/><circle cx="1608" cy="882" r="45.6"/><circle cx="1712" cy="882" r="29.1"/><circle cx="2023" cy="882" r="22.5"/><circle cx="2126" cy="882" r="24.0"/><circle cx="2541" cy="882" r="24.0"/><circle cx="2645" cy="882" r="24.0"/><circle cx="1089" cy="985" r="45.5"/><circle cx="1193" cy="985" r="45.2"/><circle cx="1504" cy="985" r="44.8"/><circle cx="1608" cy="985" r="45.6"/><circle cx="1089" cy="1089" r="40.5"/><circle cx="1193" cy="1089" r="45.6"/><circle cx="1297" cy="1089" r="26.2"/><circle cx="1400" cy="1089" r="24.8"/><circle cx="1504" cy="1089" r="45.6"/><circle cx="1608" cy="1089" r="41.4"/><circle cx="1089" cy="1193" r="32.1"/><circle cx="1193" cy="1193" r="45.6"/><circle cx="1297" cy="1193" r="36.0"/><circle cx="1400" cy="1193" r="34.9"/><circle cx="1504" cy="1193" r="45.6"/><circle cx="1608" cy="1193" r="33.3"/><circle cx="1089" cy="1297" r="20.7"/><circle cx="1193" cy="1297" r="45.6"/><circle cx="1297" cy="1297" r="43.5"/><circle cx="1400" cy="1297" r="42.9"/><circle cx="1504" cy="1297" r="45.6"/><circle cx="1608" cy="1297" r="22.4"/><circle cx="1193" cy="1400" r="43.5"/><circle cx="1297" cy="1400" r="45.6"/><circle cx="1400" cy="1400" r="45.6"/><circle cx="1504" cy="1400" r="44.1"/><circle cx="1193" cy="1504" r="24.1"/><circle cx="1297" cy="1504" r="19.9"/><circle cx="1400" cy="1504" r="19.7"/><circle cx="1504" cy="1504" r="24.7"/><circle cx="985" cy="1815" r="18.9"/><circle cx="1089" cy="1815" r="25.2"/><circle cx="1193" cy="1815" r="24.2"/><circle cx="1504" cy="1815" r="23.8"/><circle cx="1608" cy="1815" r="25.2"/><circle cx="1712" cy="1815" r="19.5"/><circle cx="985" cy="1919" r="31.1"/><circle cx="1089" cy="1919" r="45.6"/><circle cx="1193" cy="1919" r="45.6"/><circle cx="1297" cy="1919" r="29.2"/><circle cx="1400" cy="1919" r="28.4"/><circle cx="1504" cy="1919" r="45.5"/><circle cx="1608" cy="1919" r="45.6"/><circle cx="1712" cy="1919" r="32.3"/><circle cx="1089" cy="2023" r="44.3"/><circle cx="1193" cy="2023" r="45.6"/><circle cx="1297" cy="2023" r="45.6"/><circle cx="1400" cy="2023" r="45.6"/><circle cx="1504" cy="2023" r="45.6"/><circle cx="1608" cy="2023" r="44.6"/><circle cx="1089" cy="2126" r="21.8"/><circle cx="1193" cy="2126" r="42.3"/><circle cx="1297" cy="2126" r="45.6"/><circle cx="1400" cy="2126" r="45.6"/><circle cx="1504" cy="2126" r="42.6"/><circle cx="1608" cy="2126" r="22.8"/></svg></span> MINNA-MAARIA ÅBERG</a>
+    <p class="lbl"><span lang="en">Studio</span><span lang="fi">Studio</span></p>
+    <p class="v">Minna-Maaria Åberg<br>Helsinki<br><span lang="en">Finland</span><span lang="fi">Suomi</span></p>
+    <p class="lbl2"><span lang="en">Portfolio</span><span lang="fi">Portfolio</span></p>
+    <p class="v2"><a class="ul" href="https://mmaberg.myportfolio.com/">mmaberg.myportfolio.com</a></p>
+    <p class="lbl2"><span lang="en">Open to</span><span lang="fi">Avoin</span></p>
+    <p class="v2" lang="en">Marketing and design leadership roles in Finland and the Nordics.</p>
+    <p class="v2" lang="fi">Markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.</p>
+  </div>
+  <p class="insc2 lbl"><span lang="en">We are all just grains of sand in eternity.</span><span lang="fi">Olemme kaikki vain hiekanjyviä ikuisuudessa.</span></p>
+  <div class="mark" id="mark"><svg viewBox="0 0 2697 2167" fill="currentColor" aria-hidden="true"><circle cx="265" cy="24" r="19.1"/><circle cx="313" cy="24" r="19.4"/><circle cx="361" cy="24" r="19.4"/><circle cx="409" cy="24" r="19.4"/><circle cx="458" cy="24" r="17.3"/><circle cx="746" cy="24" r="16.1"/><circle cx="795" cy="24" r="19.4"/><circle cx="843" cy="24" r="19.4"/><circle cx="891" cy="24" r="19.4"/><circle cx="939" cy="24" r="19.4"/><circle cx="987" cy="24" r="6.7"/><circle cx="1758" cy="24" r="20.0"/><circle cx="1806" cy="24" r="20.2"/><circle cx="1854" cy="24" r="20.2"/><circle cx="1902" cy="24" r="20.2"/><circle cx="1951" cy="24" r="17.9"/><circle cx="2239" cy="24" r="17.1"/><circle cx="2288" cy="24" r="20.2"/><circle cx="2336" cy="24" r="20.2"/><circle cx="2384" cy="24" r="20.2"/><circle cx="2432" cy="24" r="20.2"/><circle cx="2480" cy="24" r="7.0"/><circle cx="217" cy="72" r="11.0"/><circle cx="265" cy="72" r="20.2"/><circle cx="313" cy="72" r="20.2"/><circle cx="361" cy="72" r="20.2"/><circle cx="409" cy="72" r="20.2"/><circle cx="458" cy="72" r="20.1"/><circle cx="506" cy="72" r="5.9"/><circle cx="746" cy="72" r="19.7"/><circle cx="795" cy="72" r="20.2"/><circle cx="843" cy="72" r="20.2"/><circle cx="891" cy="72" r="20.2"/><circle cx="939" cy="72" r="20.2"/><circle cx="987" cy="72" r="12.8"/><circle cx="1710" cy="72" r="11.8"/><circle cx="1758" cy="72" r="20.2"/><circle cx="1806" cy="72" r="20.2"/><circle cx="1854" cy="72" r="20.2"/><circle cx="1902" cy="72" r="20.2"/><circle cx="1951" cy="72" r="20.2"/><circle cx="1999" cy="72" r="6.0"/><circle cx="2239" cy="72" r="19.9"/><circle cx="2288" cy="72" r="20.2"/><circle cx="2336" cy="72" r="20.2"/><circle cx="2384" cy="72" r="20.2"/><circle cx="2432" cy="72" r="20.2"/><circle cx="2480" cy="72" r="12.9"/><circle cx="217" cy="120" r="15.5"/><circle cx="265" cy="120" r="20.2"/><circle cx="313" cy="120" r="20.2"/><circle cx="361" cy="120" r="20.2"/><circle cx="409" cy="120" r="20.2"/><circle cx="458" cy="120" r="20.2"/><circle cx="506" cy="120" r="12.3"/><circle cx="698" cy="120" r="10.5"/><circle cx="746" cy="120" r="20.2"/><circle cx="795" cy="120" r="20.2"/><circle cx="843" cy="120" r="20.2"/><circle cx="891" cy="120" r="20.2"/><circle cx="939" cy="120" r="20.2"/><circle cx="987" cy="120" r="16.8"/><circle cx="1710" cy="120" r="16.0"/><circle cx="1758" cy="120" r="20.2"/><circle cx="1806" cy="120" r="20.2"/><circle cx="1854" cy="120" r="20.2"/><circle cx="1902" cy="120" r="20.2"/><circle cx="1951" cy="120" r="20.2"/><circle cx="1999" cy="120" r="12.3"/><circle cx="2191" cy="120" r="11.1"/><circle cx="2239" cy="120" r="20.2"/><circle cx="2288" cy="120" r="20.2"/><circle cx="2336" cy="120" r="20.2"/><circle cx="2384" cy="120" r="20.2"/><circle cx="2432" cy="120" r="20.2"/><circle cx="2480" cy="120" r="16.9"/><circle cx="217" cy="169" r="19.0"/><circle cx="265" cy="169" r="20.2"/><circle cx="313" cy="169" r="20.2"/><circle cx="361" cy="169" r="20.2"/><circle cx="409" cy="169" r="20.2"/><circle cx="458" cy="169" r="20.2"/><circle cx="506" cy="169" r="16.4"/><circle cx="698" cy="169" r="15.1"/><circle cx="746" cy="169" r="20.2"/><circle cx="795" cy="169" r="20.2"/><circle cx="843" cy="169" r="20.2"/><circle cx="891" cy="169" r="20.2"/><circle cx="939" cy="169" r="20.2"/><circle cx="987" cy="169" r="19.8"/><circle cx="1710" cy="169" r="19.3"/><circle cx="1758" cy="169" r="20.2"/><circle cx="1806" cy="169" r="20.2"/><circle cx="1854" cy="169" r="20.2"/><circle cx="1902" cy="169" r="20.2"/><circle cx="1951" cy="169" r="20.2"/><circle cx="1999" cy="169" r="16.5"/><circle cx="2191" cy="169" r="15.6"/><circle cx="2239" cy="169" r="20.2"/><circle cx="2288" cy="169" r="20.2"/><circle cx="2336" cy="169" r="20.2"/><circle cx="2384" cy="169" r="20.2"/><circle cx="2432" cy="169" r="20.2"/><circle cx="2480" cy="169" r="19.8"/><circle cx="169" cy="217" r="8.4"/><circle cx="217" cy="217" r="20.2"/><circle cx="265" cy="217" r="20.2"/><circle cx="313" cy="217" r="20.2"/><circle cx="361" cy="217" r="20.2"/><circle cx="409" cy="217" r="20.2"/><circle cx="458" cy="217" r="20.2"/><circle cx="506" cy="217" r="19.6"/><circle cx="698" cy="217" r="18.6"/><circle cx="746" cy="217" r="20.2"/><circle cx="795" cy="217" r="20.2"/><circle cx="843" cy="217" r="20.2"/><circle cx="891" cy="217" r="20.2"/><circle cx="939" cy="217" r="20.2"/><circle cx="987" cy="217" r="20.2"/><circle cx="1035" cy="217" r="10.6"/><circle cx="1662" cy="217" r="9.2"/><circle cx="1710" cy="217" r="20.2"/><circle cx="1758" cy="217" r="20.2"/><circle cx="1806" cy="217" r="20.2"/><circle cx="1854" cy="217" r="20.2"/><circle cx="1902" cy="217" r="20.2"/><circle cx="1951" cy="217" r="20.2"/><circle cx="1999" cy="217" r="19.6"/><circle cx="2191" cy="217" r="19.0"/><circle cx="2239" cy="217" r="20.2"/><circle cx="2288" cy="217" r="20.2"/><circle cx="2336" cy="217" r="20.2"/><circle cx="2384" cy="217" r="20.2"/><circle cx="2432" cy="217" r="20.2"/><circle cx="2480" cy="217" r="20.2"/><circle cx="2528" cy="217" r="10.7"/><circle cx="169" cy="265" r="13.8"/><circle cx="217" cy="265" r="20.2"/><circle cx="265" cy="265" r="20.2"/><circle cx="313" cy="265" r="20.2"/><circle cx="361" cy="265" r="20.2"/><circle cx="409" cy="265" r="20.2"/><circle cx="458" cy="265" r="20.2"/><circle cx="506" cy="265" r="20.2"/><circle cx="554" cy="265" r="10.0"/><circle cx="650" cy="265" r="7.6"/><circle cx="698" cy="265" r="20.2"/><circle cx="746" cy="265" r="20.2"/><circle cx="795" cy="265" r="20.2"/><circle cx="843" cy="265" r="20.2"/><circle cx="891" cy="265" r="20.2"/><circle cx="939" cy="265" r="20.2"/><circle cx="987" cy="265" r="20.2"/><circle cx="1035" cy="265" r="15.2"/><circle cx="1662" cy="265" r="14.3"/><circle cx="1710" cy="265" r="20.2"/><circle cx="1758" cy="265" r="20.2"/><circle cx="1806" cy="265" r="20.2"/><circle cx="1854" cy="265" r="20.2"/><circle cx="1902" cy="265" r="20.2"/><circle cx="1951" cy="265" r="20.2"/><circle cx="1999" cy="265" r="20.2"/><circle cx="2047" cy="265" r="9.9"/><circle cx="2143" cy="265" r="8.4"/><circle cx="2191" cy="265" r="20.2"/><circle cx="2239" cy="265" r="20.2"/><circle cx="2288" cy="265" r="20.2"/><circle cx="2336" cy="265" r="20.2"/><circle cx="2384" cy="265" r="20.2"/><circle cx="2432" cy="265" r="20.2"/><circle cx="2480" cy="265" r="20.2"/><circle cx="2528" cy="265" r="15.2"/><circle cx="169" cy="313" r="17.6"/><circle cx="217" cy="313" r="20.2"/><circle cx="265" cy="313" r="20.2"/><circle cx="313" cy="313" r="20.2"/><circle cx="361" cy="313" r="20.2"/><circle cx="409" cy="313" r="20.2"/><circle cx="458" cy="313" r="20.2"/><circle cx="506" cy="313" r="20.2"/><circle cx="554" cy="313" r="14.8"/><circle cx="650" cy="313" r="13.3"/><circle cx="698" cy="313" r="20.2"/><circle cx="746" cy="313" r="20.2"/><circle cx="795" cy="313" r="20.2"/><circle cx="843" cy="313" r="20.2"/><circle cx="891" cy="313" r="20.2"/><circle cx="939" cy="313" r="20.2"/><circle cx="987" cy="313" r="20.2"/><circle cx="1035" cy="313" r="18.8"/><circle cx="1662" cy="313" r="18.0"/><circle cx="1710" cy="313" r="20.2"/><circle cx="1758" cy="313" r="20.2"/><circle cx="1806" cy="313" r="20.2"/><circle cx="1854" cy="313" r="20.2"/><circle cx="1902" cy="313" r="20.2"/><circle cx="1951" cy="313" r="20.2"/><circle cx="1999" cy="313" r="20.2"/><circle cx="2047" cy="313" r="14.8"/><circle cx="2143" cy="313" r="13.8"/><circle cx="2191" cy="313" r="20.2"/><circle cx="2239" cy="313" r="20.2"/><circle cx="2288" cy="313" r="20.2"/><circle cx="2336" cy="313" r="20.2"/><circle cx="2384" cy="313" r="20.2"/><circle cx="2432" cy="313" r="20.2"/><circle cx="2480" cy="313" r="20.2"/><circle cx="2528" cy="313" r="18.8"/><circle cx="169" cy="361" r="20.1"/><circle cx="217" cy="361" r="20.2"/><circle cx="265" cy="361" r="20.2"/><circle cx="313" cy="361" r="20.2"/><circle cx="361" cy="361" r="20.2"/><circle cx="409" cy="361" r="20.2"/><circle cx="458" cy="361" r="20.2"/><circle cx="506" cy="361" r="20.2"/><circle cx="554" cy="361" r="18.5"/><circle cx="650" cy="361" r="17.3"/><circle cx="698" cy="361" r="20.2"/><circle cx="746" cy="361" r="20.2"/><circle cx="795" cy="361" r="20.2"/><circle cx="843" cy="361" r="20.2"/><circle cx="891" cy="361" r="20.2"/><circle cx="939" cy="361" r="20.2"/><circle cx="987" cy="361" r="20.2"/><circle cx="1035" cy="361" r="20.2"/><circle cx="1084" cy="361" r="7.9"/><circle cx="1613" cy="361" r="6.1"/><circle cx="1662" cy="361" r="20.2"/><circle cx="1710" cy="361" r="20.2"/><circle cx="1758" cy="361" r="20.2"/><circle cx="1806" cy="361" r="20.2"/><circle cx="1854" cy="361" r="20.2"/><circle cx="1902" cy="361" r="20.2"/><circle cx="1951" cy="361" r="20.2"/><circle cx="1999" cy="361" r="20.2"/><circle cx="2047" cy="361" r="18.4"/><circle cx="2143" cy="361" r="17.6"/><circle cx="2191" cy="361" r="20.2"/><circle cx="2239" cy="361" r="20.2"/><circle cx="2288" cy="361" r="20.2"/><circle cx="2336" cy="361" r="20.2"/><circle cx="2384" cy="361" r="20.2"/><circle cx="2432" cy="361" r="20.2"/><circle cx="2480" cy="361" r="20.2"/><circle cx="2528" cy="361" r="20.2"/><circle cx="2577" cy="361" r="7.9"/><circle cx="120" cy="409" r="11.8"/><circle cx="169" cy="409" r="20.2"/><circle cx="217" cy="409" r="20.2"/><circle cx="265" cy="409" r="20.2"/><circle cx="313" cy="409" r="20.2"/><circle cx="361" cy="409" r="17.0"/><circle cx="409" cy="409" r="20.2"/><circle cx="458" cy="409" r="20.2"/><circle cx="506" cy="409" r="20.2"/><circle cx="554" cy="409" r="20.2"/><circle cx="602" cy="409" r="8.3"/><circle cx="650" cy="409" r="20.0"/><circle cx="698" cy="409" r="20.2"/><circle cx="746" cy="409" r="20.2"/><circle cx="795" cy="409" r="20.2"/><circle cx="843" cy="409" r="17.0"/><circle cx="891" cy="409" r="20.2"/><circle cx="939" cy="409" r="20.2"/><circle cx="987" cy="409" r="20.2"/><circle cx="1035" cy="409" r="20.2"/><circle cx="1084" cy="409" r="13.5"/><circle cx="1613" cy="409" r="12.4"/><circle cx="1662" cy="409" r="20.2"/><circle cx="1710" cy="409" r="20.2"/><circle cx="1758" cy="409" r="20.2"/><circle cx="1806" cy="409" r="20.2"/><circle cx="1854" cy="409" r="16.7"/><circle cx="1902" cy="409" r="20.2"/><circle cx="1951" cy="409" r="20.2"/><circle cx="1999" cy="409" r="20.2"/><circle cx="2047" cy="409" r="20.2"/><circle cx="2095" cy="409" r="8.6"/><circle cx="2143" cy="409" r="20.1"/><circle cx="2191" cy="409" r="20.2"/><circle cx="2239" cy="409" r="20.2"/><circle cx="2288" cy="409" r="20.2"/><circle cx="2336" cy="409" r="16.7"/><circle cx="2384" cy="409" r="20.2"/><circle cx="2432" cy="409" r="20.2"/><circle cx="2480" cy="409" r="20.2"/><circle cx="2528" cy="409" r="20.2"/><circle cx="2577" cy="409" r="13.5"/><circle cx="120" cy="458" r="16.1"/><circle cx="169" cy="458" r="20.2"/><circle cx="217" cy="458" r="20.2"/><circle cx="265" cy="458" r="20.2"/><circle cx="313" cy="458" r="19.3"/><circle cx="361" cy="458" r="8.1"/><circle cx="409" cy="458" r="20.2"/><circle cx="458" cy="458" r="20.2"/><circle cx="506" cy="458" r="20.2"/><circle cx="554" cy="458" r="20.2"/><circle cx="602" cy="458" r="17.7"/><circle cx="650" cy="458" r="20.2"/><circle cx="698" cy="458" r="20.2"/><circle cx="746" cy="458" r="20.2"/><circle cx="795" cy="458" r="20.2"/><circle cx="843" cy="458" r="10.3"/><circle cx="891" cy="458" r="18.3"/><circle cx="939" cy="458" r="20.2"/><circle cx="987" cy="458" r="20.2"/><circle cx="1035" cy="458" r="20.2"/><circle cx="1084" cy="458" r="17.4"/><circle cx="1613" cy="458" r="16.5"/><circle cx="1662" cy="458" r="20.2"/><circle cx="1710" cy="458" r="20.2"/><circle cx="1758" cy="458" r="20.2"/><circle cx="1806" cy="458" r="19.0"/><circle cx="1854" cy="458" r="8.2"/><circle cx="1902" cy="458" r="20.2"/><circle cx="1951" cy="458" r="20.2"/><circle cx="1999" cy="458" r="20.2"/><circle cx="2047" cy="458" r="20.2"/><circle cx="2095" cy="458" r="18.0"/><circle cx="2143" cy="458" r="20.2"/><circle cx="2191" cy="458" r="20.2"/><circle cx="2239" cy="458" r="20.2"/><circle cx="2288" cy="458" r="20.2"/><circle cx="2336" cy="458" r="9.7"/><circle cx="2384" cy="458" r="18.3"/><circle cx="2432" cy="458" r="20.2"/><circle cx="2480" cy="458" r="20.2"/><circle cx="2528" cy="458" r="20.2"/><circle cx="2577" cy="458" r="17.3"/><circle cx="120" cy="506" r="19.4"/><circle cx="169" cy="506" r="20.2"/><circle cx="217" cy="506" r="20.2"/><circle cx="265" cy="506" r="20.2"/><circle cx="313" cy="506" r="16.1"/><circle cx="409" cy="506" r="18.8"/><circle cx="458" cy="506" r="20.2"/><circle cx="506" cy="506" r="20.2"/><circle cx="554" cy="506" r="20.2"/><circle cx="602" cy="506" r="20.2"/><circle cx="650" cy="506" r="20.2"/><circle cx="698" cy="506" r="20.2"/><circle cx="746" cy="506" r="20.2"/><circle cx="795" cy="506" r="19.7"/><circle cx="891" cy="506" r="14.7"/><circle cx="939" cy="506" r="20.2"/><circle cx="987" cy="506" r="20.2"/><circle cx="1035" cy="506" r="20.2"/><circle cx="1084" cy="506" r="20.0"/><circle cx="1613" cy="506" r="19.6"/><circle cx="1662" cy="506" r="20.2"/><circle cx="1710" cy="506" r="20.2"/><circle cx="1758" cy="506" r="20.2"/><circle cx="1806" cy="506" r="15.7"/><circle cx="1902" cy="506" r="18.9"/><circle cx="1951" cy="506" r="20.2"/><circle cx="1999" cy="506" r="20.2"/><circle cx="2047" cy="506" r="20.2"/><circle cx="2095" cy="506" r="20.2"/><circle cx="2143" cy="506" r="20.2"/><circle cx="2191" cy="506" r="20.2"/><circle cx="2239" cy="506" r="20.2"/><circle cx="2288" cy="506" r="19.5"/><circle cx="2384" cy="506" r="14.8"/><circle cx="2432" cy="506" r="20.2"/><circle cx="2480" cy="506" r="20.2"/><circle cx="2528" cy="506" r="20.2"/><circle cx="2577" cy="506" r="20.0"/><circle cx="72" cy="554" r="9.4"/><circle cx="120" cy="554" r="20.2"/><circle cx="169" cy="554" r="20.2"/><circle cx="217" cy="554" r="20.2"/><circle cx="265" cy="554" r="20.2"/><circle cx="313" cy="554" r="11.9"/><circle cx="409" cy="554" r="15.3"/><circle cx="458" cy="554" r="20.2"/><circle cx="506" cy="554" r="20.2"/><circle cx="554" cy="554" r="20.2"/><circle cx="602" cy="554" r="20.2"/><circle cx="650" cy="554" r="20.2"/><circle cx="698" cy="554" r="20.2"/><circle cx="746" cy="554" r="20.2"/><circle cx="795" cy="554" r="16.6"/><circle cx="891" cy="554" r="10.0"/><circle cx="939" cy="554" r="20.2"/><circle cx="987" cy="554" r="20.2"/><circle cx="1035" cy="554" r="20.2"/><circle cx="1084" cy="554" r="20.2"/><circle cx="1132" cy="554" r="11.4"/><circle cx="1565" cy="554" r="10.0"/><circle cx="1613" cy="554" r="20.2"/><circle cx="1662" cy="554" r="20.2"/><circle cx="1710" cy="554" r="20.2"/><circle cx="1758" cy="554" r="20.2"/><circle cx="1806" cy="554" r="11.4"/><circle cx="1902" cy="554" r="15.4"/><circle cx="1951" cy="554" r="20.2"/><circle cx="1999" cy="554" r="20.2"/><circle cx="2047" cy="554" r="20.2"/><circle cx="2095" cy="554" r="20.2"/><circle cx="2143" cy="554" r="20.2"/><circle cx="2191" cy="554" r="20.2"/><circle cx="2239" cy="554" r="20.2"/><circle cx="2288" cy="554" r="16.3"/><circle cx="2384" cy="554" r="10.2"/><circle cx="2432" cy="554" r="20.2"/><circle cx="2480" cy="554" r="20.2"/><circle cx="2528" cy="554" r="20.2"/><circle cx="2577" cy="554" r="20.2"/><circle cx="2625" cy="554" r="11.3"/><circle cx="72" cy="602" r="14.5"/><circle cx="120" cy="602" r="20.2"/><circle cx="169" cy="602" r="20.2"/><circle cx="217" cy="602" r="20.2"/><circle cx="265" cy="602" r="20.1"/><circle cx="409" cy="602" r="10.7"/><circle cx="458" cy="602" r="20.2"/><circle cx="506" cy="602" r="20.2"/><circle cx="554" cy="602" r="20.2"/><circle cx="602" cy="602" r="20.2"/><circle cx="650" cy="602" r="20.2"/><circle cx="698" cy="602" r="20.2"/><circle cx="746" cy="602" r="20.2"/><circle cx="795" cy="602" r="12.5"/><circle cx="939" cy="602" r="19.6"/><circle cx="987" cy="602" r="20.2"/><circle cx="1035" cy="602" r="20.2"/><circle cx="1084" cy="602" r="20.2"/><circle cx="1132" cy="602" r="15.8"/><circle cx="1565" cy="602" r="14.8"/><circle cx="1613" cy="602" r="20.2"/><circle cx="1662" cy="602" r="20.2"/><circle cx="1710" cy="602" r="20.2"/><circle cx="1758" cy="602" r="20.0"/><circle cx="1902" cy="602" r="10.9"/><circle cx="1951" cy="602" r="20.2"/><circle cx="1999" cy="602" r="20.2"/><circle cx="2047" cy="602" r="20.2"/><circle cx="2095" cy="602" r="20.2"/><circle cx="2143" cy="602" r="20.2"/><circle cx="2191" cy="602" r="20.2"/><circle cx="2239" cy="602" r="20.2"/><circle cx="2288" cy="602" r="12.1"/><circle cx="2432" cy="602" r="19.6"/><circle cx="2480" cy="602" r="20.2"/><circle cx="2528" cy="602" r="20.2"/><circle cx="2577" cy="602" r="20.2"/><circle cx="2625" cy="602" r="15.8"/><circle cx="72" cy="650" r="18.2"/><circle cx="120" cy="650" r="20.2"/><circle cx="169" cy="650" r="20.2"/><circle cx="217" cy="650" r="20.2"/><circle cx="265" cy="650" r="17.7"/><circle cx="458" cy="650" r="19.8"/><circle cx="506" cy="650" r="20.2"/><circle cx="554" cy="650" r="20.2"/><circle cx="602" cy="650" r="20.2"/><circle cx="650" cy="650" r="20.2"/><circle cx="698" cy="650" r="20.2"/><circle cx="746" cy="650" r="20.2"/><circle cx="795" cy="650" r="6.1"/><circle cx="939" cy="650" r="16.5"/><circle cx="987" cy="650" r="20.2"/><circle cx="1035" cy="650" r="20.2"/><circle cx="1084" cy="650" r="20.2"/><circle cx="1132" cy="650" r="19.2"/><circle cx="1565" cy="650" r="18.5"/><circle cx="1613" cy="650" r="20.2"/><circle cx="1662" cy="650" r="20.2"/><circle cx="1710" cy="650" r="20.2"/><circle cx="1758" cy="650" r="17.4"/><circle cx="1951" cy="650" r="19.8"/><circle cx="1999" cy="650" r="20.2"/><circle cx="2047" cy="650" r="20.2"/><circle cx="2095" cy="650" r="20.2"/><circle cx="2143" cy="650" r="20.2"/><circle cx="2191" cy="650" r="20.2"/><circle cx="2239" cy="650" r="20.1"/><circle cx="2432" cy="650" r="16.6"/><circle cx="2480" cy="650" r="20.2"/><circle cx="2528" cy="650" r="20.2"/><circle cx="2577" cy="650" r="20.2"/><circle cx="2625" cy="650" r="19.2"/><circle cx="24" cy="698" r="6.4"/><circle cx="72" cy="698" r="20.2"/><circle cx="120" cy="698" r="20.2"/><circle cx="169" cy="698" r="20.2"/><circle cx="217" cy="698" r="20.2"/><circle cx="265" cy="698" r="13.9"/><circle cx="458" cy="698" r="16.8"/><circle cx="506" cy="698" r="20.2"/><circle cx="554" cy="698" r="20.2"/><circle cx="602" cy="698" r="20.2"/><circle cx="650" cy="698" r="20.2"/><circle cx="698" cy="698" r="20.2"/><circle cx="746" cy="698" r="18.0"/><circle cx="939" cy="698" r="12.3"/><circle cx="987" cy="698" r="20.2"/><circle cx="1035" cy="698" r="20.2"/><circle cx="1084" cy="698" r="20.2"/><circle cx="1132" cy="698" r="20.2"/><circle cx="1180" cy="698" r="8.9"/><circle cx="1517" cy="698" r="7.0"/><circle cx="1565" cy="698" r="20.2"/><circle cx="1613" cy="698" r="20.2"/><circle cx="1662" cy="698" r="20.2"/><circle cx="1710" cy="698" r="20.2"/><circle cx="1758" cy="698" r="13.6"/><circle cx="1951" cy="698" r="17.0"/><circle cx="1999" cy="698" r="20.2"/><circle cx="2047" cy="698" r="20.2"/><circle cx="2095" cy="698" r="20.2"/><circle cx="2143" cy="698" r="20.2"/><circle cx="2191" cy="698" r="20.2"/><circle cx="2239" cy="698" r="17.8"/><circle cx="2432" cy="698" r="12.5"/><circle cx="2480" cy="698" r="20.2"/><circle cx="2528" cy="698" r="20.2"/><circle cx="2577" cy="698" r="20.2"/><circle cx="2625" cy="698" r="20.2"/><circle cx="2673" cy="698" r="8.7"/><circle cx="24" cy="746" r="12.6"/><circle cx="72" cy="746" r="20.2"/><circle cx="120" cy="746" r="20.2"/><circle cx="169" cy="746" r="20.2"/><circle cx="217" cy="746" r="20.2"/><circle cx="265" cy="746" r="8.6"/><circle cx="458" cy="746" r="12.8"/><circle cx="506" cy="746" r="20.2"/><circle cx="554" cy="746" r="20.2"/><circle cx="602" cy="746" r="20.2"/><circle cx="650" cy="746" r="20.2"/><circle cx="698" cy="746" r="20.2"/><circle cx="746" cy="746" r="14.4"/><circle cx="939" cy="746" r="6.0"/><circle cx="987" cy="746" r="20.2"/><circle cx="1035" cy="746" r="20.2"/><circle cx="1084" cy="746" r="20.2"/><circle cx="1132" cy="746" r="20.2"/><circle cx="1180" cy="746" r="14.0"/><circle cx="1517" cy="746" r="12.9"/><circle cx="1565" cy="746" r="20.2"/><circle cx="1613" cy="746" r="20.2"/><circle cx="1662" cy="746" r="20.2"/><circle cx="1710" cy="746" r="20.2"/><circle cx="1758" cy="746" r="8.1"/><circle cx="1951" cy="746" r="13.1"/><circle cx="1999" cy="746" r="20.2"/><circle cx="2047" cy="746" r="20.2"/><circle cx="2095" cy="746" r="20.2"/><circle cx="2143" cy="746" r="20.2"/><circle cx="2191" cy="746" r="20.2"/><circle cx="2239" cy="746" r="14.1"/><circle cx="2432" cy="746" r="6.3"/><circle cx="2480" cy="746" r="20.2"/><circle cx="2528" cy="746" r="20.2"/><circle cx="2577" cy="746" r="20.2"/><circle cx="2625" cy="746" r="20.2"/><circle cx="2673" cy="746" r="13.9"/><circle cx="24" cy="795" r="16.7"/><circle cx="72" cy="795" r="20.2"/><circle cx="120" cy="795" r="20.2"/><circle cx="169" cy="795" r="20.2"/><circle cx="217" cy="795" r="19.1"/><circle cx="458" cy="795" r="6.8"/><circle cx="506" cy="795" r="20.2"/><circle cx="554" cy="795" r="20.2"/><circle cx="602" cy="795" r="20.2"/><circle cx="650" cy="795" r="20.2"/><circle cx="698" cy="795" r="20.2"/><circle cx="746" cy="795" r="9.3"/><circle cx="987" cy="795" r="18.0"/><circle cx="1035" cy="795" r="20.2"/><circle cx="1084" cy="795" r="20.2"/><circle cx="1132" cy="795" r="20.2"/><circle cx="1180" cy="795" r="17.7"/><circle cx="1517" cy="795" r="16.8"/><circle cx="1565" cy="795" r="20.2"/><circle cx="1613" cy="795" r="20.2"/><circle cx="1662" cy="795" r="20.2"/><circle cx="1710" cy="795" r="18.9"/><circle cx="1951" cy="795" r="7.2"/><circle cx="1999" cy="795" r="20.2"/><circle cx="2047" cy="795" r="20.2"/><circle cx="2095" cy="795" r="20.2"/><circle cx="2143" cy="795" r="20.2"/><circle cx="2191" cy="795" r="20.2"/><circle cx="2239" cy="795" r="8.9"/><circle cx="2480" cy="795" r="18.1"/><circle cx="2528" cy="795" r="20.2"/><circle cx="2577" cy="795" r="20.2"/><circle cx="2625" cy="795" r="20.2"/><circle cx="2673" cy="795" r="17.6"/><circle cx="24" cy="843" r="17.7"/><circle cx="72" cy="843" r="18.4"/><circle cx="120" cy="843" r="18.4"/><circle cx="169" cy="843" r="18.4"/><circle cx="217" cy="843" r="14.5"/><circle cx="506" cy="843" r="16.8"/><circle cx="554" cy="843" r="18.4"/><circle cx="602" cy="843" r="18.4"/><circle cx="650" cy="843" r="18.4"/><circle cx="698" cy="843" r="17.8"/><circle cx="987" cy="843" r="14.3"/><circle cx="1035" cy="843" r="20.2"/><circle cx="1084" cy="843" r="20.2"/><circle cx="1132" cy="843" r="20.2"/><circle cx="1180" cy="843" r="20.1"/><circle cx="1517" cy="843" r="19.7"/><circle cx="1565" cy="843" r="20.2"/><circle cx="1613" cy="843" r="20.2"/><circle cx="1662" cy="843" r="20.2"/><circle cx="1710" cy="843" r="15.4"/><circle cx="1999" cy="843" r="17.0"/><circle cx="2047" cy="843" r="18.4"/><circle cx="2095" cy="843" r="18.4"/><circle cx="2143" cy="843" r="18.4"/><circle cx="2191" cy="843" r="17.6"/><circle cx="2480" cy="843" r="13.4"/><circle cx="2528" cy="843" r="18.4"/><circle cx="2577" cy="843" r="18.4"/><circle cx="2625" cy="843" r="18.4"/><circle cx="2673" cy="843" r="18.2"/><circle cx="987" cy="891" r="9.1"/><circle cx="1035" cy="891" r="20.2"/><circle cx="1084" cy="891" r="20.2"/><circle cx="1132" cy="891" r="20.2"/><circle cx="1180" cy="891" r="20.2"/><circle cx="1228" cy="891" r="11.9"/><circle cx="1469" cy="891" r="10.4"/><circle cx="1517" cy="891" r="20.2"/><circle cx="1565" cy="891" r="20.2"/><circle cx="1613" cy="891" r="20.2"/><circle cx="1662" cy="891" r="20.2"/><circle cx="1710" cy="891" r="10.7"/><circle cx="1035" cy="939" r="19.2"/><circle cx="1084" cy="939" r="20.2"/><circle cx="1132" cy="939" r="20.2"/><circle cx="1180" cy="939" r="20.2"/><circle cx="1228" cy="939" r="16.2"/><circle cx="1469" cy="939" r="15.2"/><circle cx="1517" cy="939" r="20.2"/><circle cx="1565" cy="939" r="20.2"/><circle cx="1613" cy="939" r="20.2"/><circle cx="1662" cy="939" r="19.8"/><circle cx="1035" cy="987" r="15.9"/><circle cx="1084" cy="987" r="20.2"/><circle cx="1132" cy="987" r="20.2"/><circle cx="1180" cy="987" r="20.2"/><circle cx="1228" cy="987" r="19.4"/><circle cx="1469" cy="987" r="18.7"/><circle cx="1517" cy="987" r="20.2"/><circle cx="1565" cy="987" r="20.2"/><circle cx="1613" cy="987" r="20.2"/><circle cx="1662" cy="987" r="16.8"/><circle cx="1035" cy="1035" r="11.5"/><circle cx="1084" cy="1035" r="20.2"/><circle cx="1132" cy="1035" r="20.2"/><circle cx="1180" cy="1035" r="20.2"/><circle cx="1228" cy="1035" r="20.2"/><circle cx="1276" cy="1035" r="9.5"/><circle cx="1421" cy="1035" r="7.7"/><circle cx="1469" cy="1035" r="20.2"/><circle cx="1517" cy="1035" r="20.2"/><circle cx="1565" cy="1035" r="20.2"/><circle cx="1613" cy="1035" r="20.2"/><circle cx="1662" cy="1035" r="12.8"/><circle cx="1084" cy="1084" r="20.0"/><circle cx="1132" cy="1084" r="20.2"/><circle cx="1180" cy="1084" r="20.2"/><circle cx="1228" cy="1084" r="20.2"/><circle cx="1276" cy="1084" r="14.5"/><circle cx="1421" cy="1084" r="13.4"/><circle cx="1469" cy="1084" r="20.2"/><circle cx="1517" cy="1084" r="20.2"/><circle cx="1565" cy="1084" r="20.2"/><circle cx="1613" cy="1084" r="20.2"/><circle cx="1662" cy="1084" r="6.8"/><circle cx="1084" cy="1132" r="17.4"/><circle cx="1132" cy="1132" r="20.2"/><circle cx="1180" cy="1132" r="20.2"/><circle cx="1228" cy="1132" r="20.2"/><circle cx="1276" cy="1132" r="18.1"/><circle cx="1421" cy="1132" r="17.3"/><circle cx="1469" cy="1132" r="20.2"/><circle cx="1517" cy="1132" r="20.2"/><circle cx="1565" cy="1132" r="20.2"/><circle cx="1613" cy="1132" r="18.3"/><circle cx="1084" cy="1180" r="13.5"/><circle cx="1132" cy="1180" r="20.2"/><circle cx="1180" cy="1180" r="20.2"/><circle cx="1228" cy="1180" r="20.2"/><circle cx="1276" cy="1180" r="20.2"/><circle cx="1324" cy="1180" r="6.5"/><circle cx="1421" cy="1180" r="20.0"/><circle cx="1469" cy="1180" r="20.2"/><circle cx="1517" cy="1180" r="20.2"/><circle cx="1565" cy="1180" r="20.2"/><circle cx="1613" cy="1180" r="14.6"/><circle cx="1084" cy="1228" r="7.9"/><circle cx="1132" cy="1228" r="20.2"/><circle cx="1180" cy="1228" r="20.2"/><circle cx="1228" cy="1228" r="20.2"/><circle cx="1276" cy="1228" r="20.2"/><circle cx="1324" cy="1228" r="12.7"/><circle cx="1373" cy="1228" r="11.4"/><circle cx="1421" cy="1228" r="20.2"/><circle cx="1469" cy="1228" r="20.2"/><circle cx="1517" cy="1228" r="20.2"/><circle cx="1565" cy="1228" r="20.2"/><circle cx="1613" cy="1228" r="9.7"/><circle cx="1132" cy="1276" r="18.7"/><circle cx="1180" cy="1276" r="20.2"/><circle cx="1228" cy="1276" r="20.2"/><circle cx="1276" cy="1276" r="20.2"/><circle cx="1324" cy="1276" r="16.8"/><circle cx="1373" cy="1276" r="15.8"/><circle cx="1421" cy="1276" r="20.2"/><circle cx="1469" cy="1276" r="20.2"/><circle cx="1517" cy="1276" r="20.2"/><circle cx="1565" cy="1276" r="19.5"/><circle cx="1132" cy="1324" r="15.2"/><circle cx="1180" cy="1324" r="20.2"/><circle cx="1228" cy="1324" r="20.2"/><circle cx="1276" cy="1324" r="20.2"/><circle cx="1324" cy="1324" r="19.9"/><circle cx="1373" cy="1324" r="19.6"/><circle cx="1421" cy="1324" r="20.2"/><circle cx="1469" cy="1324" r="20.2"/><circle cx="1517" cy="1324" r="20.2"/><circle cx="1565" cy="1324" r="16.2"/><circle cx="1132" cy="1373" r="10.6"/><circle cx="1180" cy="1373" r="20.2"/><circle cx="1228" cy="1373" r="20.2"/><circle cx="1276" cy="1373" r="20.2"/><circle cx="1324" cy="1373" r="20.2"/><circle cx="1373" cy="1373" r="20.2"/><circle cx="1421" cy="1373" r="20.2"/><circle cx="1469" cy="1373" r="20.2"/><circle cx="1517" cy="1373" r="20.2"/><circle cx="1565" cy="1373" r="12.0"/><circle cx="1180" cy="1421" r="19.8"/><circle cx="1228" cy="1421" r="20.2"/><circle cx="1276" cy="1421" r="20.2"/><circle cx="1324" cy="1421" r="20.2"/><circle cx="1373" cy="1421" r="20.2"/><circle cx="1421" cy="1421" r="20.2"/><circle cx="1469" cy="1421" r="20.2"/><circle cx="1517" cy="1421" r="20.1"/><circle cx="1180" cy="1469" r="16.9"/><circle cx="1228" cy="1469" r="19.0"/><circle cx="1276" cy="1469" r="16.0"/><circle cx="1324" cy="1469" r="14.2"/><circle cx="1373" cy="1469" r="14.2"/><circle cx="1421" cy="1469" r="15.9"/><circle cx="1469" cy="1469" r="18.9"/><circle cx="1517" cy="1469" r="17.8"/><circle cx="1180" cy="1517" r="5.8"/><circle cx="1517" cy="1517" r="6.1"/><circle cx="987" cy="1854" r="15.6"/><circle cx="1035" cy="1854" r="19.1"/><circle cx="1084" cy="1854" r="19.1"/><circle cx="1132" cy="1854" r="19.1"/><circle cx="1180" cy="1854" r="19.1"/><circle cx="1228" cy="1854" r="16.0"/><circle cx="1469" cy="1854" r="15.1"/><circle cx="1517" cy="1854" r="19.1"/><circle cx="1565" cy="1854" r="19.1"/><circle cx="1613" cy="1854" r="19.1"/><circle cx="1662" cy="1854" r="19.1"/><circle cx="1710" cy="1854" r="16.5"/><circle cx="987" cy="1902" r="15.2"/><circle cx="1035" cy="1902" r="20.2"/><circle cx="1084" cy="1902" r="20.2"/><circle cx="1132" cy="1902" r="20.2"/><circle cx="1180" cy="1902" r="20.2"/><circle cx="1228" cy="1902" r="19.9"/><circle cx="1276" cy="1902" r="8.7"/><circle cx="1421" cy="1902" r="7.5"/><circle cx="1469" cy="1902" r="19.6"/><circle cx="1517" cy="1902" r="20.2"/><circle cx="1565" cy="1902" r="20.2"/><circle cx="1613" cy="1902" r="20.2"/><circle cx="1662" cy="1902" r="20.2"/><circle cx="1710" cy="1902" r="16.2"/><circle cx="987" cy="1951" r="11.1"/><circle cx="1035" cy="1951" r="20.2"/><circle cx="1084" cy="1951" r="20.2"/><circle cx="1132" cy="1951" r="20.2"/><circle cx="1180" cy="1951" r="20.2"/><circle cx="1228" cy="1951" r="20.2"/><circle cx="1276" cy="1951" r="19.8"/><circle cx="1324" cy="1951" r="16.1"/><circle cx="1373" cy="1951" r="15.9"/><circle cx="1421" cy="1951" r="19.6"/><circle cx="1469" cy="1951" r="20.2"/><circle cx="1517" cy="1951" r="20.2"/><circle cx="1565" cy="1951" r="20.2"/><circle cx="1613" cy="1951" r="20.2"/><circle cx="1662" cy="1951" r="20.2"/><circle cx="1710" cy="1951" r="12.4"/><circle cx="1035" cy="1999" r="18.8"/><circle cx="1084" cy="1999" r="20.2"/><circle cx="1132" cy="1999" r="20.2"/><circle cx="1180" cy="1999" r="20.2"/><circle cx="1228" cy="1999" r="20.2"/><circle cx="1276" cy="1999" r="20.2"/><circle cx="1324" cy="1999" r="20.2"/><circle cx="1373" cy="1999" r="20.2"/><circle cx="1421" cy="1999" r="20.2"/><circle cx="1469" cy="1999" r="20.2"/><circle cx="1517" cy="1999" r="20.2"/><circle cx="1565" cy="1999" r="20.2"/><circle cx="1613" cy="1999" r="20.2"/><circle cx="1662" cy="1999" r="19.3"/><circle cx="1035" cy="2047" r="10.5"/><circle cx="1084" cy="2047" r="20.1"/><circle cx="1132" cy="2047" r="20.2"/><circle cx="1180" cy="2047" r="20.2"/><circle cx="1228" cy="2047" r="20.2"/><circle cx="1276" cy="2047" r="20.2"/><circle cx="1324" cy="2047" r="20.2"/><circle cx="1373" cy="2047" r="20.2"/><circle cx="1421" cy="2047" r="20.2"/><circle cx="1469" cy="2047" r="20.2"/><circle cx="1517" cy="2047" r="20.2"/><circle cx="1565" cy="2047" r="20.2"/><circle cx="1613" cy="2047" r="20.2"/><circle cx="1662" cy="2047" r="11.7"/><circle cx="1084" cy="2095" r="12.6"/><circle cx="1132" cy="2095" r="20.1"/><circle cx="1180" cy="2095" r="20.2"/><circle cx="1228" cy="2095" r="20.2"/><circle cx="1276" cy="2095" r="20.2"/><circle cx="1324" cy="2095" r="20.2"/><circle cx="1373" cy="2095" r="20.2"/><circle cx="1421" cy="2095" r="20.2"/><circle cx="1469" cy="2095" r="20.2"/><circle cx="1517" cy="2095" r="20.2"/><circle cx="1565" cy="2095" r="20.2"/><circle cx="1613" cy="2095" r="13.6"/><circle cx="1132" cy="2143" r="9.8"/><circle cx="1180" cy="2143" r="18.3"/><circle cx="1228" cy="2143" r="20.2"/><circle cx="1276" cy="2143" r="20.2"/><circle cx="1324" cy="2143" r="20.2"/><circle cx="1373" cy="2143" r="20.2"/><circle cx="1421" cy="2143" r="20.2"/><circle cx="1469" cy="2143" r="20.2"/><circle cx="1517" cy="2143" r="18.7"/><circle cx="1565" cy="2143" r="10.7"/></svg></div>
+  <div class="g12"><p class="copy">© 2026 Minna-Maaria Åberg</p></div>
+</footer>
+
+<style>
+html.js .media[data-dots]>img{opacity:0;transition:opacity 1.3s ease,transform 1.6s var(--ease)}
+html.js .media.shown>img{opacity:1}
+.chero .media>img,.nohalf>img{opacity:1!important}
+.media canvas.ht{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;transition:opacity .9s ease}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const T=(en,fi)=>`<span lang="en">${en}</span><span lang="fi">${fi}</span>`;
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const strip=h=>h.replace(/<[^>]+>/g,'');
+
+const items=[
+ {id:'temple',n:'Lukhang Temple',t:T('Meditation through modelling.','Meditaatiota mallintamalla.'),img:'temple-top',hero:'temple-hero',u:'lukhang-temple',
+  dis:[T('3D modelling, Blender','3D-mallinnus, Blender'),T('Rendering, Octane','Renderöinti, Octane'),T('3D print preparation','3D-tulostuksen valmistelu'),T('Exhibition','Näyttely')],
+  intro:T('A detailed 3D model of the Lukhang Temple, the "secret temple" of the fifth Dalai Lama on an island in a lake behind the Potala in Lhasa. Minna-Maaria was invited to design and model it for an exhibition at MACO, the Museum of Oriental Art and Culture in Arcidosso, Italy, where it was 3D printed and shown.','Yksityiskohtainen 3D-malli Lukhang-temppelistä, viidennen Dalai Laman "salaisesta temppelistä" järven saarella Lhasan Potala-palatsin takana. Minna-Maaria kutsuttiin suunnittelemaan ja mallintamaan se MACO-museon (Museum of Oriental Art and Culture) näyttelyyn Italian Arcidossoon, jossa malli 3D-tulostettiin ja asetettiin esille.'),
+  gal:[['temple-close','full'],['temple-exhib','half'],['temple-exhib2','half']],
+  sec:[[T('Modelling by eye','Mallinnettu silmällä'),T('There were no structural drawings or floor plans. The model was built from historical texts, photographs of the temple and a 2D image of its fine details.','Rakennepiirustuksia tai pohjapiirroksia ei ollut. Malli rakentui historiallisista teksteistä, temppelin valokuvista ja yhdestä yksityiskohtia näyttävästä 2D-kuvasta.'),T('Every roof edge, pillar and railing was modelled by eye in Blender, until the model held thousands of parts. The aim was a print accurate enough to bring the temple to life for every visitor.','Jokainen räystäs, pilari ja kaide mallinnettiin silmämääräisesti Blenderissä, kunnes malli koostui tuhansista osista. Tavoitteena oli niin tarkka tuloste, että temppeli heräisi eloon jokaiselle kävijälle.')],
+       [T('Meditation','Meditaatio'),T('"There is no greater honour for a 3D modeller than to be invited to model a temple that needs to be seen and digitalised for the modern age."','"Kolmiulotteiselle mallintajalle ei ole suurempaa kunniaa kuin tulla kutsutuksi mallintamaan temppeli, jonka täytyy tulla nähdyksi ja digitalisoiduksi nykyaikaa varten."'),T('The slow, repetitive work became a practice of its own: hours of attention to proportion and detail, part by part, in the same spirit in which the temple was once built.','Hitaasta ja toistuvasta työstä tuli oma harjoituksensa: tunteja keskittymistä mittasuhteisiin ja yksityiskohtiin osa kerrallaan, samassa hengessä, jossa temppeli aikanaan rakennettiin.')],
+       [T('From pixels to print','Pikseleistä tulosteeksi'),T('Rendered with Octane, the model was converted into an Autodesk Fusion file and printed in Italy by Cruzio Aloisi.','Octanella renderöity malli muunnettiin Autodesk Fusion -tiedostoksi ja tulostettiin Italiassa, tulostuksen teki Cruzio Aloisi.'),T('Thanks to Dorzho Dugarov and museum director Alex Siedlecki for the invitation, and to curator Jakob Winkler for the exhibition.','Kiitos Dorzho Dugaroville ja museonjohtaja Alex Siedleckille kutsusta sekä kuraattori Jakob Winklerille näyttelystä.')]],
+  stat:['1000s',T('of parts, every one modelled by eye from photographs.','osaa, jokainen mallinnettu silmämääräisesti valokuvien pohjalta.')]},
+ {id:'fair-factory',n:'Fair Factory',t:T('Exhibition spaces that stop people in the aisle.','Messuosastoja, jotka pysäyttävät ohikulkijan.'),img:'expo',
+  dis:[T('Marketing strategy','Markkinointistrategia'),T('Exhibition design','Messumuotoilu'),T('Websites','Verkkosivut'),T('Sales materials','Myyntimateriaalit'),T('Analytics','Analytiikka')],
+  intro:T('Fair Factory designs and builds exhibitions, events and custom furniture in Helsinki and Vantaa. As its only marketer and one of its designers, Minna-Maaria shapes both what clients see on the stand and how they find the company in the first place.','Fair Factory suunnittelee ja rakentaa messuja, tapahtumia ja mittatilauskalusteita Helsingissä ja Vantaalla. Yrityksen ainoana markkinoijana ja yhtenä muotoilijoista Minna-Maaria vaikuttaa sekä siihen, mitä asiakkaat näkevät osastolla, että siihen, miten he löytävät yrityksen.'),
+  sec:[[T('Spaces','Tilat'),T('Dozens of trade fair areas designed, from the first concept render to production drawings for the workshop in Vantaa.','Kymmeniä messualueita suunniteltuna ensimmäisestä konseptikuvasta tuotantokuviin Vantaan verstaalle.'),T('Every stand starts from the client\'s goal on the fair floor: who should stop, what they should remember and what they should do next.','Jokainen osasto lähtee asiakkaan tavoitteesta messulattialla: kenen pitää pysähtyä, mitä hänen pitää muistaa ja mitä hänen pitää tehdä seuraavaksi.')],
+       [T('Marketing','Markkinointi'),T('New websites, a completely new pitch deck, Google Analytics in place and a marketing annual plan reviewed with the owners.','Uudet verkkosivut, kokonaan uusi myyntiesitys, Google Analytics käyttöön ja omistajien kanssa läpikäyty markkinoinnin vuosikello.'),T('Together with the owners she chose a marketing partner that now brings in leads.','Omistajien kanssa hän valitsi markkinointikumppanin, joka tuo nyt liidejä.')]],
+  stat:['Dozens',T('of trade fair areas designed and built.','messualuetta suunniteltuna ja rakennettuna.')]},
+ {id:'k-ruoka',n:'Kesko',t:T('Marketing one of Finland\'s biggest grocery apps.','Yhden Suomen suurimman ruokakauppasovelluksen markkinointi.'),word:'Kesko',tone:['#bc002d','#fff'],
+  dis:[T('App marketing','Sovellusmarkkinointi'),T('E-commerce','Verkkokauppa'),T('Content','Sisältö'),'Contentful',T('Training','Koulutus')],
+  intro:T('At Kesko, Minna-Maaria was responsible for the K-Ruoka app in chain marketing and took part in developing the website and e-commerce. Colleagues called her "Madame K-Ruoka app".','Keskolla Minna-Maaria vastasi K-Ruoka-sovelluksesta ketjumarkkinoinnissa ja osallistui verkkosivujen ja verkkokaupan kehittämiseen. Kollegat kutsuivat häntä nimellä "madame K-Ruoka-sovellus".'),
+  sec:[[T('The role','Rooli'),T('Working between chain marketing, development teams and the stores, making sure the app said the right thing to the right customer.','Työtä ketjumarkkinoinnin, kehitystiimien ja kauppojen välissä, jotta sovellus kertoi oikean asian oikealle asiakkaalle.'),T('Planning and producing app and web content in Contentful, steering development priorities from the marketing side and training colleagues.','Sovellus- ja verkkosisältöjen suunnittelu ja tuotanto Contentfulissa, kehityksen painopisteiden ohjaus markkinoinnin näkökulmasta ja kollegoiden kouluttaminen.')],
+       [T('The newsletter','Uutiskirje'),T('For three years she was the only person making the K-Citymarket newsletter, sent to a very large customer base through a customised Adobe Campaign.','Kolmen vuoden ajan hän teki K-Citymarketin uutiskirjettä yksin. Se lähti erittäin suurelle asiakaskunnalle räätälöidyn Adobe Campaignin kautta.'),T('A team in India built the customer segments and offer logic. She owned the content, the sends, the results tracking and the coordination, week after week.','Intiassa toimiva tiimi rakensi asiakassegmentit ja tarjousten logiikan. Hän vastasi sisällöistä, lähetyksistä, tulosseurannasta ja koordinoinnista viikosta toiseen.')],
+       [T('Retail media','Retail media'),T('When Kesko began selling media space on K-Ruoka to major food companies, she produced the content for those media packages.','Kun Kesko alkoi myydä K-Ruoan mediatilaa suurille elintarvikeyrityksille, hän tuotti sisällöt näihin mediapaketteihin.'),'']],
+  stat:['3',T('years as the only person making a national newsletter.','vuotta valtakunnallisen uutiskirjeen ainoana tekijänä.')]},
+ {id:'practical-ai',n:'Practical AI',t:T('AI image production, long before it was everyday.','Tekoälykuvatuotantoa jo ennen kuin se oli arkea.'),img:'mjp',u:'practial-ai-midjourney-projekti',
+  dis:[T('AI image production','Tekoälykuvatuotanto'),T('Campaign visuals','Kampanjavisuaalit'),T('Training','Koulutus')],
+  intro:T('Campaign imagery made with Midjourney, and hands-on training for agency staff on how to use it well.','Kampanjakuvia Midjourneylla sekä käytännön koulutusta toimiston henkilöstölle sen hyvästä käytöstä.')},
+ {id:'k-citymarket',n:'K-Citymarket',t:T('Three years as the sole maker of a national newsletter.','Kolme vuotta valtakunnallisen uutiskirjeen ainoana tekijänä.'),word:T('3 years','3 vuotta'),tone:['#232427','#e8e4dd'],
+  dis:[T('Email marketing','Sähköpostimarkkinointi'),'CRM','Adobe Campaign',T('Results tracking','Tulosseuranta')],
+  intro:T('For three years Minna-Maaria was the only person making the K-Citymarket newsletter, sent to a very large customer base through a customised Adobe Campaign.','Kolmen vuoden ajan Minna-Maaria teki K-Citymarketin uutiskirjettä yksin. Se lähti erittäin suurelle asiakaskunnalle räätälöidyn Adobe Campaignin kautta.'),
+  sec:[[T('The setup','Asetelma'),T('A team in India built the customer segments and the personalised offer logic.','Intiassa toimiva tiimi rakensi asiakassegmentit ja personoitujen tarjousten logiikan.'),T('Minna-Maaria owned the content, the sends, the results tracking and the coordination with the India team, week after week.','Minna-Maaria vastasi sisällöistä, lähetyksistä, tulosseurannasta ja koordinoinnista intialaisen tiimin kanssa viikosta toiseen.')]],
+  stat:['3',T('years as the only person making the newsletter.','vuotta uutiskirjeen ainoana tekijänä.')]},
+ {id:'hyva',n:'HYVÄ',t:T('A solid oak bookshelf, designed and built by hand.','Massiivitamminen kirjahylly, suunniteltu ja tehty käsin.'),img:'hyva',u:'hyva-kirjahylly',
+  dis:[T('Furniture design','Huonekalumuotoilu'),T('Woodwork','Puutyö'),'SolidWorks'],
+  intro:T('A bookshelf in solid oak, from the first sketch to the last joint. Honest material, visible structure, built to outlast trends.','Massiivitamminen kirjahylly ensimmäisestä luonnoksesta viimeiseen liitokseen. Rehellinen materiaali, näkyvä rakenne ja trendejä pidempi käyttöikä.')},
+ {id:'arvo',n:'AR.VO',t:T('Design lead for AR/VR platforms and AR glasses.','Muotoilun vetäjä AR/VR-alustoille ja AR-laseille.'),word:'AR / VR',tone:['#0e0f10','#e8e4dd'],
+  dis:['Design Lead','UI / UX',T('Design system','Designjärjestelmä'),'Figma','Blender'],
+  intro:T('From December 2023 to May 2025, Minna-Maaria led the overall look and UI of AR.VO\'s products, designing for AR/VR platforms and AR glasses in a team of about ten.','Joulukuusta 2023 toukokuuhun 2025 Minna-Maaria johti AR.VO:n tuotteiden kokonaisilmettä ja käyttöliittymää ja suunnitteli AR/VR-alustoille ja AR-laseille noin kymmenen hengen tiimissä.'),
+  sec:[[T('The challenge','Haaste'),T('Interfaces for AR glasses and immersive platforms have few established patterns to lean on.','AR-lasien ja immersiivisten alustojen käyttöliittymille on vain vähän vakiintuneita malleja.'),T('The work ran from the design system to individual screens, in Figma and Blender, with AI as part of the workflow.','Työ ulottui designjärjestelmästä yksittäisiin näkymiin Figmassa ja Blenderissä, ja tekoäly oli osa prosessia.')]],
+  stat:['~10',T('people in the team where she led the product\'s look and UI.','hengen tiimi, jossa hän johti tuotteen ilmettä ja käyttöliittymää.')]},
+ {id:'retail-media',n:'K-Ruoka Retail Media',t:T('Content for media packages sold to the biggest food brands.','Sisältöä suurimmille elintarvikebrändeille myytyihin mediapaketteihin.'),word:'Retail media',tone:['#bc002d','#fff'],
+  dis:['Retail media',T('Content production','Sisällöntuotanto'),'B2B'],
+  intro:T('When Kesko began selling media space on K-Ruoka to major food companies, Minna-Maaria produced the content for those media packages.','Kun Kesko alkoi myydä K-Ruoan mediatilaa suurille elintarvikeyrityksille, Minna-Maaria tuotti sisällöt näihin mediapaketteihin.')},
+ {id:'power',n:T('Power plant','Voimalaitos'),t:T('Energy infrastructure made easy to understand.','Energiainfrastruktuuri helposti ymmärrettävänä.'),img:'power',u:'voimalaitoksen-visualisointi',dis:[T('3D visualisation','3D-visualisointi'),T('Information design','Informaatiomuotoilu')]},
+ {id:'3d',n:T('3D and motion','3D ja liike'),t:T('Form and motion in 3D.','Muotoa ja liikettä 3D:nä.'),img:'anim',u:'3d-design-and-animations',dis:[T('3D design','3D-muotoilu'),T('Animation','Animaatio'),'Blender']},
+ {id:'genie',n:'Modern Genie',t:T('A character design competition entry.','Hahmosuunnittelukilpailun kilpailutyö.'),img:'genie',u:'character-design-cometition-entry',dis:[T('Character design','Hahmosuunnittelu')]},
+ {id:'graphic',n:T('Graphic design','Graafinen suunnittelu'),t:T('Illustration and visual identity.','Kuvitusta ja visuaalista ilmettä.'),img:'graphic',u:'graafinen-muotoilu',dis:[T('Illustration','Kuvitus'),T('Visual identity','Visuaalinen ilme')]},
+ {id:'midjourney',n:'Midjourney',t:T('Early experiments in AI imagery.','Varhaisia kokeiluja tekoälykuvilla.'),img:'mjd',u:'midjourney-design',dis:[T('AI imagery','Tekoälykuvat')]},
+ {id:'kaiku',n:'KAIKU',t:T('A wooden speaker.','Puinen kaiutin.'),img:'kaiku',u:'kaiku-kaiutin',dis:[T('Industrial design','Teollinen muotoilu')]},
+ {id:'stool',n:T('Bent stool','Taivutettu jakkara'),t:T('One bent line, one stool.','Yksi taivutettu linja, yksi jakkara.'),img:'stool',u:'bent-stool',dis:[T('Furniture design','Huonekalumuotoilu')]},
+ {id:'river',n:'River chair',t:T('Angers Brut Design, France.','Angers Brut Design, Ranska.'),img:'river',u:'river-chair-angers-brut-design',dis:[T('Furniture design','Huonekalumuotoilu')]}
+];
+const P='https://mmaberg.myportfolio.com/';
+
+const media=(x,link=true,hero=false)=>{const inner=x.img?`<img src="img/${hero&&x.hero?x.hero:x.img}.webp" alt="" ${hero?'':'loading="lazy"'}>`:`<div class="word" style="background:${x.tone[0]};color:${x.tone[1]}">${x.word}</div>`;
+ return link?`<a class="media grain" href="#p-${x.id}" data-id="${x.id}" ${['temple','hyva','stool','kaiku'].includes(x.id)?'data-dots="1"':''} aria-label="${strip(x.n)}">${inner}<span class="ov">${T('View project →','Katso projekti →')}</span></a>`:`<div class="media grain" id="shot">${inner}</div>`};
+const tile=x=>`<article class="tile fx"><div class="cap"><h2>${x.n}</h2><p>${x.t}</p></div>${media(x)}</article>`;
+
+// grid rows 2,3,2,3...
+const byId=Object.fromEntries(items.map(x=>[x.id,x]));
+// Selected works: only these are linked on the site. The rest of `items` is an archive.
+const selected=['temple','fair-factory','k-ruoka','practical-ai','arvo','hyva'].map(id=>byId[id]);
+const layout=[['temple'],['fair-factory','practical-ai'],['hyva']];
+const rows=layout.map(r=>r.map(id=>byId[id]).filter(Boolean));
+$('work').innerHTML=rows.map(r=>`<div class="wrow c${r.length}">${r.map(tile).join('')}</div>`).join('');
+
+
+const mk=[['k-ruoka',T('App, newsletter and retail media','Sovellus, uutiskirje ja retail media'),T('Grocery retail','Päivittäistavarakauppa')],['arvo',T('Design lead, AR/VR interfaces','Muotoilun vetäjä, AR/VR-käyttöliittymät'),'2023–2025']];
+$('mlist').innerHTML=mk.map(([id,r,y])=>{const x=items.find(i=>i.id===id);return `<a class="mrow fx" href="#p-${id}"><span class="mn">${x.n}</span><span class="mr">${r}</span><span class="my">${y}</span><span class="ma">→</span></a>`}).join('');
+
+// about
+const nums=[[15,'+',T('years in marketing and design','vuotta markkinointia ja muotoilua')],[10,'+',T('years of retail and digital marketing at Kesko','vuotta vähittäiskaupan ja digin markkinointia Keskolla')],[3,'',T('years as sole maker of a national newsletter','vuotta valtakunnallisen uutiskirjeen ainoana tekijänä')],[10,'',T('people in the AR/VR team she led design for','hengen AR/VR-tiimi, jonka muotoilua hän johti')]];
+$('nums').innerHTML=nums.map(n=>`<div><b><span class="cnt" data-n="${n[0]}">0</span>${n[1]}</b><p>${n[2]}</p></div>`).join('');
+const sk=[[T('Marketing','Markkinointi'),T('Strategy and annual planning, retail media, newsletters and CRM, app and e-commerce marketing, analytics, agency partners.','Strategia ja vuosisuunnittelu, retail media, uutiskirjeet ja CRM, sovellus- ja verkkokauppamarkkinointi, analytiikka, toimistokumppanit.')],
+ [T('Design','Muotoilu'),T('UI and UX for AR/VR, exhibition and spatial design, 3D modelling and rendering, furniture, graphic design and pitch decks.','UI ja UX AR/VR-ympäristöihin, messu- ja tilasuunnittelu, 3D-mallinnus ja visualisointi, huonekalut, graafinen suunnittelu ja myyntiesitykset.')],
+ [T('AI in practice','Tekoäly käytännössä'),T('Midjourney since its launch, training agency staff on it, and coding a FAQ page, a website plugin and a software tool with AI.','Midjourney sen julkaisusta asti, toimiston henkilöstön kouluttaminen sen käyttöön sekä UKK-sivun, verkkosivuston lisäosan ja ohjelmistotyökalun koodaaminen tekoälyn avulla.')],
+ [T('Tools','Työkalut'),'Adobe Campaign, Contentful, Liana, Google Analytics, Figma, Adobe CC, Canva, Blender, SolidWorks, 3ds Max, AutoCAD, Rhino, Midjourney, Claude, ChatGPT, Copilot.']];
+$('sk1').innerHTML=sk.slice(0,2).map(s=>`<div style="margin-bottom:24px"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+$('sk2').innerHTML=sk.slice(2).map(s=>`<div style="margin-bottom:24px"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const cv=[[T('Now','Nyt'),'Fair Factory Oy',T('Marketing Manager & Designer','Markkinointipäällikkö ja muotoilija')],['2023–2025','AR.VO','Design Lead'],['','Hill & Knowlton Finland','Art Director'],['2010–','Kesko','Senior Digital Content Specialist'],['2016–2017','Peili Oy',T('Product & Interior Designer','Tuote- ja sisustussuunnittelija')],[T('Ongoing','Käynnissä'),'LAB',T('MA, Design for the Planet','Design for the Planet, maisteri')],['2018','Beaux-arts Angers',T('Erasmus exchange in design','Erasmus-vaihto, muotoilu')],['2014',T('University of Helsinki','Helsingin yliopisto'),T('Master of Food Sciences, marketing','Elintarviketieteiden maisteri, markkinointi')]];
+$('cv').innerHTML=cv.map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span><span>${r[2]}</span></div>`).join('');
+
+// case
+function gallery(g){let h='',pair=[];g.forEach(([f,m])=>{const im=`<div class="media grain gi"><img src="img/${f}.webp" alt="" loading="lazy"></div>`;if(m==='full')h+=`<div class="cimg fx">${im}</div>`;else{pair.push(im);if(pair.length===2){h+=`<div class="cimg two fx">${pair.join('')}</div>`;pair=[]}}});return h}
+function caseHTML(x){
+ const i=selected.indexOf(x),rel=[1,2,3].map(d=>selected[(i+d+selected.length)%selected.length]);
+ return `<section class="chero">${media(x,false,true)}<div class="g12"><h1 class="d split" lang="en">${strip(x.t.split('</span>')[0])}</h1><h1 class="d split" lang="fi">${strip(x.t.split('</span>')[1])}</h1></div></section>
+ <section class="cmeta g12"><div class="dis fx"><h3>${T('Discipline','Osa-alue')}</h3><ul>${(x.dis||[]).map(d=>`<li>${d}</li>`).join('')}</ul></div><p class="nm fx">${x.n}</p><p class="intro fx">${x.intro||x.t}</p></section>
+ ${(x.sec||[]).map((s,j)=>`${j===1&&x.gal?gallery(x.gal):j===1&&x.img&&!x.gal?`<div class="cimg fx">${media(x,false).replace('id="shot"','')}</div>`:''}<section class="csec g12 fx"><h3>${s[0]}</h3><p class="p1">${s[1]}</p><p class="p2">${s[2]}</p></section>`).join('')}
+ ${x.stat?`<div class="cstat fx"><b>${x.stat[0]}</b><p>${x.stat[1]}</p></div>`:''}
+ ${x.u?`<section class="csec g12 fx"><h3>${T('More','Lisää')}</h3><p class="p1">${T('Process images and details on the original portfolio page.','Prosessikuvat ja lisätiedot alkuperäisellä portfoliosivulla.')} <a class="ul" href="${P+x.u}">mmaberg.myportfolio.com →</a></p></section>`:''}
+ <section class="related"><h2 class="d">${T('See more work.','Katso lisää töitä.')}</h2><div class="wrow">${rel.map(tile).join('')}</div></section>`;
+}
+
+// helpers
+function split(root){root.querySelectorAll('.split').forEach(h=>{if(h.dataset.s)return;h.dataset.s=1;h.innerHTML=h.textContent.split(' ').map((w,n)=>`<span class="w"><i style="transition-delay:${n*50}ms">${w}</i></span>`).join(' ')})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+const watch=r=>r.querySelectorAll('.fx,.tile,#mark,.giver').forEach(el=>{if(!el.classList.contains('in'))io.observe(el)});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.n,t0=performance.now(),d=1600;(function f(t){const q=d?Math.min(1,(t-t0)/d):1;el.textContent=Math.round(to*(1-(1-q)**3));if(q<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('.cnt').forEach(c=>cio.observe(c));
+split(document);watch(document);
+const heroIn=el=>setTimeout(()=>el.classList.add('in'),80);
+const hEl=document.querySelector('.hero');function startHero(){heroIn(hEl)}
+
+
+// dot logo: build-up + cursor swell
+{const svg=document.querySelector('#mark svg');const cs=[...svg.querySelectorAll('circle')];const vb=svg.viewBox.baseVal;
+ cs.forEach(c=>{const y=+c.getAttribute('cy');c.style.transitionDelay=((1-y/vb.height)*900+Math.random()*250|0)+'ms'});
+ const pts=cs.map(c=>[+c.getAttribute('cx'),+c.getAttribute('cy')]);let raf=0,mx=-1e4,my=-1e4;
+ svg.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*vb.width;my=(e.clientY-r.top)/r.height*vb.height;if(!raf)raf=requestAnimationFrame(tick)});
+ svg.addEventListener('pointerleave',()=>{mx=my=-1e4;if(!raf)raf=requestAnimationFrame(tick)});
+ const R=vb.width*.09;
+ function tick(){raf=0;cs.forEach((c,i)=>{const d=Math.hypot(pts[i][0]-mx,pts[i][1]-my);const k=d<R?1+.7*(1-d/R)**2:1;c.style.setProperty('--k',k.toFixed(3));if(c.style.transitionDelay!=='0s')c.style.transitionDelay='0s'})}
+}
+
+
+// halftone: shared cell data
+function cellsOf(m){const img=m.querySelector('img');const w=m.clientWidth,h=m.clientHeight;if(!img||!w||!h||!img.naturalWidth)return null;
+ if(m._hc&&m._hc.w===w&&m._hc.h===h)return m._hc;
+ const P=Math.max(3,Math.round(w/230)),cols=Math.ceil(w/P),rows=Math.ceil(h/P);
+ const sc=document.createElement('canvas');sc.width=cols;sc.height=rows;const sx=sc.getContext('2d',{willReadFrequently:true});
+ const ir=img.naturalWidth/img.naturalHeight,br=w/h;let cw=img.naturalWidth,ch=img.naturalHeight,ox=0,oy=0;const op=getComputedStyle(img).objectPosition.split(' ').map(v=>parseFloat(v)/100);
+ if(ir>br){cw=ch*br;ox=(img.naturalWidth-cw)*(isNaN(op[0])?.5:op[0])}else{ch=cw/br;oy=(img.naturalHeight-ch)*(isNaN(op[1])?.5:op[1])}
+ let d;try{sx.drawImage(img,ox,oy,cw,ch,0,0,cols,rows);d=sx.getImageData(0,0,cols,rows).data}catch(e){return null}
+ const dk=true;const cells=[];for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const k=(y*cols+x)*4,r=d[k],g=d[k+1],b=d[k+2],l=(.3*r+.59*g+.11*b)/255;cells.push([x*P+P/2,y*P+P/2,Math.random()<.004?'#bc002d':`rgb(${r},${g},${b})`,(dk?Math.min(1,.1+1.4*l):.18+.82*(1-l))*(.08+1.5*Math.random()**3.2),Math.random()*.35])}
+ return m._hc={w,h,P,cells,bg:dk?'#18191b':'#f3f3f2'}}
+function layer(m){const cv=document.createElement('canvas');cv.className='ht';const dpr=Math.min(1.5,devicePixelRatio||1);cv.width=m.clientWidth*dpr;cv.height=m.clientHeight*dpr;m.appendChild(cv);const c=cv.getContext('2d');c.scale(dpr,dpr);return [cv,c]}
+function halftone(m){
+ if(m.dataset.ht)return;m.dataset.ht=1;const img=m.querySelector('img');if(!img){m.classList.add('shown');return}
+ const go=()=>{const H=cellsOf(m);if(!H){m.classList.add('shown');return}const {w,h,P,cells,bg}=H;const run=m._run||0;const [cv,c]=layer(m);
+  const D=reduce?1300:(m.dataset.dark?3000:2200),t0=performance.now();let shown=false;
+  const ox=[0,w,w/2,0,w][Math.random()*5|0],oy=[0,0,h/2,h,h][Math.random()*5|0],far=Math.hypot(Math.max(ox,w-ox),Math.max(oy,h-oy));
+  const st=cells.map(q=>{const a=Math.random()*6.2832,r=P*(1.5+Math.random()*4);return [Math.cos(a)*r,Math.sin(a)*r,(Math.hypot(q[0]-ox,q[1]-oy)/far)*.55+Math.random()*.12]});
+  const back=x=>{const c1=1.6,c3=c1+1;return 1+c3*(x-1)**3+c1*(x-1)**2};
+  const [cv2,c2]=layer(m);c.fillStyle=bg;c.fillRect(0,0,w,h);const done=new Uint8Array(cells.length);
+  (function f(t){if((m._run||0)!==run){cv.remove();cv2.remove();return}const k=Math.min(1,(t-t0)/D);c2.clearRect(0,0,w,h);
+   const reg=(1-Math.min(1,k/.75))*P*.9;
+   if(reg>.3){c2.globalAlpha=.3*(1-k);c2.fillStyle='#bc002d';c2.beginPath();
+    for(let n=0;n<cells.length;n+=3){const q=cells[n],s0=st[n];const g=Math.max(0,Math.min(1,(k-s0[2])/.38));if(g<=0||q[3]<.4)continue;const e=1-(1-g)**3,x=q[0]+s0[0]*(1-e)+reg,y=q[1]+s0[1]*(1-e)-reg*.6,r=P*.5*q[3]*back(g)*.9;c2.moveTo(x+r,y);c2.arc(x,y,r,0,6.2832)}
+    c2.fill();c2.globalAlpha=1}
+   for(let n=0;n<cells.length;n++){if(done[n])continue;const q=cells[n],s0=st[n];const g=Math.max(0,Math.min(1,(k-s0[2])/.38));if(g<=0)continue;
+    const tc=g>=1?(done[n]=1,c):c2;const e=1-(1-g)**3,sz=Math.max(0,back(g)),r=P*.5*q[3]*sz,x=q[0]+s0[0]*(1-e),y=q[1]+s0[1]*(1-e);tc.fillStyle=q[2];if(r<1.1){tc.fillRect(x-r,y-r,r*2,r*2)}else{tc.beginPath();tc.arc(x,y,r,0,6.2832);tc.fill()}}
+   if(k>.78&&!shown){shown=true;m.classList.add('shown');cv.style.opacity=0;cv2.style.opacity=0}
+   if(k<1)requestAnimationFrame(f);else setTimeout(()=>{cv.remove();cv2.remove()},1000)})(t0)};
+ img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true});
+}
+
+// decode text: glyphs from Japanese, Cyrillic and Nordic alphabets
+const GL='アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワンБГДЖЗИЙЛПФЦЧШЩЭЮЯÅÄÖØÆ·:/_';
+function scramble(el){if(el.dataset.sc)return;el.dataset.sc=1;
+ const nodes=[];const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode())if(n.nodeValue.trim())nodes.push([n,n.nodeValue]);
+ const D=reduce?500:900,t0=performance.now();
+ (function f(t){const k=Math.min(1,(t-t0)/D);for(const [nd,orig] of nodes){let out='';for(let i=0;i<orig.length;i++){const ch=orig[i];const th=(i/Math.max(1,orig.length))*.7;out+=(ch===' '||k>th+.3)?ch:(k>th?GL[(Math.random()*GL.length)|0]:' ')}nd.nodeValue=out}
+  if(k<1)requestAnimationFrame(f);else nodes.forEach(([nd,orig])=>nd.nodeValue=orig)})(t0)}
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){sio.unobserve(e.target);scramble(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+const watchSC=r=>r.querySelectorAll('.insc2,.lbl,.lbl2,.cmeta h3,.csec h3,.wh,.cap h2,.copy,.band small,.dis li,.nav a').forEach(el=>{if(!el.dataset.sc)sio.observe(el)});
+watchSC(document);
+
+const hio=new IntersectionObserver(es=>es.forEach(e=>{const m=e.target;
+ if(e.isIntersecting){if(!m.dataset.ht)halftone(m)}
+ else if(m.dataset.ht&&e.boundingClientRect.height){m._run=(m._run||0)+1;delete m.dataset.ht;m.classList.remove('shown');m.querySelectorAll('canvas.ht').forEach(c=>c.remove())}
+}),{rootMargin:'0px 0px -8% 0px'});
+const watchHT=r=>r.querySelectorAll('.media[data-dots]').forEach(m=>{if(!m.closest('.chero')&&!m.dataset.ht)hio.observe(m)});
+watchHT(document);
+
+
+
+
+
+// frosted glass curtain: slides in beside the face, draggable
+{const im=$('heroimg'),fr=$('frost'),gp=$('grip');let home=0,user=null;
+ const W=()=>fr.parentElement.clientWidth;
+ const calc=()=>{const w=W(),h=fr.parentElement.clientHeight;if(!im.naturalWidth||!w)return w*.4;const ri=im.naturalWidth/im.naturalHeight,ra=w/h;const op=parseFloat(getComputedStyle(im).objectPosition)/100||.5;const sw=ra>ri?1:ra/ri;const ox=(1-sw)*op;return Math.max(w*.35,Math.min(w*.85,(.36-ox)/sw*w))};
+ const set=x=>fr.style.left=Math.max(0,Math.min(W(),x))+'px';
+ const place=()=>{home=calc();set(user==null?home:user*W())};
+ set(W());requestAnimationFrame(()=>requestAnimationFrame(()=>{const go=()=>{place()};im.complete?setTimeout(go,500):im.addEventListener('load',()=>setTimeout(go,500),{once:true})}));
+ addEventListener('resize',()=>{fr.classList.add('drag');place();requestAnimationFrame(()=>fr.classList.remove('drag'))});
+ let dx=0,on=false;
+ gp.addEventListener('pointerdown',e=>{on=true;gp.setPointerCapture(e.pointerId);fr.classList.add('drag');dx=e.clientX-fr.getBoundingClientRect().left;if(lenis)lenis.stop()});
+ gp.addEventListener('pointermove',e=>{if(!on)return;const x=e.clientX-fr.parentElement.getBoundingClientRect().left-dx;set(x)});
+ const end=()=>{if(!on)return;on=false;fr.classList.remove('drag');user=fr.offsetLeft/W();if(lenis)lenis.start()};
+ gp.addEventListener('pointerup',end);gp.addEventListener('pointercancel',end);
+ gp.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();user=(fr.offsetLeft+(e.key==='ArrowLeft'?-1:1)*W()*.08)/W();set(user*W())});
+ gp.addEventListener('dblclick',()=>{user=null;set(home)});}
+startHero();
+// smooth, weighted scrolling
+let lenis=null;if(window.Lenis&&!matchMedia('(hover:none)').matches){lenis=new Lenis({lerp:reduce?.14:.06,wheelMultiplier:.85,touchMultiplier:1.2});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now())}
+const toTop=()=>{lenis?lenis.scrollTo(0,{immediate:true}):scrollTo(0,0)};
+
+
+// grains of sand: single dots drift off the logo and return
+{const mk=$('mark'),cs=[...mk.querySelectorAll('circle')];let on=false,tm=0;
+ new IntersectionObserver(es=>{on=es[0].isIntersecting;if(on&&!tm)tick()}).observe(mk);
+ function tick(){if(!on||!mk.classList.contains('in')){tm=on?setTimeout(tick,600):0;return}
+  for(let i=0;i<3;i++){const c=cs[Math.random()*cs.length|0];if(c._d)continue;c._d=1;
+   const dx=60+Math.random()*260,dy=(Math.random()-.6)*90,d=reduce?7000:5200+Math.random()*3000;
+   const a=c.animate([{translate:'0 0',opacity:1},{translate:`${dx}px ${dy}px`,opacity:0,offset:.55},{translate:'0 0',opacity:0,offset:.7},{translate:'0 0',opacity:1}],{duration:d,easing:'cubic-bezier(.3,.1,.3,1)'});
+   a.onfinish=()=>{c._d=0}}
+  tm=setTimeout(tick,reduce?700:260)}}
+
+
+
+
+// Muodon antaja: strong, silky drift (lerped every frame)
+{const gws=[...document.querySelectorAll('.gw')],cur=gws.map(()=>0),base=[-6,10,0,16,4,20,8];let gmx=0,gtx=0;addEventListener('pointermove',e=>{gtx=e.clientX/innerWidth-.5},{passive:true});
+ (function f(){requestAnimationFrame(f);gmx+=(gtx-gmx)*.05;const box=document.querySelector('.giver');if(!box)return;const r=box.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;
+  const p=(r.top+r.height/2)/innerHeight-.5;gws.forEach((g,i)=>{const tgt=base[i]+p*(i%2?46:-52)+gmx*(i%2?-4:5);cur[i]+=(tgt-cur[i])*.08;g.style.transform=`translate3d(${cur[i].toFixed(2)}vw,0,0)`})})();}
+
+
+// inner parallax: images drift slightly inside their frames while scrolling
+{let els=[];const collect=()=>{els=[...document.querySelectorAll('.view.on .tile .media:not([data-dots])>img,.view.on .cimg .media>img')]};collect();
+ addEventListener('hashchange',()=>setTimeout(collect,100));document.addEventListener('click',()=>setTimeout(collect,400));
+ document.addEventListener('pointermove',e=>{const m=e.target.closest&&e.target.closest('.media');document.querySelectorAll('.media._pan').forEach(x=>{if(x!==m){x.classList.remove('_pan');x._tx=0;x._ty=0}});if(!m||m.dataset.dots||m.classList.contains('heromedia'))return;const r=m.getBoundingClientRect();m.classList.add('_pan');m._tx=((e.clientX-r.left)/r.width-.5)*-3;m._ty=((e.clientY-r.top)/r.height-.5)*-3},{passive:true});
+ (function f(){requestAnimationFrame(f);const H=innerHeight;for(const im of els){const m=im.parentElement,r=m.getBoundingClientRect();if(r.bottom<0||r.top>H)continue;const p=(r.top+r.height/2)/H-.5;im._x=(im._x||0)+((m._tx||0)-(im._x||0))*.08;im._y=(im._y||0)+((m._ty||0)-(im._y||0))*.08;im.style.translate=`${im._x.toFixed(2)}% ${(-p*7+im._y).toFixed(2)}%`}})();}
+
+// router
+let lastTile=null;
+function show(v){document.body.classList.toggle('onabout',v==='about');['home','about','case'].forEach(n=>$('v-'+n).classList.toggle('on',n===v));document.querySelectorAll('.nav a[data-v]').forEach(a=>a.classList.toggle('act',a.dataset.v===v&&v==='about'))}
+function route(){
+ const h=location.hash.slice(1);const x=h.startsWith('p-')&&items.find(i=>'p-'+i.id===h);
+ if(x){$('casebox').innerHTML=caseHTML(x);show('case');toTop();const s=$('shot');if(s)s.style.viewTransitionName='shot';split($('casebox'));watch($('casebox'));watchHT($('casebox'));watchSC($('casebox'));heroIn(document.querySelector('.chero'));return}
+ if(h==='about'){show('about');toTop();$('v-about').querySelectorAll('[data-sc]').forEach(e=>{delete e.dataset.sc});watchSC($('v-about'));return}
+ const wasCase=$('v-case').classList.contains('on');show('home');
+ if(wasCase&&lastTile){lastTile.style.viewTransitionName='shot';lenis?lenis.scrollTo(lastTile,{immediate:true,offset:-innerHeight/4}):lastTile.scrollIntoView({block:'center'})}
+ else if(h){const t=document.getElementById(h);t?(lenis?lenis.scrollTo(t,{immediate:true}):t.scrollIntoView()):toTop()}else toTop();
+}
+function go(fn){if(document.startViewTransition&&!reduce){const v=document.startViewTransition(fn);v.finished.finally(()=>document.querySelectorAll('[style*=view-transition-name]').forEach(e=>e.style.viewTransitionName=''))}else fn()}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');
+ const cur=$('v-case').classList.contains('on')?'case':$('v-about').classList.contains('on')?'about':'home';
+ const target=h.startsWith('#p-')?'case':h==='#about'?'about':h==='#contact'?cur:'home';
+ if(target===cur&&cur!=='case'){if(lenis){e.preventDefault();const t=h==='#top'?0:document.getElementById(h.slice(1));if(t!==null)lenis.scrollTo(t,{duration:1.6})}return}
+ e.preventDefault();
+ if(h==='#contact'){lenis?lenis.scrollTo($('contact'),{duration:1.6}):$('contact').scrollIntoView({behavior:'smooth'});return}
+ if(a.classList.contains('media')){if(cur==='home')lastTile=a;else lastTile=document.querySelector(`#work .media[data-id="${a.dataset.id}"]`);a.style.viewTransitionName='shot'}
+ else if(cur==='case'&&target==='home'){const s=$('shot');if(s)s.style.viewTransitionName='shot'}
+ go(()=>{history.pushState(null,'',h);route()});
+});
+addEventListener('popstate',()=>go(route));
+if(location.hash)route();
+
+// header + parallax
+let lastY=0;const hdr=$('hdr'),hi=document.querySelector('.heromedia');
+addEventListener('scroll',()=>{const y=scrollY;hdr.classList.toggle('hide',y>lastY&&y>240);lastY=y;if(!reduce&&y<innerHeight&&$('v-home').classList.contains('on'))hi.style.translate=`0 ${-y*.18}px`},{passive:true});
+
+// language
+const root=document.documentElement,be=$('b-en'),bf=$('b-fi');
+function setLang(l){document.querySelectorAll('.view.on [data-sc], header [data-sc]').forEach(e=>{delete e.dataset.sc;scramble(e)});root.dataset.lang=l;root.lang=l;be.setAttribute('aria-pressed',l==='en');bf.setAttribute('aria-pressed',l==='fi');try{localStorage.setItem('mina-lang',l)}catch(e){}}
+be.addEventListener('click',()=>setLang('en'));bf.addEventListener('click',()=>setLang('fi'));
+try{const s=localStorage.getItem('mina-lang');if(s)setLang(s)}catch(e){}
+}
+</script>
+<style>::view-transition-group(shot){animation-duration:.95s;animation-timing-function:cubic-bezier(.2,.7,.15,1)}</style>
+</body>
+</html>
