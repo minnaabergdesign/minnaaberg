@@ -193,7 +193,7 @@ else{
  for(const k of['pointerup','pointercancel'])addEventListener(k,e=>{if(e.pointerType!=='mouse')tg=0});document.addEventListener('pointerleave',()=>tg=0);
  let dirty=0;for(const k of['twist','waves','belly']){$(k).addEventListener('input',()=>dirty=1);$(k).addEventListener('change',()=>dirty=2)}
  const ss=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},mixv=(a,b,t)=>a+(b-a)*t;
- (function frame(now){requestAnimationFrame(frame);if(!t0)return;const dt=Math.min(.05,(now-last)/1000);last=now;
+ (function frame(now){requestAnimationFrame(frame);if(!t0)return;const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
   if(dirty&&ready>5){const live=dirty===1;dirty=0;G(S.vessel({live,twist:+$('twist').value,waves:+$('waves').value,belly:+$('belly').value}),5)}
   pos+=(goal-pos)*(quiet?1:1-Math.exp(-dt*6));if(Math.abs(goal-pos)<.0004)pos=goal;
   const i=Math.min(secs.length-2,pos|0),fr=pos-i,A=secs[i],B=secs[i+1],e=ss(.22,.78,fr);

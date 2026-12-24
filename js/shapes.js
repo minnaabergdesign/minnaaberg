@@ -183,7 +183,7 @@ function grains(f,n,floor){
  return{P,N,C,tri,triN,triC,fill:f.fill??.85,crisp:f.crisp??.45}}
 // Turn a photograph into grains on a plane that exactly fills the screen
 function photo(px,iw,ih,crop,hw,hh,cy,n){const P=new Float32Array(n*3),N=new Float32Array(n*3),C=new Uint8Array(n*3);let k=0,miss=0;
- while(k<n){const a=Math.random(),b=Math.random(),x=Math.min(iw-1,(crop[0]+a*crop[2])*iw|0),y=Math.min(ih-1,(crop[1]+b*crop[3])*ih|0),i=(y*iw+x)*4,l=(px[i]*.3+px[i+1]*.59+px[i+2]*.11)/255;
+ while(k<n){const a=Math.random(),b=Math.random(),x=Math.max(0,Math.min(iw-1,(crop[0]+a*crop[2])*iw|0)),y=Math.max(0,Math.min(ih-1,(crop[1]+b*crop[3])*ih|0)),i=(y*iw+x)*4,l=(px[i]*.3+px[i+1]*.59+px[i+2]*.11)/255;
   if(Math.random()>.1+1.1*Math.sqrt(l))continue;
   P[k*3]=(a*2-1)*hw;P[k*3+1]=cy+(1-b*2)*hh;P[k*3+2]=0;for(let j=0;j<3;j++)C[k*3+j]=Math.min(255,px[i+j]*1.12+4);k++}
  return{P,N,C,tri:null}}

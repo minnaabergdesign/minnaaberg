@@ -56,6 +56,7 @@ window.Sand=function(cv,n,floor){
  const at=(P,k,b,size,type,nm)=>{const l=P.a(k);if(l<0)return;gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,size,type,nm,0,0)};
  const api={set(i,g){const o=forms[i];if(o)for(const k of['P','N','C','T','TN','TC'])o[k]&&gl.deleteBuffer(o[k]);forms[i]={P:buf(g.P),N:buf(g.N),C:buf(g.C),T:g.tri&&buf(g.tri),TN:g.tri&&buf(g.triN),TC:g.tri&&buf(g.triC),fill:g.fill,crisp:g.crisp,k:g.tri?g.tri.length/3:0}},
  pic(i,bmp,crop,sandy){let o=pics[i];if(!o){const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,bmp);for(const[k,v]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v);o=pics[i]={x}}o.crop=crop;o.sandy=sandy},
+ free(i){const o=forms[i];if(o)for(const k of['P','N','C','T','TN','TC'])o[k]&&gl.deleteBuffer(o[k]);if(pics[i])gl.deleteTexture(pics[i].x);delete forms[i];delete pics[i]},
  size(){const d=Math.min(2,devicePixelRatio||1),w=cv.clientWidth,h=cv.clientHeight;cv.width=w*d;cv.height=h*d;gl.viewport(0,0,cv.width,cv.height)},
  // f: {a, b, t, yaw, pitch, dist, cy, sx, sy, time, mx, my, touch, calm}
  draw(f){const A=forms[f.a],B=forms[f.b];if(!A||!B)return;const w=cv.width,h=cv.height,as=w/h,F=1/Math.tan(.3);
