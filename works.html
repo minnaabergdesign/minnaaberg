@@ -3,114 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minna-Maaria Åberg, työt</title>
-<meta name="claude:search" content="Bilingual Finnish and English case pages of a designer and marketer. Grains of sand form large photographs or a single word as the visitor scrolls: a 3D modelled temple from three angles, an exhibition stand, a 3D animation, an oak bookshelf, AI images and a portrait. A light section then tells the story of each work, and the page ends with a link to the next one.">
+<title>Työt, Minna-Maaria Åberg</title>
+<meta name="claude:search" content="Bilingual Finnish and English work pages of a designer and marketer in Helsinki. Each page has a title, one large picture, short facts, an introduction, more pictures and a link to the next work. Calm white studio-portfolio layout.">
 <meta name="description" content="Minna-Maaria Åbergin työt: 3D-mallinnus, messuosastot, käyttöliittymät, markkinointi ja huonekalut.">
-<meta name="theme-color" content="#0c0d0f">
-<link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Zen;font-weight:400;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Zen;font-weight:500;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-500-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--bg:#0c0d0f;--ink:#efebe3;--soft:#aaa59c;--red:#d5102f;--pad:clamp(20px,4vw,64px)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Zen,"Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,p{margin:0;font-weight:400}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--soft)}
-a:hover{text-decoration-color:var(--red)}
-:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-html[data-lang=fi] [lang=en],html[data-lang=en] [lang=fi]{display:none}
-#sand{position:fixed;inset:0;width:100%;height:100lvh;display:block}
-body::before{content:"";position:fixed;inset:auto 0 0;height:62vh;background:linear-gradient(transparent,rgba(12,13,15,.86) 78%);z-index:1;pointer-events:none}
-header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);color:#fff;mix-blend-mode:difference}
-header a{text-decoration:none;padding:10px 0}
-header a:hover{text-decoration:underline;text-decoration-color:var(--red)}
-.name{font-weight:500}
-nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
-nav button{all:unset;cursor:pointer;padding:10px 0;min-width:28px;text-align:center}
-nav button:focus-visible{outline:2px solid var(--ink)}
-main{position:relative;z-index:2}
-section{height:190svh;pointer-events:none}
-.t{position:sticky;top:0;height:100svh;padding:88px var(--pad) max(36px,6svh);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px}
-.t>*{pointer-events:auto;text-shadow:0 0 22px var(--bg)}
-.off>*{pointer-events:none}
-h1,h2{font-weight:500;text-wrap:balance}
-h1{font-size:clamp(46px,8.4vw,132px);line-height:.96;letter-spacing:-.05em;max-width:8em}
-h2{font-size:clamp(38px,5.4vw,84px);line-height:1;letter-spacing:-.045em;max-width:9.5em}
-.t .n{font-size:clamp(18px,1.6vw,23px);font-weight:500}
-.t p{max-width:30em;font-size:clamp(17px,1.35vw,20px)}
-body::after{content:"";position:fixed;inset:0 0 auto;height:130px;background:linear-gradient(rgba(12,13,15,.92),rgba(12,13,15,.8) 45%,transparent);z-index:1;pointer-events:none}
-h1{font-size:clamp(44px,6.4vw,104px);max-width:7.4em}
-.soft{color:var(--soft)}
-.links{display:flex;flex-wrap:wrap;gap:4px 28px}.links a{padding:8px 0}
-.flat #sand{display:none}.flat section{height:auto!important}.flat .t{position:static;height:auto}
-@media(max-width:480px){header{font-size:15px}}
-section:last-of-type{height:150svh}
-section:only-of-type{height:130svh}
-#story{position:relative;background:#e9e5dd;color:#141416;padding:clamp(80px,11vw,170px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(56px,8vw,120px) clamp(12px,1.6vw,24px)}
-#story :focus-visible{outline-color:#141416}
-.facts{grid-column:span 4;margin:0;padding:.35em 0 0;list-style:none}
-.intro{grid-column:span 8;font-size:clamp(25px,2.9vw,44px);line-height:1.18;letter-spacing:-.03em;text-wrap:pretty}
-figure{margin:0;overflow:hidden}figure img{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover}
-.full{grid-column:1/-1}.side{grid-column:span 7}.beside{grid-column:span 5;align-self:end}
-.row{grid-column:1/-1;display:grid;grid-template-columns:subgrid;border-top:1px solid #141416;padding-top:20px;row-gap:16px}
-.row+.row{margin-top:calc(-1*clamp(16px,3.6vw,56px))}
-h3{margin:0;font-weight:500;font-size:clamp(24px,2.1vw,32px);line-height:1.1;letter-spacing:-.03em}
-.row h3{grid-column:span 4}.txt{grid-column:span 8;display:grid;gap:1em;max-width:38em}
-.beside h3{margin-bottom:16px}.beside p+p{margin-top:1em}
-blockquote{grid-column:1/-1;margin:0;font-size:clamp(30px,4.6vw,72px);font-weight:500;line-height:1.06;letter-spacing:-.045em;max-width:17em;text-wrap:balance}
-.cv{grid-column:span 8;margin:0}.cv div{display:grid;grid-template-columns:2fr 3fr 4fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid #b9b4aa}.cv div:first-child{padding-top:0}
-#next{position:relative;background:var(--bg);padding:clamp(80px,11vw,170px) var(--pad) 32px}
-#next h2{max-width:none;font-size:clamp(46px,8.4vw,132px);line-height:.98;margin:10px 0 14px}
-#next h2 a{text-decoration:none}#next h2 a:hover{color:#ff4a62}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;margin-top:clamp(96px,14vw,220px);padding-top:20px;border-top:1px solid #34353a}
-.foot p{max-width:26em;padding:8px 0}
-.flat .t{background:linear-gradient(transparent 30%,rgba(12,13,15,.85)),var(--im,none) center/cover;min-height:92svh!important}
-@media(max-width:800px){.facts,.intro,.side,.beside,.row h3,.txt,.cv{grid-column:1/-1}.intro{order:-1}.cv div{grid-template-columns:5.5em 1fr}.cv div>:last-child{grid-column:2}}
-@media(min-width:900px){.about .t{padding-left:54vw}}
-</style>
+<link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<canvas id="sand" aria-hidden="true"></canvas>
 <header>
-  <a class="name" href="index.html">Minna-Maaria Åberg</a>
+  <a href="index.html">Minna-Maaria Åberg</a>
   <nav>
     <a href="index.html#work"><span lang="fi">Työt</span><span lang="en">Work</span></a>
     <a href="#about"><span lang="fi">Minusta</span><span lang="en">About</span></a>
+    <a href="#contact"><span lang="fi">Yhteys</span><span lang="en">Contact</span></a>
     <button id="lang" type="button"><span lang="fi" aria-label="Switch to English">EN</span><span lang="en" aria-label="Vaihda suomeksi">FI</span></button>
   </nav>
 </header>
 <main id="main"></main>
-<noscript><p style="padding:120px 20px">Sivu tarvitsee JavaScriptin. This page needs JavaScript.</p></noscript>
-<script src="js/works.js"></script><script src="js/sand.js"></script><script src="js/stage.js"></script>
+<footer id="contact">
+  <p class="lead"><span lang="fi">Ota yhteyttä</span><span lang="en">Get in touch</span><br><a class="u" href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a></p>
+  <div class="end"><p class="soft"><span lang="fi">Avoin markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.</span><span lang="en">Open to marketing and design leadership roles in Finland and the Nordics.</span></p><p><a class="u" href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a></p></div>
+</footer>
+<noscript><p style="padding:40px 20px">Sivu tarvitsee JavaScriptin. This page needs JavaScript.</p></noscript>
+<script src="js/works.js"></script><script src="js/lang.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),root=document.documentElement,main=$('main');
+const main=document.getElementById('main'),root=document.documentElement;let id='temple';
 const T=v=>typeof v==='string'?v:v[0]===v[1]?v[0]:`<span lang="fi">${v[0]}</span><span lang="en">${v[1]}</span>`;
-const two=(tag,v,c='')=>`<${tag}${c} lang="fi">${v[0]}</${tag}><${tag}${c} lang="en">${v[1]}</${tag}>`;
-let id='temple';
-const setLang=l=>{root.lang=root.dataset.lang=l;const k=l==='fi'?0:1,n=WORKS[id].name[k];document.title=id==='about'?n:n+', Minna-Maaria Åberg';document.querySelectorAll('img[data-fi]').forEach(m=>m.alt=m.dataset[l]);try{localStorage.setItem('mina-lang',l)}catch(e){}};
-let L=null;try{L=localStorage.getItem('mina-lang')}catch(e){}L=L||(/^fi/i.test(navigator.language)?'fi':'en');
-$('lang').addEventListener('click',()=>setLang(root.lang==='fi'?'en':'fi'));
-
-const pic=b=>`<img src="img/${b.img}.webp" alt="" data-fi="${b.alt[0]}" data-en="${b.alt[1]}" loading="lazy" style="--r:${b.r}">`;
-const block=b=>{const ps=(b.p||[]).map(p=>`<p>${T(p)}</p>`).join('');
- if(b.quote)return two('blockquote',b.plain?b.quote:[`”${b.quote[0]}”`,`“${b.quote[1]}”`]);
- if(b.img&&b.h)return`<figure class="side">${pic(b)}</figure><div class="beside"><h3>${T(b.h)}</h3>${ps}</div>`;
- if(b.img)return`<figure class="full">${pic(b)}</figure>`;
- return`<div class="row"><h3>${T(b.h)}</h3>${b.rows?`<div class="cv">${b.rows.map(r=>`<div>${r.map(c=>`<span>${T(c)}</span>`).join('')}</div>`).join('')}</div>`:`<div class="txt">${ps}</div>`}</div>`};
-function page(){const w=WORKS[id],o=WORKS.order,nx=o[(o.indexOf(id)+1)%o.length],N=WORKS[nx];
- main.className=id;
- main.innerHTML=w.stage.map((s,i)=>`<section><div class="t"${s.pic?` style="--im:url(img/${s.pic}.webp)"`:''}>${i?'':`<p class="n">${T(w.name)}</p>`}${two(i?'h2':'h1',s.h,' class="h"')}<p>${T(s.p)}</p></div></section>`).join('')
- +`<div id="story"><ul class="facts">${w.facts.map(f=>`<li>${T(f)}</li>`).join('')}</ul><p class="intro">${T(w.intro)}</p>${w.blocks.map(block).join('')}</div>
- <footer id="next"><p>${T(id==='about'?['Katso työt','See the work']:['Seuraava työ','Next work'])}</p><h2><a href="#p-${nx}">${T(N.name)}</a></h2><p class="soft">${T(N.line)}</p>
- <div class="foot"><p class="soft">${T(['Avoin markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.','Open to marketing and design leadership roles in Finland and the Nordics.'])}</p><div class="links"><a href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a><a href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a></div></div></footer>`;
- setLang(root.dataset.set?root.lang:L);root.dataset.set=1}
-
-const stage=Stage($('sand'));
-const route=()=>{const h=location.hash.slice(1);if(h==='work'){location.replace('index.html#work');return}
- id=h==='about'?h:h.startsWith('p-')&&WORKS.order.includes(h.slice(2))?h.slice(2):'temple';page();scrollTo(0,0);if(stage)stage.open([...main.querySelectorAll('section')].map((el,i)=>({el,s:WORKS[id].stage[i]})),$('story'))};
+const pic=(f,a,lazy=1)=>`<img src="img/${f}.webp" alt="" data-fi="${a[0]}" data-en="${a[1]}"${lazy?' loading="lazy"':''}>`;
+const title=()=>{const n=WORKS[id].name[root.lang==='fi'?0:1];document.title=id==='about'?n:n+', Minna-Maaria Åberg'};
+const page=()=>{const w=WORKS[id],o=WORKS.order,nx=o[(o.indexOf(id)+1)%o.length],N=WORKS[nx],about=id==='about';
+ main.innerHTML=`<h1>${T(w.name)} <span class="soft">${T(w.line)}</span></h1>${w.lead?`<div class="wide${about?' portrait':''}">${pic(w.lead,w.alt,0)}</div>`:''}
+ <div class="info"><ul class="soft">${w.facts.map(f=>`<li>${T(f)}</li>`).join('')}</ul><h2>${T(w.intro)}</h2></div>
+ ${w.pics?`<div class="pics">${w.pics.map(p=>`<figure${p.full?' class="full"':''}>${pic(p.img,p.alt)}${p.cap?`<figcaption class="soft">${T(p.cap)}</figcaption>`:''}</figure>`).join('')}</div>`:''}
+ ${w.text.length?`<div class="part"><span></span><div class="rows">${w.text.map(([h,...p])=>`<div><h3>${T(h)}</h3><div>${p.map(x=>`<p>${T(x)}</p>`).join('')}</div></div>`).join('')}</div></div>`:''}
+ ${w.cv?`<div class="part"><h2>${T(['Kokemus','Experience'])}</h2><div class="rows cv">${w.cv.map(r=>`<div>${r.map((c,i)=>`<span${i===1?'':' class="soft"'}>${T(c)}</span>`).join('')}</div>`).join('')}</div></div>`:''}
+ <div class="next"><p class="soft">${T(about?['Työt','Work']:['Seuraava työ','Next work'])}</p><a href="#p-${nx}"><h2 class="u">${T(N.name)}</h2>${N.lead?pic(N.lead,N.alt):''}</a></div>`;
+ document.querySelector('nav a[href="#about"]').toggleAttribute('aria-current',about);setLang(root.lang)};
+addEventListener('lang',title);
+const route=()=>{const h=location.hash.slice(1);if(h==='contact'&&main.innerHTML)return;if(h==='work'){location.replace('index.html#work');return}
+ const k=h.startsWith('p-')?h.slice(2):h;id=k==='about'||WORKS.order.includes(k)?k:'temple';page();scrollTo(0,0)};
 addEventListener('hashchange',route);route();
-
 }
 </script>
 </body>

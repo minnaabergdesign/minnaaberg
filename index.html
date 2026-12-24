@@ -4,152 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Minna-Maaria Åberg</title>
-<meta name="claude:search" content="A bilingual Finnish and English portfolio home page for a designer and marketer. Grains of sand gather into large photographs of the designer’s own work and crumble from one to the next as the visitor scrolls: a 3D modelled temple, an exhibition stand, a 3D animation and a portrait. Two views are words written in sand. A light grid of selected work follows. Dark, quiet, with one red accent.">
-<meta name="description" content="Minna-Maaria Åberg, muotoilija ja markkinoija, Helsinki. Annan ideoille muodon.">
-<meta name="theme-color" content="#0c0d0f">
-<link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Zen;font-weight:400;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Zen;font-weight:500;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-500-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--bg:#0c0d0f;--ink:#efebe3;--soft:#aaa59c;--red:#d5102f;--pad:clamp(20px,4vw,64px)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Zen,"Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,p{margin:0;font-weight:400}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--soft)}
-a:hover{text-decoration-color:var(--red)}
-:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-html[data-lang=fi] [lang=en],html[data-lang=en] [lang=fi]{display:none}
-#sand{position:fixed;inset:0;width:100%;height:100lvh;display:block}
-body::before{content:"";position:fixed;inset:auto 0 0;height:62vh;background:linear-gradient(transparent,rgba(12,13,15,.86) 78%);z-index:1;pointer-events:none}
-body::after{content:"";position:fixed;inset:0 0 auto;height:130px;background:linear-gradient(rgba(12,13,15,.92),rgba(12,13,15,.8) 45%,transparent);z-index:1;pointer-events:none}
-header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);color:#fff;mix-blend-mode:difference}
-header a{text-decoration:none;padding:10px 0}
-header a:hover{text-decoration:underline;text-decoration-color:var(--red)}
-.name{font-weight:500}
-nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
-nav button{all:unset;cursor:pointer;padding:10px 0;min-width:28px;text-align:center}
-nav button:focus-visible{outline:2px solid var(--ink)}
-main{position:relative;z-index:2}
-section{height:190svh;pointer-events:none}
-#contact{height:100svh}
-.t{position:sticky;top:0;height:100svh;padding:88px var(--pad) max(36px,6svh);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px}
-.t>*{pointer-events:auto;text-shadow:0 0 22px var(--bg)}
-.off>*{pointer-events:none}
-h1,h2{font-weight:500;text-wrap:balance}
-h1{font-size:clamp(46px,8.4vw,132px);line-height:.96;letter-spacing:-.05em;max-width:8em}
-h2{font-size:clamp(38px,5.4vw,84px);line-height:1;letter-spacing:-.045em;max-width:9.5em}
-.t .n{font-size:clamp(18px,1.6vw,23px);font-weight:500}
-#work{position:relative;background:#e9e5dd;color:#141416;padding:clamp(96px,13vw,200px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(56px,8vw,120px) clamp(12px,1.6vw,24px)}
-#work h2{grid-column:1/-1;max-width:none}
-#work a{display:block;text-decoration:none}
-#work b{display:block;font-weight:500}#work a>span:not([lang]){display:block;margin-bottom:12px}
-#work img{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover}
-#work .pic{overflow:hidden}#work img{transition:transform 1.2s cubic-bezier(.16,1,.3,1)}#work a:hover img{transform:scale(1.025)}
-.w12{grid-column:1/-1}.w7{grid-column:span 7}.w5{grid-column:span 5}
-.list{align-self:end;border-top:1px solid #141416}.list a{padding:20px 0;border-bottom:1px solid #141416}
-.list b{font-size:clamp(28px,3vw,46px);line-height:1.05;letter-spacing:-.04em}#work .list b{margin-bottom:6px}
-#work .list a:hover b{color:#bc002d}
-#work :focus-visible{outline-color:#141416}
-@media(max-width:800px){.w7,.w5{grid-column:1/-1}}
-.t p{max-width:30em;font-size:clamp(17px,1.35vw,20px)}
-.soft{color:var(--soft)}
-.links{display:flex;flex-wrap:wrap;gap:4px 28px}.links a{padding:8px 0}
-.flat #sand{display:none}.flat section{height:auto}.flat .t{position:static;height:auto;min-height:60svh}
-.flat .t{background:linear-gradient(transparent 30%,rgba(12,13,15,.85)),var(--im,none) center/cover}.flat #top .t{min-height:100svh}
-@media(max-width:480px){header{font-size:15px}}
-@media(min-width:900px){#me .t{padding-left:54vw}}
-@media(prefers-reduced-motion:reduce){#work img{transition:none}}
-</style>
+<meta name="claude:search" content="A bilingual Finnish and English portfolio of a designer and marketer in Helsinki. White, calm studio-style page: a one-line introduction, a large photograph of a 3D modelled temple that gathers briefly from grains of sand, a two-column grid of selected work, a list of marketing and interface work, services and contact details.">
+<meta name="description" content="Minna-Maaria Åberg, muotoilija ja markkinoija Helsingistä. 3D-mallit, tilat, käyttöliittymät ja verkkotuotteet.">
+<link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<canvas id="sand" aria-hidden="true"></canvas>
 <header>
-  <a class="name" href="#top">Minna-Maaria Åberg</a>
+  <a href="#top">Minna-Maaria Åberg</a>
   <nav>
     <a href="#work"><span lang="fi">Työt</span><span lang="en">Work</span></a>
     <a href="works.html#about"><span lang="fi">Minusta</span><span lang="en">About</span></a>
+    <a href="#contact"><span lang="fi">Yhteys</span><span lang="en">Contact</span></a>
     <button id="lang" type="button"><span lang="fi" aria-label="Switch to English">EN</span><span lang="en" aria-label="Vaihda suomeksi">FI</span></button>
   </nav>
 </header>
-<main>
-<section id="top" data-s='{"pic":"temple-hero","x":0.5,"sandy":-0.42}'><div class="t" style="--im:url(img/temple-hero.webp)">
-  <h1 lang="fi">Annan ideoille muodon.</h1><h1 lang="en">I give ideas a form.</h1>
-  <p lang="fi">Muotoilija ja markkinoija Helsingistä.</p><p lang="en">Designer and marketer, Helsinki.</p>
-</div></section>
-<section id="temple" data-s='{"pic": "temple-close", "x": 0.6, "air": 1.12, "sandy": -0.5}'><div class="t" style="--im:url(img/temple-close.webp)">
-  <p class="n"><span lang="fi">Lukhang-temppeli</span><span lang="en">Lukhang Temple</span></p>
-  <h2 lang="fi">Mallinnettu silmällä.</h2><h2 lang="en">Modelled by eye.</h2>
-  <p lang="fi">Piirustuksia ei ollut. Oli vanhoja tekstejä, valokuvia ja tuhansia osia. Malli tulostettiin MACO-museon näyttelyyn Italiaan.</p>
-  <p lang="en">There were no drawings. There were old texts, photographs and thousands of parts. The model was printed for an exhibition at the MACO museum in Italy.</p>
-  <a href="works.html#p-temple"><span lang="fi">Katso temppeli</span><span lang="en">See the temple</span></a>
-</div></section>
-<section id="stand" data-s='{"pic": "expo", "fit": "whole", "sandy": -1}'><div class="t" style="--im:url(img/expo.webp)">
-  <p class="n">Fair Factory</p>
-  <h2 lang="fi">Osastoja, joille pysähdytään.</h2><h2 lang="en">Stands that make people stop.</h2>
-  <p lang="fi">Kenen pitää pysähtyä, ja mitä hänen pitää muistaa? Suunnittelen osaston ensimmäisestä luonnoksesta tuotantokuviin.</p>
-  <p lang="en">Who should stop, and what should they remember? I design the stand from the first sketch to production drawings.</p>
-  <a href="works.html#p-fair-factory"><span lang="fi">Katso osastot</span><span lang="en">See the stands</span></a>
-</div></section>
-<section id="arvo" data-s='{"word": "AR / VR"}'><div class="t">
-  <p class="n">AR.VO</p>
-  <h2 lang="fi">Käyttöliittymä suoraan silmien edessä.</h2><h2 lang="en">An interface right before your eyes.</h2>
-  <p lang="fi">AR-laseille oli vain vähän valmiita malleja. Johdin tuotteiden ilmettä ja käyttöliittymämuotoilua.</p>
-  <p lang="en">AR glasses had few patterns to follow. I led the look and the interface design of the products.</p>
-  <a href="works.html#p-arvo"><span lang="fi">Lue roolistani</span><span lang="en">Read about my role</span></a>
-</div></section>
-<section id="form" data-s='{"pic": "anim", "x": 0.55, "sandy": -0.7}'><div class="t" style="--im:url(img/anim.webp)">
-  <p class="n"><span lang="fi">3D ja liike</span><span lang="en">3D and motion</span></p>
-  <h2 lang="fi">Muotoa ja liikettä.</h2><h2 lang="en">Form and motion.</h2>
-  <p lang="fi">Mallinnan esineitä, tiloja ja hahmoja, myös parametrisesti.</p>
-  <p lang="en">I model objects, spaces and characters, parametrically too.</p>
-  <a href="works.html#p-3d"><span lang="fi">Katso 3D-työt</span><span lang="en">See the 3D work</span></a>
-</div></section>
-<section id="kesko" data-s='{"word": "K-Ruoka"}'><div class="t">
-  <p class="n">Kesko</p>
-  <h2 lang="fi">Ruokakauppa taskussa.</h2><h2 lang="en">A grocery store in your pocket.</h2>
-  <p lang="fi">Vastasin K-Ruoka-sovelluksesta ketjumarkkinoinnissa ja tein kolme vuotta yksin K-Citymarketin uutiskirjettä.</p>
-  <p lang="en">I was responsible for the K-Ruoka app in chain marketing, and for three years I made the K-Citymarket newsletter on my own.</p>
-  <a href="works.html#p-k-ruoka"><span lang="fi">Katso, mitä tein</span><span lang="en">See what I did</span></a>
-</div></section>
-<section id="me" data-s='{"pic": "portrait", "x": 0.25, "face": 1, "sandy": -0.9}'><div class="t" style="--im:url(img/portrait.webp)">
-  <p class="n">Minna-Maaria Åberg</p>
-  <h2 lang="fi">Suunnittelen, rakennan ja markkinoin.</h2><h2 lang="en">I design, build and market.</h2>
-  <p lang="fi">Viisitoista vuotta strategian muuttamista asioiksi, joita ihmiset käyttävät ja muistavat. Rakennan myös verkkotuotteita alusta asti, tekoälyn kanssa ja ilman.</p>
-  <p lang="en">Fifteen years of turning strategy into things people use and remember. I also build web products from scratch, with AI and without.</p>
-  <a href="works.html#about"><span lang="fi">Lisää minusta</span><span lang="en">More about me</span></a>
-</div></section>
-<div id="work">
-  <h2 lang="fi">Valitut työt</h2><h2 lang="en">Selected work</h2>
-  <a class="w12" href="works.html#p-temple"><span><b><span lang="fi">Lukhang-temppeli</span><span lang="en">Lukhang Temple</span></b><span lang="fi">3D-tulostettu malli MACO-museon näyttelyssä.</span><span lang="en">The 3D printed model on show at the MACO museum.</span></span><div class="pic"><img src="img/temple-exhib.webp" alt="" width="1400" height="707" loading="lazy" style="--r:2/1"></div></a>
-  <a class="w7" href="works.html#p-hyva"><span><b><span lang="fi">HYVÄ</span><span lang="en">HYVÄ</span></b><span lang="fi">Kirjahylly massiivitammesta.</span><span lang="en">A bookshelf in solid oak.</span></span><div class="pic"><img src="img/hyva.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
-  <a class="w5" href="works.html#p-practical-ai"><span><b><span lang="fi">Practical AI</span><span lang="en">Practical AI</span></b><span lang="fi">Tekoälykuvatuotantoa jo ennen kuin se oli arkea.</span><span lang="en">AI image production, long before it was everyday.</span></span><div class="pic"><img src="img/mjp.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
-  <a class="w7" href="works.html#p-3d"><span><b><span lang="fi">KAIKU</span><span lang="en">KAIKU</span></b><span lang="fi">Puinen kaiutin.</span><span lang="en">A wooden speaker.</span></span><div class="pic"><img src="img/kaiku.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
-  <div class="w5 list">
-    <a href="works.html#p-fair-factory"><b>Fair Factory</b><span lang="fi">Messuosastot ja markkinointi</span><span lang="en">Exhibition stands and marketing</span></a>
-    <a href="works.html#p-k-ruoka"><b>Kesko</b><span lang="fi">Sovellus, uutiskirje ja retail media</span><span lang="en">App, newsletter and retail media</span></a>
-    <a href="works.html#p-arvo"><b>AR.VO</b><span lang="fi">Käyttöliittymät AR- ja VR-ympäristöihin</span><span lang="en">Interfaces for AR and VR</span></a>
+<main id="top">
+  <h1><span lang="fi">Annan ideoille muodon.</span><span lang="en">I give ideas a form.</span> <span class="soft"><span lang="fi">Muotoilija ja markkinoija Helsingistä: 3D-mallit, tilat, käyttöliittymät ja verkkotuotteet.</span><span lang="en">Designer and marketer in Helsinki: 3D models, spaces, interfaces and web products.</span></span></h1>
+  <div id="work">
+  <a href="works.html#p-temple" aria-label="Lukhang"><div class="wide" id="opening"><img src="img/temple-hero.webp" alt="Temppelin 3D-malli veden äärellä" data-fi="Temppelin 3D-malli veden äärellä" data-en="3D model of a temple by still water" width="2000" height="1055" fetchpriority="high"></div></a>
+  <a href="works.html#p-temple"><span class="cap"><b><span lang="fi">Lukhang-temppeli</span><span lang="en">Lukhang Temple</span></b><span class="soft"><span lang="fi">3D-malli museon näyttelyyn Italiassa</span><span lang="en">3D model for a museum exhibition in Italy</span></span></span></a>
+  <div class="grid">
+    <a href="works.html#p-fair-factory"><img src="img/expo.webp" alt="Pyöreä tapahtumaosasto" data-fi="Pyöreä tapahtumaosasto" data-en="A round event stand" width="1100" height="860" loading="lazy"><span class="cap"><b>Fair Factory</b><span class="soft"><span lang="fi">Messuosastot ja markkinointi</span><span lang="en">Exhibition stands and marketing</span></span></span></a>
+    <a href="works.html#p-hyva"><img src="img/hyva.webp" alt="HYVÄ-kirjahylly" data-fi="HYVÄ-kirjahylly" data-en="The HYVÄ bookshelf" width="1100" height="860" loading="lazy"><span class="cap"><b>HYVÄ</b><span class="soft"><span lang="fi">Kirjahylly massiivitammesta</span><span lang="en">A bookshelf in solid oak</span></span></span></a>
+    <a href="works.html#p-3d"><img src="img/kaiku.webp" alt="Kaksi puista kaiutinta" data-fi="Kaksi puista kaiutinta" data-en="Two wooden speakers" width="1100" height="860" loading="lazy"><span class="cap"><b><span lang="fi">3D-mallinnus</span><span lang="en">3D modelling</span></b><span class="soft"><span lang="fi">Tuotteita, tiloja ja animaatiota</span><span lang="en">Products, spaces and animation</span></span></span></a>
+    <a href="works.html#p-practical-ai"><img src="img/mjp.webp" alt="Kampanjakuva miehestä kullanvärisessä hupussa" data-fi="Kampanjakuva miehestä kullanvärisessä hupussa" data-en="Campaign image of a man in a golden hood" width="1100" height="860" loading="lazy"><span class="cap"><b>Practical AI</b><span class="soft"><span lang="fi">Kampanjakuvia tekoälyllä</span><span lang="en">Campaign images made with AI</span></span></span></a>
   </div>
-</div>
-<section id="contact" data-s='{"logo":1,"late":1}'><div class="t">
-  <h2 lang="fi">Mille sinä haluat muodon?</h2><h2 lang="en">What needs a form?</h2>
-  <div class="links">
-    <a href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a>
-    <a href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a>
   </div>
-</div></section>
+  <div class="part"><h2><span lang="fi">Markkinointi ja käyttöliittymät</span><span lang="en">Marketing and interfaces</span></h2><div class="rows">
+    <a href="works.html#p-k-ruoka"><b>Kesko</b><span class="soft"><span lang="fi">K-Ruoka-sovelluksen markkinointi, uutiskirje ja retail media</span><span lang="en">Marketing for the K-Ruoka app, newsletter and retail media</span></span></a>
+    <a href="works.html#p-arvo"><b>AR.VO</b><span class="soft"><span lang="fi">Käyttöliittymät AR- ja VR-ympäristöihin</span><span lang="en">Interfaces for AR and VR</span></span></a>
+  </div></div>
+  <div class="part"><h2><span lang="fi">Mitä teen</span><span lang="en">What I do</span></h2><div class="rows">
+    <div><b><span lang="fi">3D ja tilat</span><span lang="en">3D and spaces</span></b><p><span lang="fi">Mallinnus, visualisointi, messuosastot ja huonekalut konseptista tuotantokuviin.</span><span lang="en">Modelling, visualisation, exhibition stands and furniture, from concept to production drawings.</span></p></div>
+    <div><b><span lang="fi">Käyttöliittymät ja verkko</span><span lang="en">Interfaces and web</span></b><p><span lang="fi">Käyttöliittymät, sivustot ja verkkotuotteet alusta asti, tekoälyn kanssa ja ilman.</span><span lang="en">Interfaces, sites and web products from scratch, with AI and without.</span></p></div>
+    <div><b><span lang="fi">Markkinointi</span><span lang="en">Marketing</span></b><p><span lang="fi">Strategia, sisällöt, uutiskirjeet, retail media ja esitykset.</span><span lang="en">Strategy, content, newsletters, retail media and presentations.</span></p></div>
+  </div></div>
 </main>
-<script src="js/logo.js"></script><script src="js/sand.js"></script><script src="js/stage.js"></script>
-<script>
-{
-const $=i=>document.getElementById(i),root=document.documentElement;
-const setLang=l=>{root.lang=root.dataset.lang=l;try{localStorage.setItem('mina-lang',l)}catch(e){}};
-let L=null;try{L=localStorage.getItem('mina-lang')}catch(e){}
-setLang(L||(/^fi/i.test(navigator.language)?'fi':'en'));
-$('lang').addEventListener('click',()=>setLang(root.lang==='fi'?'en':'fi'));
-
-const stage=Stage($('sand'));
-if(stage)stage.open([...document.querySelectorAll('section')].map(el=>({el,s:JSON.parse(el.dataset.s)})),$('work'));
-}
-</script>
+<footer id="contact">
+  <p class="lead"><span lang="fi">Ota yhteyttä</span><span lang="en">Get in touch</span><br><a class="u" href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a></p>
+  <div class="end"><p class="soft"><span lang="fi">Avoin markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.</span><span lang="en">Open to marketing and design leadership roles in Finland and the Nordics.</span></p><p><a class="u" href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a></p></div>
+</footer>
+<script src="js/lang.js"></script><script src="js/intro.js"></script>
 </body>
 </html>
