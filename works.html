@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Minna-Maaria Åberg, työt</title>
-<meta name="claude:search" content="Bilingual Finnish and English case pages of a designer and marketer. The same grains of sand form large photographs and 3D models as the visitor scrolls: a temple from three angles, an exhibition stand, display glasses, a phone, an oak bookshelf, AI images and a portrait. A light section then tells the story of each work, and the page ends with a link to the next one.">
+<meta name="claude:search" content="Bilingual Finnish and English case pages of a designer and marketer. Grains of sand form large photographs or a single word as the visitor scrolls: a 3D modelled temple from three angles, an exhibition stand, a 3D animation, an oak bookshelf, AI images and a portrait. A light section then tells the story of each work, and the page ends with a link to the next one.">
 <meta name="description" content="Minna-Maaria Åbergin työt: 3D-mallinnus, messuosastot, käyttöliittymät, markkinointi ja huonekalut.">
 <meta name="theme-color" content="#0c0d0f">
 <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -81,7 +81,7 @@ blockquote{grid-column:1/-1;margin:0;font-size:clamp(30px,4.6vw,72px);font-weigh
 </header>
 <main id="main"></main>
 <noscript><p style="padding:120px 20px">Sivu tarvitsee JavaScriptin. This page needs JavaScript.</p></noscript>
-<script src="js/works.js"></script><script src="js/shapes.js"></script><script src="js/sand.js"></script>
+<script src="js/works.js"></script><script src="js/sand.js"></script><script src="js/stage.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),root=document.documentElement,main=$('main');
@@ -106,50 +106,11 @@ function page(){const w=WORKS[id],o=WORKS.order,nx=o[(o.indexOf(id)+1)%o.length]
  <div class="foot"><p class="soft">${T(['Avoin markkinoinnin ja muotoilun vastuutehtäville Suomessa ja Pohjoismaissa.','Open to marketing and design leadership roles in Finland and the Nordics.'])}</p><div class="links"><a href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a><a href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a></div></div></footer>`;
  setLang(root.dataset.set?root.lang:L);root.dataset.set=1}
 
-const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches,cv=$('sand'),S=Shapes;
-const n=innerWidth<800?110000:200000,floor=n*.16|0,CY=.86,PD=5,TA=Math.tan(.3);
-let sand=null;try{sand=Sand(cv,n,floor)}catch(e){console.error(e)}
-if(!sand)document.body.classList.add('flat');
-
-// each view gets fresh slots, slot 0 is the loose sand every view starts from
-let slots=[],used=1,secs=[],stops=[0],goal=0,pos=0,t0=0,last=0,end=0,W,H,cw=0,ch=0,view=0;
-if(sand){const P=new Float32Array(n*3),C=new Uint8Array(n*3);for(let i=0;i<n;i++){const a=Math.random()*6.283,r=Math.sqrt(Math.random())*(i<floor?6:3.4);P.set([Math.cos(a)*r,.02+.05*Math.random()+.35*Math.exp(-r*r*1.4)*Math.random(),Math.sin(a)*r],i*3);C.set([150,146,137],i*3)}
- sand.set(0,{P,N:new Float32Array(n*3),C,tri:null})}
-const fit=o=>{if(!o.px)return;const s=o.s,as=cv.clientWidth/cv.clientHeight,ia=o.w/o.h,wide=as>1.05,mid=(v,w)=>Math.max(0,Math.min(1-w,v-w*.5));let c;
- if(s.fit==='whole'&&(wide||s.x==null)){c=wide?(as>ia?[1-as/ia,0,as/ia,1]:[mid(.5,as/ia),0,as/ia,1]):[0,-.24*(ia/as-1)-.04,1,ia/as]}
- else{const w=Math.min(1,as/ia),h=Math.min(1,ia/as);c=[s.face&&wide?0:mid(s.x??.5,w),s.face?(as<1?.13:(1-h)*.2):(1-h)*.5,w,h];const k=s.air;if(k&&as<ia/k)c=[mid(s.x,k*as/ia),(1-k)*.8,k*as/ia,k]}
- const hh=PD*TA;sand.set(o.i,S.photo(o.px,o.w,o.h,c,hh*as,hh,CY,n));sand.pic(o.i,o.c,c,s.sandy);o.ok=true};
-const load=async(o,v)=>{if(o.s.form){sand.set(o.i,S.grains(S[o.s.form](),n,floor));o.ok=true;return}
- const b=await createImageBitmap(await(await fetch(`img/${o.s.pic}.webp`)).blob());if(v!==view)return;const c=o.c=document.createElement('canvas');c.width=o.w=b.width;c.height=o.h=b.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(b,0,0);o.px=x.getImageData(0,0,o.w,o.h).data;fit(o)};
-const read=()=>{const y=scrollY;let i=0;while(i<stops.length-2&&y>stops[i+1])i++;goal=stops.length<2?0:i+Math.max(0,Math.min(1,(y-stops[i])/(stops[i+1]-stops[i])))};
-const measure=()=>{W=innerWidth;H=innerHeight;if(cw!==cv.clientWidth||ch!==cv.clientHeight){cw=cv.clientWidth;ch=cv.clientHeight;sand.size();slots.forEach(fit)}
- stops=secs.map((s,i)=>i?s.el.offsetTop+(s.el.offsetHeight-H)*.5:0);end=$('story').offsetTop;read()};
-async function open(){const v=++view;slots.forEach(o=>sand.free(o.i));slots=[];t0=0;
- const st=WORKS[id].stage;secs=[...main.querySelectorAll('section')].map((el,i)=>{const s=st[i],key=s.pic||s.form;let o=slots.find(o=>o.key===key);if(!o)slots.push(o={key,s,i:used++});return{el,t:el.firstElementChild,s,o}});
- measure();pos=goal;for(const o of slots){try{await load(o,v)}catch(e){console.error(e)}if(v!==view)return;if(!t0)t0=last=performance.now();await new Promise(r=>setTimeout(r,40))}}
+const stage=Stage($('sand'));
 const route=()=>{const h=location.hash.slice(1);if(h==='work'){location.replace('index.html#work');return}
- id=h==='about'?h:h.startsWith('p-')&&WORKS.order.includes(h.slice(2))?h.slice(2):'temple';page();scrollTo(0,0);if(sand)open()};
+ id=h==='about'?h:h.startsWith('p-')&&WORKS.order.includes(h.slice(2))?h.slice(2):'temple';page();scrollTo(0,0);if(stage)stage.open([...main.querySelectorAll('section')].map((el,i)=>({el,s:WORKS[id].stage[i]})),$('story'))};
 addEventListener('hashchange',route);route();
 
-if(sand){
- addEventListener('scroll',read,{passive:true});addEventListener('resize',measure);addEventListener('load',measure);
- let mx=9,my=9,tx=9,ty=9,touch=0,tg=0;
- addEventListener('pointermove',e=>{tx=e.clientX/W*2-1;ty=1-e.clientY/H*2;if(tg===0){mx=tx;my=ty}tg=1},{passive:true});
- for(const k of['pointerup','pointercancel'])addEventListener(k,e=>{if(e.pointerType!=='mouse')tg=0});document.addEventListener('pointerleave',()=>tg=0);
- const ss=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},mixv=(a,b,t)=>a+(b-a)*t;
- (function frame(now){requestAnimationFrame(frame);if(!t0||scrollY>end)return;const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
-  pos+=(goal-pos)*(quiet?1:1-Math.exp(-dt*6));if(Math.abs(goal-pos)<.0004)pos=goal;
-  const i=Math.max(0,Math.min(secs.length-2,pos|0)),fr=pos-i,A=secs[i],B=secs[i+1]||A,e=ss(.22,.78,fr);
-  secs.forEach((s,k)=>{const o=1-ss(.2,.38,Math.abs(pos-k));if(s.op!==o){s.op=o;s.t.style.opacity=o;s.t.classList.toggle('off',o<.3)}});
-  if(!A.o.ok&&!B.o.ok)return;
-  let sa=A.o.ok?A:B,sb=B.o.ok?B:A,a=sa.o.i,b=sb.o.i,t=a===b?0:e;const born=quiet?1:ss(.1,3,(now-t0)/1000),start=born<1&&fr<.2;
-  const pa=sa.s.pic?1:0,pb=sb.s.pic?1:0;if(start){b=a;a=0;t=born}
-  const pw=start?pa*t:pa*(1-e)+pb*e,flat=1-pw,wide=W/H>1.05,as=cw/ch,time=quiet?0:(now-t0)/1000,base=(wide?5.1:4.9)*(wide?Math.max(1,1.45/as):Math.max(1,.86/as));
-  mx+=(tx-mx)*.12;my+=(ty-my)*.12;touch+=((quiet?0:tg)-touch)*.08;
-  const D=q=>q.s.pic?PD:(wide?q.s.dist:Math.max(.86,q.s.dist))*base,Y=q=>q.s.yaw||0,X=q=>q.s.pitch||0;
-  sand.draw({a,b,t,yaw:(mixv(Y(sa),Y(sb),e)+Math.sin(time*.22)*.18+(tg&&wide?tx*.12:0))*(pw>.999?0:1-pw*pw),pitch:mixv(X(sa),X(sb),e),dist:mixv(D(sa),D(sb),e),cy:CY,sx:(wide?.32:0)*flat,sy:(wide?.06:.3)*flat,time,mx,my,touch,calm:quiet?0:1,grain:mixv(wide?.86:.72,wide?.8:.62,pw)});
- })(0);
-}
 }
 </script>
 </body>
