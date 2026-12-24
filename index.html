@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Minna-Maaria Åberg</title>
-<meta name="claude:search" content="A bilingual Finnish and English portfolio home page for a designer and marketer. Tens of thousands of grains of sand gather into a temple and, as the visitor scrolls, rearrange into an exhibition stand, smart glasses, a phone, a bookshelf and a vessel the visitor can reshape with sliders. Dark, quiet, with one red accent and a raked Japanese sand garden.">
+<meta name="claude:search" content="A bilingual Finnish and English portfolio home page for a designer and marketer. A photograph of a white temple crumbles into grains of sand that, as the visitor scrolls, rebuild into a 3D temple, an exhibition stand, display glasses, an iPhone, a bookshelf, a vessel the visitor can reshape with sliders, and finally a portrait. A light grid of selected work follows. Dark, quiet, with one red accent.">
 <meta name="description" content="Minna-Maaria Åberg, muotoilija ja markkinoija, Helsinki. Annan ideoille muodon.">
-<meta name="theme-color" content="#121314">
+<meta name="theme-color" content="#0c0d0f">
 <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Zen;font-weight:400;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Zen;font-weight:500;font-display:swap;src:url(fonts/zen-kaku-gothic-new-latin-500-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--bg:#121314;--ink:#efebe3;--soft:#aaa59c;--red:#d5102f;--pad:clamp(20px,4vw,64px)}
+:root{color-scheme:dark;--bg:#0c0d0f;--ink:#efebe3;--soft:#aaa59c;--red:#d5102f;--pad:clamp(20px,4vw,64px)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Zen,"Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,p{margin:0;font-weight:400}
@@ -20,22 +20,36 @@ a:hover{text-decoration-color:var(--red)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 html[data-lang=fi] [lang=en],html[data-lang=en] [lang=fi]{display:none}
 #sand{position:fixed;inset:0;width:100%;height:100lvh;display:block}
-body::before{content:"";position:fixed;inset:auto 0 0;height:62vh;background:linear-gradient(transparent,rgba(18,19,20,.86) 78%);z-index:1;pointer-events:none}
-header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);background:linear-gradient(rgba(18,19,20,.8),transparent)}
+body::before{content:"";position:fixed;inset:auto 0 0;height:62vh;background:linear-gradient(transparent,rgba(12,13,15,.86) 78%);z-index:1;pointer-events:none}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);color:#fff;mix-blend-mode:difference}
 header a{text-decoration:none;padding:10px 0}
 header a:hover{text-decoration:underline;text-decoration-color:var(--red)}
 .name{font-weight:500}
 nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
-nav button{all:unset;cursor:pointer;padding:10px 0;min-width:28px;text-align:center;color:var(--soft)}
-nav button:hover{color:var(--ink)}nav button:focus-visible{outline:2px solid var(--ink)}
+nav button{all:unset;cursor:pointer;padding:10px 0;min-width:28px;text-align:center}
+nav button:focus-visible{outline:2px solid var(--ink)}
 main{position:relative;z-index:2}
 section{height:190svh;pointer-events:none}
-section:last-child{height:100svh}
+#contact{height:100svh}
 .t{position:sticky;top:0;height:100svh;padding:88px var(--pad) max(36px,6svh);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px}
 .t>*{pointer-events:auto;text-shadow:0 0 22px var(--bg)}
 .off>*{pointer-events:none}
-h1{font-size:clamp(46px,8.6vw,136px);line-height:.98;letter-spacing:-.045em;max-width:8em;text-wrap:balance}
-h2{font-size:clamp(38px,5.6vw,88px);line-height:1;letter-spacing:-.04em;text-wrap:balance}
+h1,h2{font-weight:500;text-wrap:balance}
+h1{font-size:clamp(46px,8.4vw,132px);line-height:.96;letter-spacing:-.05em;max-width:8em}
+h2{font-size:clamp(38px,5.4vw,84px);line-height:1;letter-spacing:-.045em;max-width:9.5em}
+.t .n{font-size:clamp(18px,1.6vw,23px);font-weight:500}
+#work{position:relative;background:#e9e5dd;color:#141416;padding:clamp(96px,13vw,200px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(56px,8vw,120px) clamp(12px,1.6vw,24px)}
+#work h2{grid-column:1/-1;max-width:none}
+#work a{display:block;text-decoration:none}
+#work b{display:block;font-weight:500}#work a>span:not([lang]){display:block;margin-bottom:12px}
+#work img{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover}
+#work .pic{overflow:hidden}#work img{transition:transform 1.2s cubic-bezier(.16,1,.3,1)}#work a:hover img{transform:scale(1.025)}
+.w12{grid-column:1/-1}.w7{grid-column:span 7}.w5{grid-column:span 5}
+.list{align-self:end;border-top:1px solid #141416}.list a{padding:20px 0;border-bottom:1px solid #141416}
+.list b{font-size:clamp(28px,3vw,46px);line-height:1.05;letter-spacing:-.04em}#work .list b{margin-bottom:6px}
+#work .list a:hover b{color:#bc002d}
+#work :focus-visible{outline-color:#141416}
+@media(max-width:800px){.w7,.w5{grid-column:1/-1}}
 .t p{max-width:30em;font-size:clamp(17px,1.35vw,20px)}
 .soft{color:var(--soft)}
 .ctl{display:grid;gap:4px;width:min(100%,380px)}
@@ -49,7 +63,8 @@ input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;backgr
 .flat #sand{display:none}.flat section{height:auto}.flat .t{position:static;height:auto;min-height:60svh}
 .flat #top .t{min-height:100svh;background:url(img/temple-hero.webp) center/cover}
 @media(max-width:480px){header{font-size:15px}}
-@media(min-width:900px){.t p,.ctl{margin-left:.2em}}
+@media(min-width:900px){#me .t{padding-left:54vw}}
+@media(prefers-reduced-motion:reduce){#work img{transition:none}}
 </style>
 </head>
 <body>
@@ -57,47 +72,52 @@ input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;backgr
 <header>
   <a class="name" href="#top">Minna-Maaria Åberg</a>
   <nav>
-    <a href="works.html#work"><span lang="fi">Työt</span><span lang="en">Work</span></a>
+    <a href="#work"><span lang="fi">Työt</span><span lang="en">Work</span></a>
     <a href="works.html#about"><span lang="fi">Minusta</span><span lang="en">About</span></a>
     <button id="lang" type="button"><span lang="fi" aria-label="Switch to English">EN</span><span lang="en" aria-label="Vaihda suomeksi">FI</span></button>
   </nav>
 </header>
 <main>
-<section id="top" data-form="0" data-yaw=".5" data-pitch=".2" data-dist="1.12"><div class="t">
+<section id="top" data-form="7" data-yaw="0" data-pitch="0" data-dist="1"><div class="t">
   <h1 lang="fi">Annan ideoille muodon.</h1><h1 lang="en">I give ideas a form.</h1>
   <p lang="fi">Muotoilija ja markkinoija Helsingistä.</p><p lang="en">Designer and marketer, Helsinki.</p>
 </div></section>
-<section id="temple" data-form="0" data-yaw="-.62" data-pitch=".36" data-dist=".86"><div class="t">
-  <h2 lang="fi">Lukhang-temppeli</h2><h2 lang="en">Lukhang Temple</h2>
-  <p lang="fi">Piirustuksia ei ollut. Mallinsin temppelin silmämääräisesti vanhojen tekstien ja valokuvien pohjalta MACO-museon näyttelyyn Italiaan.</p>
-  <p lang="en">There were no drawings. I modelled the temple by eye from old texts and photographs, for an exhibition at the MACO museum in Italy.</p>
+<section id="temple" data-form="0" data-yaw="-0.62" data-pitch="0.36" data-dist="0.86"><div class="t">
+  <p class="n"><span lang="fi">Lukhang-temppeli</span><span lang="en">Lukhang Temple</span></p>
+  <h2 lang="fi">Mallinnettu silmällä.</h2><h2 lang="en">Modelled by eye.</h2>
+  <p lang="fi">Piirustuksia ei ollut. Oli vanhoja tekstejä, valokuvia ja tuhansia osia. Malli tulostettiin MACO-museon näyttelyyn Italiaan.</p>
+  <p lang="en">There were no drawings. There were old texts, photographs and thousands of parts. The model was printed for an exhibition at the MACO museum in Italy.</p>
   <a href="works.html#p-temple"><span lang="fi">Katso temppeli</span><span lang="en">See the temple</span></a>
 </div></section>
-<section id="stand" data-form="1" data-yaw=".55" data-pitch=".34" data-dist="1.04"><div class="t">
-  <h2>Fair Factory</h2>
-  <p lang="fi">Messuosasto alkaa kysymyksestä: kenen pitää pysähtyä ja mitä hänen pitää muistaa. Suunnittelen osaston ensimmäisestä luonnoksesta tuotantokuviin.</p>
-  <p lang="en">A stand begins with a question: who should stop, and what should they remember? I design it from the first sketch to production drawings.</p>
+<section id="stand" data-form="1" data-yaw="0.55" data-pitch="0.34" data-dist="1.04"><div class="t">
+  <p class="n">Fair Factory</p>
+  <h2 lang="fi">Osastoja, joille pysähdytään.</h2><h2 lang="en">Stands that make people stop.</h2>
+  <p lang="fi">Kenen pitää pysähtyä, ja mitä hänen pitää muistaa? Suunnittelen osaston ensimmäisestä luonnoksesta tuotantokuviin.</p>
+  <p lang="en">Who should stop, and what should they remember? I design the stand from the first sketch to production drawings.</p>
   <a href="works.html#p-fair-factory"><span lang="fi">Katso osastot</span><span lang="en">See the stands</span></a>
 </div></section>
-<section id="glasses" data-form="2" data-yaw=".5" data-pitch=".12" data-dist=".92"><div class="t">
-  <h2>AR.VO</h2>
-  <p lang="fi">Käyttöliittymiä AR-laseihin, joille ei ollut valmiita malleja. Johdin tuotteiden ilmettä ja käyttöliittymämuotoilua.</p>
-  <p lang="en">Interfaces for AR glasses, where there were few patterns to follow. I led the look and the interface design of the products.</p>
+<section id="glasses" data-form="2" data-yaw="-.42" data-pitch=".17" data-dist=".95"><div class="t">
+  <p class="n">AR.VO</p>
+  <h2 lang="fi">Käyttöliittymä suoraan silmien edessä.</h2><h2 lang="en">An interface right before your eyes.</h2>
+  <p lang="fi">AR-laseille oli vain vähän valmiita malleja. Johdin tuotteiden ilmettä ja käyttöliittymämuotoilua.</p>
+  <p lang="en">AR glasses had few patterns to follow. I led the look and the interface design of the products.</p>
   <a href="works.html#p-arvo"><span lang="fi">Lue roolistani</span><span lang="en">Read about my role</span></a>
 </div></section>
-<section id="phone" data-form="3" data-yaw="-.28" data-pitch=".1" data-dist=".95"><div class="t">
-  <h2>Kesko</h2>
+<section id="phone" data-form="3" data-yaw="0.06" data-pitch="0.07" data-dist="0.98"><div class="t">
+  <p class="n">Kesko</p>
+  <h2 lang="fi">Ruokakauppa taskussa.</h2><h2 lang="en">A grocery store in your pocket.</h2>
   <p lang="fi">Vastasin K-Ruoka-sovelluksesta ketjumarkkinoinnissa ja tein kolme vuotta yksin K-Citymarketin uutiskirjettä.</p>
   <p lang="en">I was responsible for the K-Ruoka app in chain marketing, and for three years I made the K-Citymarket newsletter on my own.</p>
   <a href="works.html#p-k-ruoka"><span lang="fi">Katso, mitä tein</span><span lang="en">See what I did</span></a>
 </div></section>
-<section id="shelf" data-form="4" data-yaw=".52" data-pitch=".16" data-dist=".95"><div class="t">
-  <h2>HYVÄ</h2>
-  <p lang="fi">Kirjahylly massiivitammesta. Suunnittelin sen ja rakensin sen käsin.</p>
-  <p lang="en">A bookshelf in solid oak. I designed it and built it by hand.</p>
+<section id="shelf" data-form="4" data-yaw="0.52" data-pitch="0.16" data-dist="0.95"><div class="t">
+  <p class="n">HYVÄ</p>
+  <h2 lang="fi">Tehty käsin. Tehty kestämään.</h2><h2 lang="en">Made by hand. Made to last.</h2>
+  <p lang="fi">Kirjahylly massiivitammesta, ensimmäisestä luonnoksesta viimeiseen liitokseen.</p>
+  <p lang="en">A bookshelf in solid oak, from the first sketch to the last joint.</p>
   <a href="works.html#p-hyva"><span lang="fi">Katso hylly</span><span lang="en">See the shelf</span></a>
 </div></section>
-<section id="yours" data-form="5" data-yaw=".2" data-pitch=".26" data-dist=".95"><div class="t">
+<section id="yours" data-form="5" data-yaw="0.2" data-pitch="0.26" data-dist="0.95"><div class="t">
   <h2 lang="fi">Kokeile itse.</h2><h2 lang="en">Your turn.</h2>
   <p lang="fi">Mallinnan parametrisesti ja rakennan verkkotuotteita alusta asti, tekoälyn kanssa ja ilman.</p>
   <p lang="en">I model parametrically and build web products from scratch, with AI and without.</p>
@@ -107,12 +127,29 @@ input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;backgr
     <label for="belly"><span><span lang="fi">Kaari</span><span lang="en">Curve</span></span><input id="belly" type="range" min=".1" max=".8" step=".01" value=".55"></label>
   </div>
 </div></section>
+<section id="me" data-form="8" data-yaw="0" data-pitch="0" data-dist="1"><div class="t">
+  <p class="n">Minna-Maaria Åberg</p>
+  <h2 lang="fi">Suunnittelen, rakennan ja markkinoin.</h2><h2 lang="en">I design, build and market.</h2>
+  <p lang="fi">Viisitoista vuotta strategian muuttamista asioiksi, joita ihmiset käyttävät, huomaavat ja muistavat.</p>
+  <p lang="en">Fifteen years of turning strategy into things people use, notice and remember.</p>
+  <a href="works.html#about"><span lang="fi">Lisää minusta</span><span lang="en">More about me</span></a>
+</div></section>
+<div id="work">
+  <h2 lang="fi">Valitut työt</h2><h2 lang="en">Selected work</h2>
+  <a class="w12" href="works.html#p-temple"><span><b><span lang="fi">Lukhang-temppeli</span><span lang="en">Lukhang Temple</span></b><span lang="fi">3D-tulostettu malli MACO-museon näyttelyssä.</span><span lang="en">The 3D printed model on show at the MACO museum.</span></span><div class="pic"><img src="img/temple-exhib.webp" alt="" width="1400" height="707" loading="lazy" style="--r:2/1"></div></a>
+  <a class="w7" href="works.html#p-fair-factory"><span><b>Fair Factory</b><span lang="fi">Tapahtumatila, jossa brändiin astutaan sisään.</span><span lang="en">An event space where you step inside the brand.</span></span><div class="pic"><img src="img/expo.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
+  <a class="w5" href="works.html#p-practical-ai"><span><b><span lang="fi">Practical AI</span><span lang="en">Practical AI</span></b><span lang="fi">Tekoälykuvatuotantoa jo ennen kuin se oli arkea.</span><span lang="en">AI image production, long before it was everyday.</span></span><div class="pic"><img src="img/mjp.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
+  <a class="w7" href="works.html#p-hyva"><span><b><span lang="fi">HYVÄ</span><span lang="en">HYVÄ</span></b><span lang="fi">Kirjahylly massiivitammesta.</span><span lang="en">A bookshelf in solid oak.</span></span><div class="pic"><img src="img/hyva.webp" alt="" width="1100" height="860" loading="lazy" style="--r:5/4"></div></a>
+  <div class="w5 list">
+    <a href="works.html#p-k-ruoka"><b>Kesko</b><span lang="fi">Sovellus, uutiskirje ja retail media</span><span lang="en">App, newsletter and retail media</span></a>
+    <a href="works.html#p-arvo"><b>AR.VO</b><span lang="fi">Käyttöliittymät AR- ja VR-ympäristöihin</span><span lang="en">Interfaces for AR and VR</span></a>
+  </div>
+</div>
 <section id="contact" data-form="6" data-yaw="0" data-pitch=".05" data-dist="1.05"><div class="t">
   <h2 lang="fi">Mille sinä haluat muodon?</h2><h2 lang="en">What needs a form?</h2>
   <div class="links">
     <a href="mailto:minna-maaria.aberg@gmail.com">minna-maaria.aberg@gmail.com</a>
     <a href="https://www.linkedin.com/in/minna-maaria-%C3%A5berg/">LinkedIn</a>
-    <a href="works.html#work"><span lang="fi">Kaikki työt</span><span lang="en">All work</span></a>
   </div>
 </div></section>
 </main>
@@ -126,42 +163,51 @@ setLang(L||(/^fi/i.test(navigator.language)?'fi':'en'));
 $('lang').addEventListener('click',()=>setLang(root.lang==='fi'?'en':'fi'));
 
 const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches,cv=$('sand');
-const n=innerWidth<800?80000:150000,floor=n*.16|0;
+const n=innerWidth<800?110000:200000,floor=n*.16|0;
 let sand=null;try{sand=Sand(cv,n,floor)}catch(e){console.error(e)}
 if(!sand)document.body.classList.add('flat');
 else{
  const S=Shapes,make=[S.temple,S.stand,S.glasses,S.phone,S.shelf,S.vessel,S.logo],G=(f,i)=>sand.set(i,S.grains(f,n,floor));
- // form 7 is loose sand, where everything starts
+ // 0-6 forms, 7 and 8 photographs, 9 loose sand where everything starts
  const first=S.grains(make[0](),n,floor);sand.set(0,first);
  const loose={P:first.P.slice(),N:first.N.slice(),C:first.C.slice(),tri:null};
  for(let i=floor;i<n;i++){const a=Math.random()*6.283,r=Math.sqrt(Math.random())*3.4;loose.P.set([Math.cos(a)*r,.02+.05*Math.random()+.35*Math.exp(-r*r*1.4)*Math.random(),Math.sin(a)*r],i*3);loose.N.set([0,0,0],i*3);loose.C.set([150,146,137],i*3)}
- sand.set(7,loose);
- let ready=1;(function next(){if(ready<7){G(make[ready](),ready);ready++;setTimeout(next,30)}})();
+ sand.set(9,loose);
+ let ready=1;const next=()=>{if(ready<7){G(make[ready](),ready);ready++;setTimeout(next,40)}};
+ // photographs: [file, focus x, height where sand takes over]
+ const CY=.86,pics={7:['temple-hero',.5,-.42],8:['portrait',.1,-.9]},T=Math.tan(.3);
+ const load=async i=>{const o=pics[i],b=await(await fetch(`img/${o[0]}.webp`)).blob();o.bmp=await createImageBitmap(b);const c=document.createElement('canvas');c.width=o.w=o.bmp.width;c.height=o.h=o.bmp.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(o.bmp,0,0);o.px=x.getImageData(0,0,o.w,o.h).data;o.src=c;fitPic(i)};
+ const fitPic=i=>{const o=pics[i];if(!o.px)return;const as=cv.clientWidth/cv.clientHeight,ia=o.w/o.h;let w=1,h=1;as<ia?w=as/ia:h=ia/as;const crop=[i===8?(as<1?Math.max(0,.25-w/2):0):Math.max(0,Math.min(1-w,o[1]-w*.5)),i===8&&as<1?.13:(1-h)*(i===8?.2:.5),w,h],hh=PD*T;
+  sand.set(i,S.photo(o.px,o.w,o.h,crop,hh*as,hh,CY,n));sand.pic(i,o.src,crop,o[2]);o.ok=true};
+ const PD=5;let t0=0;
 
  const secs=[...document.querySelectorAll('section')].map(el=>({el,t:el.firstElementChild,...Object.fromEntries(['form','yaw','pitch','dist'].map(k=>[k,+el.dataset[k]]))}));
  let W,H,stops,goal=0,pos=0;
- const measure=()=>{W=innerWidth;H=innerHeight;sand.size();stops=secs.map(s=>s.el.offsetTop+(s.el.offsetHeight-H)/2);stops[0]=0;read()};
- const read=()=>{const y=scrollY;let i=0;while(i<stops.length-2&&y>stops[i+1])i++;goal=i+Math.max(0,Math.min(1,(y-stops[i])/(stops[i+1]-stops[i])))};
+ let cw=0,ch=0;const measure=()=>{W=innerWidth;H=innerHeight;if(cw!==cv.clientWidth||ch!==cv.clientHeight){cw=cv.clientWidth;ch=cv.clientHeight;sand.size();fitPic(7);fitPic(8)}stops=secs.map((s,i)=>[s.el.offsetTop+(s.el.offsetHeight-H)/2,i]);stops[0][0]=0;const z=stops[stops.length-1];z[0]=Math.max(z[0]-2,stops[stops.length-2][0]+2);stops.splice(-1,0,[z[0]-H*.75,z[1]-1]);read()};
+ const read=()=>{const y=scrollY;let i=0;while(i<stops.length-2&&y>stops[i+1][0])i++;const[a,p]=stops[i],[b,q]=stops[i+1];goal=p+(q-p)*Math.max(0,Math.min(1,(y-a)/(b-a)))};
  addEventListener('scroll',read,{passive:true});addEventListener('resize',measure);measure();pos=goal;
- let mx=9,my=9,tx=9,ty=9,touch=0,tg=0;
+ addEventListener('load',measure);
+ const begin=()=>{if(!t0){t0=last=performance.now();setTimeout(next,60);if(!pics[8].px)load(8).catch(()=>{})}};load(7).catch(()=>{}).then(begin);setTimeout(begin,4000);
+ let last=0,mx=9,my=9,tx=9,ty=9,touch=0,tg=0;
  addEventListener('pointermove',e=>{tx=e.clientX/W*2-1;ty=1-e.clientY/H*2;if(tg===0){mx=tx;my=ty}tg=1},{passive:true});
  for(const k of['pointerup','pointercancel'])addEventListener(k,e=>{if(e.pointerType!=='mouse')tg=0});document.addEventListener('pointerleave',()=>tg=0);
- let dirty=false;for(const k of['twist','waves','belly'])$(k).addEventListener('input',()=>dirty=true);
+ let dirty=0;for(const k of['twist','waves','belly']){$(k).addEventListener('input',()=>dirty=1);$(k).addEventListener('change',()=>dirty=2)}
  const ss=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)},mixv=(a,b,t)=>a+(b-a)*t;
- const t0=performance.now();let last=t0;
- (function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1000);last=now;
-  if(dirty&&ready>5){dirty=false;G(S.vessel({twist:+$('twist').value,waves:+$('waves').value,belly:+$('belly').value}),5)}
+ (function frame(now){requestAnimationFrame(frame);if(!t0)return;const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(dirty&&ready>5){const live=dirty===1;dirty=0;G(S.vessel({live,twist:+$('twist').value,waves:+$('waves').value,belly:+$('belly').value}),5)}
   pos+=(goal-pos)*(quiet?1:1-Math.exp(-dt*6));if(Math.abs(goal-pos)<.0004)pos=goal;
   const i=Math.min(secs.length-2,pos|0),fr=pos-i,A=secs[i],B=secs[i+1],e=ss(.22,.78,fr);
   secs.forEach((s,k)=>{const o=1-ss(.2,.38,Math.abs(pos-k));if(s.o!==o){s.o=o;s.t.style.opacity=o;s.t.classList.toggle('off',o<.3)}});
-  const born=quiet?1:ss(.3,3.4,(now-t0)/1000);
-  let a=A.form,b=B.form,t=a===b?0:e;if(born<1&&i===0){a=7;b=0;t=born}
-  if(Math.max(a,b)<7&&Math.max(a,b)>=ready)return;
-  const wide=W/H>1.05,as=W/H,time=quiet?0:(now-t0)/1000,fit=wide?Math.max(1,1.45/as):Math.max(1,.86/as);
+  const born=quiet?1:ss(.1,3.2,(now-t0)/1000);
+  const has=f=>f>6?(pics[f].ok?f:f===7?0:6):f;let a=has(A.form),b=has(B.form),t=a===b?0:e;if(born<1&&i===0&&fr<.2){b=a;a=9;t=born}
+  if((a<7&&a>=ready)||(b<7&&b>=ready))return;
+  const pw=(a===7||a===8||a===9&&b>6?1-t:0)+(b===7||b===8?t:0),flat=1-pw;
+  const wide=W/H>1.05,as=cv.clientWidth/cv.clientHeight,time=quiet?0:(now-t0)/1000,fit=wide?Math.max(1,1.45/as):Math.max(1,.86/as);
   mx+=(tx-mx)*.12;my+=(ty-my)*.12;touch+=((quiet?0:tg)-touch)*.08;
   const still=wide?.12:.1;
-  sand.draw({a,b,t,yaw:mixv(A.yaw,B.yaw,e)+Math.sin(time*.22)*still*1.6+(tg&&wide?tx*.12:0)+(1-born)*.7,pitch:mixv(A.pitch,B.pitch,e),dist:mixv(A.dist,B.dist,e)*(wide?5.1:4.9)*fit,cy:.86,sx:wide?.32:0,sy:wide?.06:.3,time,mx,my,touch,calm:quiet?0:1,grain:wide?1:.8});
- })(t0);
+  const base=(wide?5.1:4.9)*fit,D=q=>q.form>6&&has(q.form)>6?PD:q.dist*base;
+  sand.draw({a,b,t,yaw:(mixv(A.yaw,B.yaw,e)+Math.sin(time*.22)*still*1.6+(tg&&wide?tx*.12:0))*(a===9?0:1)*(pw>.999?0:1-pw*pw),pitch:mixv(A.pitch,B.pitch,e)*(a===9?0:1),dist:mixv(D(A),D(B),e),cy:CY,sx:(wide?.32:0)*flat,sy:(wide?.06:.3)*flat,time,mx,my,touch,calm:quiet?0:1,grain:mixv(wide?.86:.72,wide?.8:.62,pw)});
+ })(0);
 }
 }
 </script>
